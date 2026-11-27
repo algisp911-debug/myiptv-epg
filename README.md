@@ -1,5 +1,7 @@
 # MyIPTV TV programa (EPG)
 
+> Išsami instrukcija – MyIPTV repozitorijoje: `docs/TV-PROGRAMA.md`.
+
 Kasdien automatiškai surenkama TV programa MyIPTV kanalams.
 
 **Nuoroda MyIPTV programėlei** (Nustatymai → TV programa → Bendri TV programos šaltiniai):
