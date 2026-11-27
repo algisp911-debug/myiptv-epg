@@ -14,8 +14,10 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from xml.sax.saxutils import escape, quoteattr
 
-PAST_DAYS = 8
-FUTURE_DAYS = 8
+PAST_DAYS = 7
+FUTURE_DAYS = 7
+# Aprašymai sutrumpinami – kitaip failas per didelis televizoriui (dešimtys MB)
+DESC_MAX = 300
 UA = "Mozilla/5.0 (MyIPTV EPG)"
 
 PREFIX = re.compile(r"^[a-z]{2,3}\s*[:|]\s*")
@@ -123,7 +125,9 @@ def main():
                         start, stop = parse_time(el.get("start", "")), parse_time(el.get("stop", ""))
                         if start and stop and stop > t_from and start < t_to:
                             title = el.findtext("title") or ""
-                            desc = el.findtext("desc") or ""
+                            desc = (el.findtext("desc") or "").strip()
+                            if len(desc) > DESC_MAX:
+                                desc = desc[: DESC_MAX - 1].rstrip() + "…"
                             out_programmes.append(
                                 f'<programme start="{el.get("start")}" stop="{el.get("stop")}" channel={quoteattr(cid)}>'
                                 f"<title>{escape(title)}</title>" + (f"<desc>{escape(desc)}</desc>" if desc else "") + "</programme>"
