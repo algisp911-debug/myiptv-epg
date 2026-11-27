@@ -109,7 +109,8 @@ def main():
     t_from, t_to = now - timedelta(days=PAST_DAYS), now + timedelta(days=FUTURE_DAYS)
 
     out_channels = []   # (išvesties id, display-name sąrašas, icon)
-    out_programmes = []  # xml eilutės
+    out_programmes = []  # (kanalo id, start, stop, title, desc)
+    chan_keys = {}       # išvesties kanalo id -> jo vardų raktai (laiko poslinkio kanalams)
     used_ids = set()     # išvesties kanalų ID
     covered = set()      # mūsų kanalų raktai (vardai), jau turintys programą
     report = []
@@ -141,6 +142,7 @@ def main():
                         covered |= keys
                         icon = el.find("icon")
                         out_channels.append((cid, dnames, icon.get("src") if icon is not None else ""))
+                        chan_keys[cid] = keys
                     el.clear()
                 elif el.tag == "programme":
                     cid = (el.get("channel") or "").strip()
@@ -151,10 +153,7 @@ def main():
                             desc = (el.findtext("desc") or "").strip()
                             if len(desc) > DESC_MAX:
                                 desc = desc[: DESC_MAX - 1].rstrip() + "…"
-                            out_programmes.append(
-                                f'<programme start="{el.get("start")}" stop="{el.get("stop")}" channel={quoteattr(cid)}>'
-                                f"<title>{escape(title)}</title>" + (f"<desc>{escape(desc)}</desc>" if desc else "") + "</programme>"
-                            )
+                            out_programmes.append((cid, start, stop, title, desc))
                             n_prog += 1
                     el.clear()
         except ET.ParseError as e:
@@ -162,6 +161,46 @@ def main():
             continue
         report.append(f"✓ {url}: {len(keep)} kanalų, {n_prog} laidų ({time.time() - started:.0f} s)")
 
+    # Laiko poslinkio kanalai („Первый канал +2“, „Россия 1 +4 HD“): pagrindinio kanalo programa + N valandų
+    shift_re = re.compile(r"^(.*?)\s*\+\s?(\d{1,2})\b(.*)$")
+    by_key = {}
+    for cid, keys in chan_keys.items():
+        for k in keys:
+            by_key.setdefault(k, cid)
+    progs_by = {}
+    for pr in out_programmes:
+        progs_by.setdefault(pr[0], []).append(pr)
+    shifted = 0
+    for line in open("channels.txt", encoding="utf-8"):
+        if not line.strip() or line.startswith("#"):
+            continue
+        tid, _, name = line.rstrip("\n").partition("\t")
+        if normalize(name) in covered or loose(name) in covered:
+            continue
+        m = shift_re.match(name)
+        if not m or not 1 <= int(m.group(2)) <= 12:
+            continue
+        base = (m.group(1) + " " + m.group(3)).strip()
+        base_id = by_key.get(normalize(base)) or by_key.get(loose(base)) or by_key.get(loose(m.group(1)))
+        if not base_id or base_id not in progs_by:
+            continue
+        hours = int(m.group(2))
+        new_id = f"{base_id}+{hours}h"
+        if new_id not in used_ids:
+            used_ids.add(new_id)
+            out_channels.append((new_id, [name], ""))
+            for _, st, sp, title, desc in progs_by[base_id]:
+                out_programmes.append((new_id, st + timedelta(hours=hours), sp + timedelta(hours=hours), title, desc))
+            shifted += 1
+        else:
+            # Tas pats poslinkis jau yra – pridedame dar vieną pavadinimą
+            for i, (cid, dn, ic) in enumerate(out_channels):
+                if cid == new_id and name not in dn:
+                    out_channels[i] = (cid, dn + [name], ic)
+        covered |= {normalize(name), loose(name)}
+    report.append(f"Laiko poslinkio kanalai (+N val.): {shifted}")
+
+    fmt = lambda t: t.strftime("%Y%m%d%H%M%S +0000")
     with gzip.open("epg.xml.gz", "wt", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="MyIPTV EPG">\n')
         for cid, dnames, icon in out_channels:
@@ -171,8 +210,11 @@ def main():
             if icon:
                 f.write(f"<icon src={quoteattr(icon)}/>")
             f.write("</channel>\n")
-        for p in out_programmes:
-            f.write(p + "\n")
+        for cid, st, sp, title, desc in out_programmes:
+            f.write(
+                f'<programme start="{fmt(st)}" stop="{fmt(sp)}" channel={quoteattr(cid)}>'
+                f"<title>{escape(title)}</title>" + (f"<desc>{escape(desc)}</desc>" if desc else "") + "</programme>\n"
+            )
         f.write("</tv>\n")
 
     # Kanalai be programos ir panašiausi pavadinimai šaltiniuose (rankiniam aliases.txt papildymui)

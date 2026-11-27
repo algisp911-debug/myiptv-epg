@@ -1,1 +1,12 @@
 # Rankiniai atitikmenys: mūsų kanalo pavadinimas<TAB>šaltinio kanalo id
+ВТК 41 Аргус	vtk-argus
+Белмуз	belmuztv
+KBC-Союзмультзал	kbc-multzal
+ServusTV HD Oesterreich	Servus.TV.Österreich.de
+24 Horas ES	Canal.24.horas.es
+Aragon TV int	Aragón.TV.INT..es
+TVG Galicia	TV.Galicia.pt
+A TPA	TPA.es
+France 24 España	France.24.Espanol.fr
+Republika TV	TV.Republika.HD.pl
+Euronews EN	Euronews.English.gr
