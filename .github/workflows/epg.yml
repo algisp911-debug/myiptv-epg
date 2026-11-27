@@ -1,0 +1,25 @@
+name: TV programa (EPG)
+
+on:
+  schedule:
+    - cron: "30 1 * * *"   # kasdien 01:30 UTC (03:30–04:30 Lietuvos laiku)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Surinkti TV programą
+        run: python3 build_epg.py
+      - name: Paskelbti (Releases → latest → epg.xml.gz)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view latest >/dev/null 2>&1 || gh release create latest --title "TV programa" --notes "Atnaujinama kasdien automatiškai."
+          gh release upload latest epg.xml.gz report.txt --clobber
+          gh release edit latest --notes "$(printf 'Atnaujinta: %s UTC\n\n' "$(date -u '+%Y-%m-%d %H:%M')"; cat report.txt)"

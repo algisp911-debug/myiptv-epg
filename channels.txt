@@ -1,0 +1,4695 @@
+# tvg-id<TAB>pavadinimas – kanalai, kuriems reikia TV programos (be nuorodų ir slaptažodžių)
+Xpervy	Первый канал
+Xpervy	Первый канал HD
+Xpervy-kanal-eu	Первый канал Европа
+Xpervy-pl2	Первый канал +2
+Xpervy-pl4	Первый HD +4
+Xpervy-pl4	Первый канал +4
+Xpervy-pl6	Первый канал +6
+Xpervy-pl8	Первый Канал +8
+Xrossia1	Россия 1 HD
+Xrossia1	Россия 1
+Xrossia1-pl2	Россия 1 +2 HD
+Xrossia1-pl2	Россия 1 +2
+Xrossia1-pl4	Россия 1 +4 HD
+Xrossia1-pl4	Россия 1 +4
+Xrossia1-pl6	Россия 1 +6 HD
+Xrossia1-pl6	Россия 1 +6
+Xrossia1-pl9	Россия 1 +9 HD
+Xrossia-24	Россия 24
+Xrossia-24	Россия 24 HD
+Xrtr-planeta-eu	Планета РТР
+Xtnt	ТНТ
+Xtnt	ТНТ HD
+Xtnt-pl2	ТНТ +2
+Xtnt-pl4	ТНТ +4
+Xtnt-pl7	ТНТ +7
+Xtnt-int-cis	ТНТ International HD
+Xtnt4	ТНТ4
+Xtnt4	ТНТ4 HD
+Xtnt4-pl2	ТНТ4 +2
+Xtnt4-pl7	ТНТ4 +7
+Xtnt4-pl4	ТНТ4 +4
+Xntv-mir	НТВ Мир
+Xntv	НТВ
+Xntv	НТВ HD
+Xntv-pl1	НТВ +1
+Xntv-pl2	НТВ +2
+Xntv-pl4	НТВ +4
+Xntv-pl7	НТВ +7
+Xntv-style	НТВ Стиль
+Xtv3-ru	ТВ3 HD
+Xtv3-ru-pl2	ТВ3 +2
+Xtv3-ru-pl7	ТВ3 +7
+Xvremia	Время
+Xmoskva-24	Москва 24
+Xsankt-peterburg	Санкт-Петербург
+Xlot-47	Лен ТВ 24
+Xrentv	Рен ТВ
+Xrentv	Рен ТВ HD
+Xrentv-pl2	Рен ТВ +2
+Xrentv-pl7	Рен ТВ +7
+sts-int	СТС International
+Xsts	СТС
+Xsts	СТС HD
+Xsts-pl2	СТС +2
+Xsts-pl4	СТС +4
+Xsts-pl7	СТС +7
+Xsts-love	СТС Love
+Xsts-love-pl4	СТС Love +4
+X5kanal-ru	Пятый Канал
+X5kanal-ru-pl2	Пятый Канал +2
+X5kanal-ru-pl7	Пятый канал +7
+Xkultura	Россия К
+Xkultura-pl2	Россия К +2
+Xkultura-pl4	Россия К +4
+Xkultura-pl7	Россия К +7
+Xtvcentr	ТВЦ
+Xrbk	РБК-ТВ
+Xprnk-tv	Первый Российский Национальный канал
+Xtvcentr	ТВ Центр HD
+Xtvcentr-pl2	ТВЦ +2
+Xtvcentr-pl7	ТВЦ +7
+Xotr	ОТР
+Xrtvi	RTVi
+Xperec-int	Перец
+Xpiatnica	Пятница
+Xpiatnica	Пятница HD
+Xpiatnica-pl7	Пятница +7
+Xpiatnica-pl4	Пятница +4
+Xpiatnica-pl2	Пятница +2
+Xsuper	Суббота
+Xnastoyaschee-vremia	Настоящее время HD
+Xyu	Ю+
+Xyu-pl2	Ю+ 2
+Xyu-pl4	Ю+ 4
+Xyu-pl7	Ю+ 7
+Xmir	Мир
+Xmir-pl4	Мир +4
+Xmir-pl7	Мир +7
+Xzvezda	Звезда HD
+Xzvezda	Звезда
+Xzvezda-plus	Звезда Плюс HD
+Xzvezda-pl2	Звезда +2
+Xzvezda-plus	Звезда Плюс
+Xdomashny	Домашний
+Xzvezda-pl7	Звезда +7
+Xdomashny	Домашний HD
+Xdomashny-pl4	Домашний +4
+Xdomashny-pl2	Домашний +2
+Xsevastopol-24	Севастополь 24 HD
+Xkrym24	КРЫМ 24
+Xpervy-krymsky	Первый Крымский
+Xnts-sevastopol	НТС Севастополь
+Xmillet	Миллет
+Xewpatorya24	Евпатория 24
+Xpervy-sevastopolsky	Первый Севастопольский
+Xsimfer24	Симферополь 24
+Xlegendarny24	Легендарный 24 HD
+Xche	Че!
+Xdoverie	Москва Доверие
+Xche-pl2	Че +2
+Xche-pl4	Че +4
+Xche-pl7	Че +7
+Xizvestia	Известия HD
+Xvmeste-rf	ВМЕСТЕ-РФ
+Xsolovjinypomiot	Соловьев.Live
+Xsvoyo-tv-stavropol	Своё ТВ Ставрополь
+	News Front
+Xotv-eburg	ОТВ Екатеринбург
+Xkrasnaya-linia	Красная линия
+Xbelgorod24	Белгород 24
+Xastraxan24	Астрахань 24
+Xarxyz24	Архыз 24
+Xxuzur-tv	Хузур ТВ
+Xtamyr	Тамыр
+Xkuraj	Курай
+Xtrk-ryazan	ТКР Рязань
+Xldpr-tv	ЛДПР ТВ
+Xsochi-live	Sochi Live
+Xtv-guberniya	TV Губерния
+Xnika-tv	Ника ТВ
+Xosetia-iryston	Осетия-Ирыстон
+Xntm	НТМ
+	Мой мир
+	ТРК 555
+Xotkryty-mir	Открытый мир
+Xpervy-yaroslavsky	Первый Ярославский
+Xpervy-rostovsky	Первый Ростовский
+Xmtv-volgograd	МТВ Волгоград
+Xaist	Аист
+X12-omsk	12 канал Омск
+Xkatun-24	Катунь 24
+Xenisey-region	Енисей регион
+Xs1-surgut	С1 Сургут
+X86-surgut	86 Сургут
+Xvolga	Волга
+Xvremia-n	Волга 24
+Xvetta24	Ветта 24
+Xkolyma-plus	Колыма-Плюс
+	Телеплюс
+Xbst	БСТ
+Xschelkovo	Щёлково
+Xtnv-planeta	ТНВ-Планета
+Xtnv	ТНВ-Татарстан
+Xnext-tv	NEXT-TV
+Xmordovia-24	Мордовия 24
+Xntrk-ingushetia	НТРК Ингушетия
+Xbrianskaya-gubernia	Брянская Губерния
+Xtvk-krasnoyarsk	ТВК Красноярск
+Xexpress	Экспресс
+Xrgvk-dagestan	РГВК Дагестан
+Xgrozny	Грозный
+Xteotv	Тео-ТВ
+Xevrasia	Евразия
+Xnts-irkutsk	НТС Иркутск
+Xsaxa	НВК Саха
+Xalmazny-kray	Алмазный край
+Xramenskoe-tv	Раменское ТВ
+Xsalam	Салям
+Xdzenzhinsk-tv	Дзержинск ТВ
+Xyakutia24	Якутия 24
+Xprima	Прима
+Xtivikom	Тивиком HD
+Xastvus	АСТВ Южно-Сахалинск
+	ВТК 41 Аргус
+Xmaydan	Майдан
+Xteledom	Теледом HD
+Xshopping-live	Shopping Live
+	Витрина
+Xsamotlor-nv	Самотлор (Нижневартовск)
+Xrutube-tv	Rutube TV
+Xkanal-12-cherepovec	Канал 12 Череповец
+Xltv-lubercy	ЛТВ HD
+X1plus1	1+1
+X1plus1	1+1 HD
+X1plus1-ukraina	1+1 Україна
+X1plus1-ukraina	1+1 Україна HD
+X1plus1-int	1+1 International HD
+X2plus2	2+2
+X2plus2	2+2 HD
+Xictv-ua	ICTV
+Xictv-ua	ICTV HD
+Xictv-ukraine	ICTV2
+Xmy-ukraina	Ми - Україна
+Xmy-ukraina-plus	Ми - Україна+
+Xnovy-kanal-ua	Новий канал
+Xnovy-kanal-ua	Новий канал HD
+Xtvij-serial	Твій Серіал HD
+Xua-pershy	UA:Перший
+Xua-kyiv	UA: Київ
+Xstb-ua	СТБ
+Xstb-ua	СТБ HD
+Xsuperplus	Super+
+X6147	Дизель Шоу
+Xkonkurent-ua	Конкурент.Україна
+Xno_epg	Конкурент TV
+Xntn-ua	НТН
+Xntn-ua	НТН HD
+Xinter-ua	Интер
+Xinter-ua	Интер HD
+Xinter-plus-ua	Интер+
+Xinter-plus-ua	Интер+ HD
+Xtet-ua	ТЕТ
+Xtet-ua	ТЕТ HD
+Xunian-tv	Униан ТВ
+Xk1-ua	К1
+Xk1-ua	К1 HD
+Xk2-ua	К2
+Xk2-ua	К2 HD
+X24news-ua	24 Украина HD
+Xarmia-tv-ua	Армія TV HD
+Xno_epg	Хроніки Війни
+Xfront-ua	Фронт
+Xno_epg	Вещдок HD
+Xno_epg	Слідство ведуть екстрасенси HD
+Xno_epg	Стосується Кожного
+Xoper-za-vyklykom-plus-ua	Опер за викликом+ HD
+Xsimejny-melodramy-plus-ua	Сімейні мелодрами+ HD
+Xno_epg	Вар'яти HD
+Xno_epg	Діти проти зірок HD
+Xzhvl-plus-ua	ЖВЛ+
+Xsupermama	СуперМама
+Xno_epg	Мелодрами
+Xgumor-plus-ua	Гумор+
+Xno_epg	Мастер Шеф
+Xno_epg	Детективи HD
+X5kanal-ua	5 канал ПЕРШИЙ.УКРАЇНСЬКИЙ. ІНФОРМАЦІЙНИЙ
+Xespreso-tv	Eспресо TV
+Xpriamyj	Прямий HD
+Xua-tv	FreeДОМ
+Xpershy-zaxidny	Перший Західний
+Xatr-ua	ATR
+Xno_epg	RAZ 3 int. HD
+Xkvartal-tv	RAZ 3 HD
+Xmega-ua	Мега HD
+Xmega-ua	Мега
+Xenter-film	Enter-фільм
+Xenter-film	Enter-фільм HD
+Xotse	Оце HD
+Xrada-ua	Рада
+Xbigudi	Бігуді HD
+X1auto	Первый Автомобильный
+Xno_epg	Ревізор
+Xislandiya	Исландия
+Xno_epg	Вікторина
+Xsonce-ua	Сонце
+Xkus-kus	Кус-кус
+Xzoom-ua	Zoom HD
+Xzoom-ua	Zoom
+Xkyiv-ua	ТРК Київ
+Xdom	Дом
+Xviasat-true-crime-cee	Viasat True Crime
+Xua-poltava	Суспільне Полтава
+Xkultura-ua	UA:Культура
+Xua-odesa	UA:Одесcа
+Xua-xerson	UA: Херсон
+Xptrk-pavlograd	ПТРК (Павлоград)
+Xno_epg	НТК HD (UA)
+Xno_epg	7 канал
+Xapostrof	Апостроф TV
+Xno_epg	ТРК Круг
+Xkaravan-tv	Караван ТВ
+Xno_epg	Чернівецький промінь
+Xtva-ua	ТВА
+Xno_epg	TV7+ Проскурів
+Xno_epg	Перший Подільський
+Xotb-galychyna	ОТБ Галичина
+X11kanal	11 канал Дніпро
+Xrai-ua	РАІ
+Xno_epg	Віта ТБ (Вінниця) HD
+Xitv-ua	ITV HD (Рівне)
+Xsvarozhichi	Сварожичи
+Xno_epg	ВІККА Черкаси
+Xno_epg	Орбіта
+Xtrk-chernivci	C4 (Чернівці) HD
+Xno_epg	Снятин HD
+Xsonce-plus-ua	Сонце+
+Xno_epg	Місто+
+Xd1-dnepr	D1 HD (Дніпропетровщина)
+Xmart-tv	Март
+Xdniprotv	Дніпро TV HD
+Xno_epg	Візит HD
+Xvipadkovii-svidok-hd	Випадковий Свідок
+Xno_epg	Вгадай Мелодію HD
+Xno_epg	Справа НБР HD
+Xno_epg	Розслідування з Данілевичем HD
+Xno_epg	Таємниці ДНК HD
+Xno_epg	Детектор Брехні HD
+Xno_epg	TIC (Одеса)
+luxtv	LUX TV
+Xrybalka	Рибалка
+	8 канал HD
+Xno_epg	Мастер Шеф Битва Сезонів
+Xno_epg	Речдок Велика Справа
+no_epg_cinema	Вселенная Marvel
+no_epg_cinema	Твой кинотеатр
+no_epg_cinema	Звёздные войны
+no_epg_cinema	Гарри Поттер
+Xtv1000-cee	Viasat Kino HD
+Xtv1000-action-cee	Viasat Kino Action HD
+Xvip-comedy-cee	Viasat Kino Comedy HD
+Xtv1000-worldkino	Viasat Kino World
+Xviasat-serial	Viasat Serial
+Xtv1000	Viju TV1000
+Xtv1000	Viju TV1000 HD
+Xtv1000-action	Viju TV1000 Action
+Xtv1000-action	Viju TV1000 Action HD
+Xviju-tv1000-novella	Viju TV1000 Новелла
+Xtv1000-russkoe-kino	Viju TV1000 Русское кино HD
+Xtv1000-russkoe-kino	Viju TV1000 Русское кино
+Xviju-tv1000-romantica	Viju TV1000 Romantica
+Xvip-serial	Viju+ Serial HD
+Xvip-comedy	Viju+ Comedy HD
+Xvip-megahit	Viju+ Megahit HD
+Xvip-premiere	Viju+ Premiere HD
+Xdushevnoe-hd	Душевное HD
+Xnash-detektiv	Наше крутое HD
+Xnashe-lubimoe	Наше любимое HD
+Xnash-kinopokaz	Наш Кинопоказ HD
+Xnashe-muzhskoe	Наше Мужское HD
+Xkion-xit	KION Хит
+Xkhit	Хит HD
+Xblokbaster	Блокбастер HD
+Xostrosiuzhetnoe-hd	Остросюжетное HD
+Xstrashnoe-hd	Страшное HD
+Xkinouzhas	Киноужас HD
+Xpro-lyubov	Про Любовь HD
+Xpremialnoe-hd	Премиальное HD
+Xkinopremiera-hd	Кинопремьера HD
+Xkamedi	Камеди HD
+Xkinoxit	Кинохит
+Xkinosemiya	Киносемья
+Xkinosemiya	Киносемья HD
+Xkinosvidanie	Киносвидание
+Xkinokomedia	Кинокомедия
+Xkriminalnoe-hd	Криминальное HD
+Xshokiruyushchee-hd	Шокирующее
+Xkomedijnoe-hd	Комедийное
+Xtv-extra	TV Extra
+Xdomkino	Дом кино International
+Xkinokomedia-int	Кинокомедия International
+Xkinomiks-int	Киномикс International
+Xk1-kinopoisk	К1 (Кинопоиск)
+Xkinopremiera-int	Кинопремьера International
+Xkinosvidanie-int	Киносвидание International
+Xkinosemia-int	Киносемья International
+Xkinoseria-int	Киносерия International
+Xmuzhskoe-kino-int	Мужское кино International
+Xnashe-novoe-kino-int	Наше новое кино International
+Xrodnoe-kino-int	Родное кино International
+Xlavstori-hd	Лавстори HD
+Xpremium-hd	Premium HD
+Xpremiere-hd	Premiere HD
+Xvhshd	VHS HD
+Xthriller-hd	Thriller HD
+Xrukino-hd	РуКино HD
+Xserial-hd	Serial HD
+Xparadise-hd	Paradise HD
+Xvictory-hd	Victory HD
+Xussr-premieregroup	USSR HD
+Xparadox-hd	Paradox HD
+Xinsomnia-hd	Insomnia HD
+Xamedia1	AMEDIA 1 HD
+Xamedia1	Amedia 1
+Xamedia2	Amedia 2
+Xamedia-hit	Amedia Hit
+Xamedia-premium	AMEDIA Premium HD
+Xamedia-premium	Amedia premium
+Xfoxlife	Fox Life HD
+Xfoxlife	Fox Life
+Xfox	Fox HD
+Xfox	Fox
+Xsony-turbo	.black
+Xsony-enter	.red SD
+Xsony-tv	.red HD
+Xsony-scifi	.sci-fi
+Xpremierehd1	Premiere HD 1
+Xpremierehd2	Premiere HD 2
+Xpremierehd3	Premiere HD 3
+Xpremierehd4	Premiere HD 4
+Xbollywood-hd	Bollywood HD
+Xhollywood-hd	Hollywood HD
+Xtvxxi	TV XXI
+Xepic	Epic
+Xepik-drama	Epic Drama HD
+Xepic-media-love	Epic Media Love
+Xepic-media-plus	Epic Media
+Xntv-serial	НТВ Сериал
+Xntv-serial	НТВ Сериал HD
+Xntv-xit	НТВ Хит
+Xkinopokaz	Кинопоказ
+Xkinosat	Киносат
+Xkino-tv	Кино ТВ HD
+Xnow-series	NOW Series HD
+X4ever-theater	4ever Theater HD
+X4ever-cinema	4ever Cinema HD
+X4ever-drama	4ever Drama HD
+no_epg_cinema	Киножелезо HD
+Xkinowood	Kinowood
+Xdetkinoint-tviksel	Детское Кино International
+	Lost HD
+	BEST Films HD
+	Кинодром
+Xvoentv-by	Воен ТВ
+Xkino1int-tviksel	Кино 1 international
+Xokko-tv	Окко ТВ HD
+no_epg_cinema	НТВ Сериал Шеф
+no_epg_cinema	НТВ Сериал Балабол
+no_epg_cinema	НТВ Сериал Невский
+no_epg_cinema	НТВ Сериал Первый Отде
+no_epg_cinema	НТВ Сериал Скорая Помощь
+Xntv-sledstvie-veli	НТВ Следствие вели
+no_epg_cinema	НТВ Сериал Пять Минут Тишины
+no_epg_cinema	НТВ Сериал Пёс
+	Тех Лет ТВ
+Xmuvitv	Муви ТВ
+	Новелла ТВ
+	Ужасы HD
+Xtayna	Тайна
+	Киноман
+Xkinosezon	Киносезон
+	Кино 24/7
+no_epg_cinema	Кино Топ
+no_epg_cinema	Лента Кино
+Xdetekt-kd	Детектив HD
+Xkinozelezo	Киножелезо HD
+Xkinolaffka	Кинолаффка HD
+Xkino-i-zhizn	Кино и Жизнь
+no_epg_cinema	Star Media
+Xvhska-serial	VHS-ка Сериал
+	VHS-ка русское кино
+Xvhs-ka	VHS-ка HD
+	Amazon Prime Romance
+Xchestny-detektiv	Честный Детектив
+Xplan-b	Plan B
+Xlegenda	Легенда
+Xkinojam1	Киноджем 1 HD
+Xkinojam2	Киноджем 2 HD
+Xdetectivejam	DetectiveJam
+Xfamilyjam	FamilyJam
+Xtv1000-premium	Go3 Films
+Xfilmzone	FilmZone
+Xfilmzone-plus-lt	FilmZone Plus
+Xfilmbox-ru	FilmBox+ One
+Xdorama	Дорама
+Xdorama	Дорама HD
+Xstar-cinema-ua	Star Cinema HD
+Xstar-cinema-ua	Star Cinema
+Xstar-family-ua	Star Family HD
+Xq-kino-alem	Киносериал HD
+Xq-kino-hit	Кинодрама HD
+Xsemejnoe-kino-kz	Семейное Кино HD
+Xpremium-kino-kz	Премиум Кино HD
+Xkinoboevik-kz	Кинобоевик HD
+Xmirovoe-kino-kz	Мировое Кино HD
+Xromantichnoe	Романтичное HD
+Xbolt-ru	Bolt HD
+Xkinoliving	KinoLiving HD
+Xkino-1-hd	Kino 2 HD
+Xkino-1	Kino 1
+Xkino-24	Kino 24
+Xstart-world	Start World HD
+Xstart-world	Start World
+Xstart-air	Start Air HD
+Xstart-air	Start Air
+Xsapfir	САПФИР
+Xkineko	Кинеко
+Xrodnoe-kino	Родное кино
+Xdomkino	Дом Кино
+Xdomkino-premium	Дом кино премиум HD
+Xevrokino	Еврокино
+Xrussky-roman	Русский роман
+Xrussky-illuzion	Русский Иллюзион
+Xmosfilm	Мосфильм. Золотая коллекция
+Xmosfilm	Мосфильм HD
+Xilluzion-plus	Иллюзион +
+Xmuzhskoe-kino	Мужское кино
+Xnashe-novoe-kino	Наше новое кино
+Xtrashtv	Trash TV
+Xsov-kinklass-hd	Советская Киноклассика HD
+Xpobeda	Победа
+Xdenpobedy	День Победы HD
+Xrusskaya-komedia	Комедия
+Xrussky-bestseller	Русский бестселлер
+Xrussky-detektiv	Русский детектив
+Xkinomiks	Киномикс
+Xkinoseria	Киносерия
+Xlubimoe-kino	Любимое кино HD
+Xlubimoe-kino	Любимое кино
+Xmir-seriala	Мир сериала
+Xcinema-ru	Cinema
+Xzee-tv	Индия
+Xindiyskoe-kino	Индийское Кино
+Xfeniks-plus-kino	Феникс+ Кино
+Xtv3-ru	ТВ3
+Xnst	НСТ
+Xshot-tv	Shot TV
+Xpervy-obrazovatelny	FlixSpin
+Xrussian-extreme-uhd	Russian Extreme Ultra HD
+Xpatriot	Патриот
+	Новый Русский HD
+Xsmotrim-100-klassika	Смотрим 100% Классика
+Xsmotrim-100-lubov	Смотрим 100% Любовь
+Xsmotrim-100-fakty	Смотрим 100% Факты
+Xsmotrim-100-muzhskoe	Смотрим 100% Мужское
+Xsmotrim-100-prazdnik	Смотрим 100% Праздник
+Xsmotrim-100-detskoe	Смотрим 100% Детское
+Xsmotrim-100-gorkogo	Смотрим 100% Горького HD
+Xvoenkino-tviksel	Военное кино
+Xmyy	Мы
+Xretro-tv	Ретро
+Xtimeless-dizi	Timeless Dizi Channel
+Xpes-ua	Пес HD
+Xtcb	ТСВ
+	Vesna HD
+	9-1-1 HD
+Xno_epg_cinema	Apple TV Mix
+Xmovify-kino	Apple TV+ Woman's Story
+Xmovify-series	Apple TV+ Action Time
+no_epg_cinema	Amazon Prime Video Men's Club
+Xgosfilmofond-mv	Госфильмофонд. Машина времени HD
+no_epg_cinema	Кино ВК 1
+no_epg_cinema	Кино ВК 2
+	Десятое Королевство
+Xkinokniga	Кинокнига
+Xvb-vsevodnom	VB Всё в одном
+Xbcu-action	BCU Action HD
+Xbcu-comedy	BCU Comedy HD
+Xbcu-catastrophe	BCU Catastrophe HD
+Xbcu-cinema	BCU Cinema HD
+Xbcu-cinemaplus	BCU CINEMA+ HD
+Xbcu-stars	BCU Stars HD
+Xbcu-fantastic	BCU Fantastic HD
+Xbcu-reality	BCU Reality HD
+Xbcu-filmystic	BCU FilMystic HD
+Xbcu-history	BCU History HD
+Xbcu-kinorating	BCU Kinorating HD
+Xbcu-marvel	BCU Marvel
+Xbcu-premiere	BCU Premiere HD
+Xbcu-romantic	BCU Romantic HD
+Xbcu-russian	BCU Russian HD
+Xbcu-russia90s	BCU Russia 90s HD
+Xbcu-trumotion	BCU TruMotion HD
+Xbcu-vhs	BCU VHS HD
+Xbcu-kinozal-prem-1	BCU Кинозал Premiere 1 HD
+Xbcu-kinozal-prem-2	BCU Кинозал Premiere 2 HD
+Xbcu-kinozal-prem-3	BCU Кинозал Premiere 3 HD
+Xbcu-survival	BCU Survival HD
+Xbcu-svaty	BCU СВАТЫ HD
+Xbcu-ruserial	BCU Ruserial HD
+Xbcu-fantasy-hdr	BCU Fantasy HDR
+Xbcu-family-hdr	BCU Family HDR
+Xbcu-media	BCU Media HD
+Xbcu-criminal	BCU Criminal HD
+	BCU Premiere 1 HDR
+Xbcu-media-3-hdr	BCU MEDIA 3 HDR
+Xbcu-media-2-hdr	BCU MEDIA 2 HDR
+	BCU Premiere 2 HDR
+Xbcu-media-3-hdr	BCU Premiere 3 HDR
+Xbcu-premiere	BCU Premiere HDR
+Xbcu-fantastic	BCU Fantastic HDR
+Xbcu-cosmo-hdr	BCU Cosmo HDR
+Xbcu-action	BCU Action HDR
+Xbcu-filmystic	BCU FilMystic HDR
+Xbcu-biography-hdr	BCU Biography HDR
+Xbcu-unity-1	BCU Unity 1 HDR
+Xbcu-unity-2	BCU Unity 2 HDR
+Xbcu-unity-3	BCU Unity 3 HD
+Xveles-krim	VeleS Криминальный
+Xveles-nashek	VeleS Наше Кино
+Xveles-western	VeleS Вестерн
+Xveles-60fps	VeleS 60FPS
+Xveles-ny	VeleS С Новым годом!
+Xveles-komed	VeleS Комедия
+Xveles-anime	VeleS Аниме
+Xveles-trill	VeleS Триллер
+Xveles-semej	VeleS Семейный
+Xveles-gobln	VeleS Гоблин
+Xveles-kinoplonk	VeleS Киноплёнка
+Xveles-djset	VeleS Dj Set
+Xveles-kinoser	VeleS Киносерия
+Xveles-prem	VeleS Premiere
+Xveles-strash	VeleS Страшное
+Xveles-sssr	VeleS СССР
+Xveles-mh	VeleS Movie Hits
+Xveles-kids	VeleS Kids
+Xtvboomvip	TvBoom.ViP
+Xzal-01-tricolor	Зал 1 (Шерлок Холмс и доктор Ватсон)
+Xzal-02-tricolor	Зал 2 (След)
+Xzal-03-tricolor	Зал 3 (Ментовские войны)
+Xzal-04-tricolor	Зал 4 (Мелодрамы)
+Xzal-05-tricolor	Зал 5 (Мир без границ)
+Xzal-06-tricolor	Зал 6 (Некрасивая подружка)
+Xzal-07-tricolor	Зал 7 (Три богатыря)
+Xzal-08-tricolor	Зал 8 (Деревянные дома)
+Xzal-09-tricolor	Зал 9 (Хроники московского быта)
+Xzal-10-tricolor	Зал 10 (Советские мультфильмы)
+Xzal-11-tricolor	Зал 11 (Смешарики)
+Xzal-12-tricolor	Зал 12 (Комедии)
+Xzal-13-tricolor	Зал 13 (Жизнь в деревне)
+Xno_epg_cinema	Зал - Агент Национальной Безопасности
+Xno_epg_cinema	Зал - Женский Детектив
+Xzal-17-tricolor	Зал 17 (Боевики HD)
+Xzal-19-tricolor	Зал 19 (Мент В Законе)
+Xzal-27-tricolor	Зал 27 (Улицы разбитых фонарей)
+Xzal-31-tricolor	Зал 31 (Знахарь)
+Xzal-33-tricolor	Зал 33 (Комиссар Рекс)
+Xzal-37-tricolor	Зал 37 (Агент Особого Назначения)
+Xfresh-soviet	Fresh Soviet
+Xfresh-series	Fresh Series
+Xfresh-fantastic	Fresh Fantastic
+Xfresh-vhs	Fresh VHS
+Xfresh-rating	Fresh Rating
+Xfresh-family	Fresh Family
+Xfresh-premiere	Fresh Premiere
+Xfresh-comedy	Fresh Comedy
+Xfresh-kids	Fresh Kids
+Xfresh-cinema	Fresh Cinema
+Xfresh-horror	Fresh Horror
+Xfresh-adventure	Fresh Adventure
+Xfresh-romatic	Fresh Romantic
+Xfresh-russian	Fresh Russian
+Xfresh-thriller	Fresh Thriller
+X39821	KBC-В.О.В. HD
+X39800	KBC-Comics HD
+X35448	KBC-Elite comedy's HD
+X39795	KBC-Fantastic HD
+X39796	KBC-History HD
+X39048	KBC-Newfilm HD
+X42051	KBC-WAR HD
+X36168	KBC-Russian Комедия HD
+X36251	KBC-Видак HD
+X39819	KBC-ГАЙ Ritchie & Tarantino
+Xkbc-dramatic	KBC-ДрамаTic HD
+X39825	KBC-Вестерн HD
+X36277	KBC-Кошмарное HD
+X36506	KBC-Страна СССР
+X39823	KBC-Animals HD
+X39822	KBC-MusKino HD
+X35525	KBC-СпортМикс HD
+X42054	KBC-ГОБЛИН HD
+X39820	KBC-Шпионское HD
+X42053	KBC-АНИМЕ HD
+X39826	KBC-Легендарное HD
+Xyosso-grand	YOSSO TV Grand
+Xyosso-vhs	YOSSO TV VHS
+Xyosso-rusfilm	YOSSO TV Русские фильмы
+Xyosso-sovfilm	YOSSO TV Советские фильмы
+Xyosso-newkino	YOSSO TV New Кино
+Xyosso-tragic	YOSSO TV Трагичное
+Xyosso-zabavno	YOSSO TV Забавное
+Xyosso-best60fps	YOSSO BEST 60fps
+Xyosso-best	YOSSO TV BEST
+Xyosso-cowboy	YOSSO TV Ковбойское
+Xyosso-adventure	YOSSO TV Adrenaline
+Xyosso-adventure	YOSSO TV Adventure
+Xyosso-oblivion	YOSSO TV OBLIVION
+Xyosso-thriller	YOSSO TV Thriller
+Xc-inquest	YOSSO TV C-Inquest
+Xc-comedy	YOSSO TV C-Comedy
+Xc-history	YOSSO TV C-History
+Xyosso-melodrama	YOSSO TV Мелодрама
+Xyosso-netflix	YOSSO TV Netflix
+Xmagic-premiere	Magic Premiere
+Xmagic-adventure	Magic Adventure
+Xmagic-russian	Magic Russian
+Xmagic-action	Magic Action
+Xmagic-comedy	Magic Comedy
+Xmagic-family	Magic Family
+Xmagic-galaxy	Magic Galaxy
+Xmagic-horror	Magic Horror
+Xmagic-karate	Magic Karate
+Xmagic-love	Magic Love
+Xmagic-thriller	Magic Thriller
+Xmagic-vhs	Magic VHS
+	Видеокассета VHS
+Xcineman	CineMan
+Xcineman-action	CineMan Action
+Xcineman-comedy	CineMan Комедия
+Xcineman-katastrofy	CineMan Катастрофы
+Xcineman-lesnik	CineMan Лесник
+Xcineman-marvel	CineMan Marvel
+Xcineman-melodrama	CineMan Melodrama
+Xcineman-musw	CineMan Ментовские Войны
+Xcineman-miniseries	CineMan MiniSeries
+Xcineman-pes	CineMan Пёс
+Xcineman-premium	CineMan Premium
+Xcineman-rukino	CineMan РуКино
+Xcineman-dub-ssr	CineMan Дубляж СССР
+Xcineman-simps	CineMan Симпсоны
+Xcineman-skorpom	CineMan Скорая помощь
+Xcineman-komseri	CineMan Комедийные сериалы
+Xcineman-svaty	CineMan Сваты
+Xcineman-thriller	CineMan Thriller
+Xcineman-top	CineMan Top
+Xcineman-uzhasy	CineMan Ужасы
+Xcineman-vhs	CineMan VHS
+Xcineman-gluhar	CineMan Глухарь + Карпов
+Xbox-franchise	BOX Franchise HD
+Xbox-hybrid	BOX Hybrid HD
+Xbox-gangster	BOX Gangster HD
+Xbox-oscar	BOX Oscar HD
+Xbox-memory	BOX Memory HD
+Xbox-serial	BOX Serial HD
+Xbox-game	BOX Game HD
+Xbox-spy	BOX Spy HD
+Xbox-western	BOX Western HD
+Xbox-zombie	BOX Zombie HD
+Xbox-cyber	BOX Cyber HD
+Xbox-ghost	BOX Ghost HD
+Xbox-stories	BOX Stories HD
+Xbox-fantasy	BOX Fantasy HD
+Xbox-myday	BOX Mayday HD
+Xgoldline-series	GL Series
+Xgoldline-survival	GL Survival
+Xgoldline-detektiv	GL Детектив
+Xgoldline-nevski	GL Невский
+Xgoldline-brief	GL Brief
+Xgoldline-evidence	GL Evidence
+Xgoldline-exist	GL Exist
+Xgoldline-island	GL Island
+Xgoldline-naked	GL Naked&Funny
+Xgoldline-psy	GL Psycho
+Xcyrius-boeviki	Cyrius Боевики HD
+Xcyrius-cinema-hd	Cyrius Cinema HD
+Xcyrius-comedy	Cyrius Comedy HD
+Xcyrius-romance-hd	Cyrius Романтика HD
+Xcyrius-horror	Cyrius Horror HD
+Xcyrius-retro-hd	Cyrius Ретро HD
+Xcyrius-kids-hd	Cyrius Kids HD
+Xtvplay-serieslatinas	TVPlay Латинские сериалы ретро
+Xtvplay-dccomics	TVPlay DCComics HD
+Xtvplay-indiancinema	TVPlay Indian Cinema
+Xtvplay-igraprestolov	TVPlay Игра Престолов HD
+Xtvplay-avtorskiyperevod	TVPlay Авторский перевод HD
+Xtvplay-alf	TVPlay Альф
+Xtvplay-kosmicheskiy	TVPlay Космический
+Xtvplay-lihie90eserial	TVPlay Лихие 90е Сериал
+Xno_epg_cinema	DITV Воронины
+Xno_epg_cinema	DITV Маски Шоу
+Xno_epg_cinema	DITV Удивительные странствия Геракла
+Xno_epg_cinema	DITV Боевики
+Xno_epg_cinema	DITV Ужасы
+Xno_epg_cinema	DITV Фантастика
+Xno_epg_cinema	DITV Детективы
+Xno_epg_cinema	DITV Фильмы С Джеки Чаном
+Xno_epg_cinema	DITV Альянс Вольных Переводчиков
+Xno_epg_cinema	DITV Папины Дочки
+Xno_epg_cinema	DITV Осторожно модерн!
+Xno_epg_cinema	DITV Шоу Бенни Хилла
+Xno_epg_cinema	DITV НТВ Сериалы
+Xno_epg_cinema	DITV Детективные сериалы
+Xno_epg_cinema	DITV Ивановы-Ивановы
+Xno_epg_cinema	DIZAL Домашний арест
+Xno_epg_cinema	DIZAL Гости из прошлого
+no_epg_cinema	DITV ФИЛЬМЫ УЖАСОВ 80-х
+Xno_epg_cinema	DIZAL КРИК
+no_epg_cinema	DITV Американские комедии 80-90-х
+Xno_epg_cinema	DIZAL БИМ
+no_epg_cinema	DITV ГАРИ ПОТЕР
+Xno_epg_cinema	DITV Индиана Джонс
+no_epg_cinema	DITV Про акул
+Xno_epg_cinema	DITV Стивена Кинга
+no_epg_cinema	DITV Про вампиров
+Xno_epg_cinema	DITV Меч
+no_epg_cinema	DITV Карпов
+Xno_epg_cinema	DITV Каламбур
+no_epg_cinema	DITV Лихач
+no_epg_cinema	DITV комедийные сериалы
+Xno_epg_cinema	DITV Невский
+no_epg_cinema	DITV ФИЛЬМЫ
+no_epg_cinema	DITV КОМЕДИИ СССР
+no_epg_cinema	DITV КОМЕДИИ 90-х
+Xno_epg_cinema	DITV Первый-отдел
+no_epg_cinema	DITV Глухарь
+no_epg_cinema	DITV КОМЕДИИ
+Xno_epg_cinema	DITV Братаны
+no_epg_cinema	DITV Куба
+no_epg_cinema	DITV СССР 4К
+Xno_epg_cinema	DITV Учитель в законе*Динозавр
+no_epg_cinema	DITV Walt Disney
+Xno_epg_cinema	DITV Кинозал О Рыбалке
+no_epg_cinema	DITV Concert
+no_epg_cinema	DITV Пёс
+Xno_epg_cinema	DITV Сериал Жуки
+Xno_epg_cinema	DITV Фильмы С Арнольда Шварценеггера
+Xno_epg_cinema	DITV Зло
+Xno_epg_cinema	DITV Юмористические телешоу
+Xno_epg_cinema	DITV Братья по обмену
+no_epg_cinema	DITV Агент национальной безопасности
+Xno_epg_cinema	DITV Пункт назначения
+no_epg_cinema	DITV Пятницкий
+Xno_epg_cinema	DITV Зловещие мертвецы
+no_epg_cinema	DITV Game of Thrones
+Xno_epg_cinema	DITV Лучшие выпуски Уральские пельмени
+no_epg_cinema	DITV Счастливы вместе
+no_epg_cinema	DITV КЛАССИКА ИНДИЙСКОГО КИНО
+no_epg_cinema	DITV ПАТРИОТ
+Xno_epg_cinema	DITV VHS
+Xno_epg_cinema	DITV Зачарованные
+Xno_epg_cinema	DITV Ходячие мертвецы
+Xminimax-007	MM 007 HD
+Xminimax-flip	MM Flip UHD
+Xminimax-honey	MM Honey HD
+Xminimax-live-planet	MM Live Planet HD
+Xminimax-newfilm1	MM NewFilm 1 HD
+Xminimax-newfilm2	MM NewFilm 2 HD
+Xminimax-newfilm3	MM NewFilm 3 HD
+Xminimax-newfilmru	MM NewFilm RU HD
+Xminimax-ufo	MM UFO HD
+Xminimax-ussr-1941-1945	MM USSR 1941-1945 HD
+Xminimax-ussr-detektiv	MM USSR Детектив HD
+Xminimax-ussr-komedija	MM USSR Комедия HD
+Xminimax-ussr-prikluchenija	MM USSR Приключения HD
+Xminimax-ussr-fantastika	MM USSR Драма HD
+Xminimax-boevik	MM Боевик HD
+Xminimax-boevik_classic	MM Боевик Classic HD
+Xminimax-western	MM Вестерн HD
+Xminimax-voronini	MM Воронины HD
+Xminimax-zatmenie	MM Затмение HD
+Xminimax-istorija	MM История HD
+Xminimax-katastrofa	MM Катастрофа HD
+Xminimax-kiberpunk	MM Киберпанк HD
+Xminimax-comedy_classic	MM Комедия Classic HD
+Xminimax-comedy	MM Комедия HD
+Xminimax-kriminal	MM Криминал HD
+Xminimax-krutie-90-e	MM Крутые 90-е HD
+Xminimax-kungfu	MM Кунг-Фу HD
+Xminimax-mifologija	MM Мифология HD
+Xminimax-nuar	MM Нуар HD
+Xminimax-pogrujenie	MM Погружение HD
+Xminimax-police	MM Полицейский С Рублёвки HD
+Xminimax-prikluchenija	MM Приключения HD
+Xminimax-roskino	MM Роскино HD
+Xminimax-svati	MM Сваты HD
+Xminimax-family1	MM Семейный 1 HD
+Xminimax-family2	MM Семейный 2 HD
+Xminimax-sitkom	MM Ситком HD
+Xminimax-sitkom20	MM Ситком 2.0 HD
+Xminimax-skorost	MM Скорость HD
+Xminimax-sport	MM Спорт HD
+Xminimax-supergeroi	MM Супергерои HD
+Xminimax-triller	MM Триллер HD
+Xminimax-ujastik	MM Ужастик HD
+Xminimax-ujasi-classic	MM Ужасы Classic HD
+Xminimax-ujasi	MM Ужасы HD
+Xminimax-fantastika	MM Фантастика HD
+Xminimax-fobija	MM Фобия HD
+Xminimax-celebrity	MM Celebrity HD
+Xminimax-classic	MM Classic HD
+Xminimax-translation	MM Translation HD
+Xminimax-drama	MM Драма HD
+Xminimax-micromir	MM Микромир HD
+Xminimax-makromir	MM Макромир HD
+Xminimax-megamir	MM Мегамир HD
+Xminimax-ms-prisons	MS Prisons HD
+Xminimax-agata	MM Агата Кристи HD
+Xminimax-st-king	MM Стивен Кинг HD
+X101673	KLI Action HD
+X100938	KLI Kinozakaz
+X100980	KLI Полицейский с Рублёвки
+X99912	KLI Comedy HD
+X100943	KLI Детективы HD
+X100952	KLI DRAMA HD
+X100953	KLI Family HD
+X100954	KLI Fantastic HD
+X99910	KLI Fantasy HD
+X104433	KLI WESTERN FHD
+X101615	KLI Катастрофа FHD
+X99908	KLI Horror FHD
+X99915	KLI Marvel HD
+X99917	KLI Premium HD
+Xklirussian	KLI Russian HD
+Xkliaction	KLI Thriller HD
+X100966	KLI VHS HD
+X100968	KLI Киносерия HD
+X100969	KLI Новинки HD
+X99925	KLI Битва Экстрасенсов
+X99913	KLI СССР HD
+	jk_fargo
+	jk_SexandCity
+	jk_desperate
+Xcps-drama	CPS Drama
+Xcps-comedy	CPS Comedy
+Xcps-action	CPS Action
+Xcps-western	CPS Western
+Xcps-mix	CPS Mix
+Xcps-fiction	CPS Fiction
+Xcps-anime	CPS Anime
+Xcps-ussr	CPS USSR
+Xcps-fresh	CPS Fresh
+Xcps-oscar	CPS Oscar
+Xcps-detective	CPS Detective
+Xcps-jackie	CPS Jackie Chan
+Xvelilla-mordiav	Velilla TV Морские дьяволы HD
+Xvelilla-mordiav2	Velilla TV Морские дьяволы 2 HD
+Xvelilla-ruserial	Velilla TV Русский Сериал HD
+Xvelilla-rusmylo	Velilla TV Русские Мелодрамы HD
+Xvelilla-kuxnia	Velilla TV Кухня + Отель «Элеон» HD
+Xvelilla-domashny	Velilla TV Домашний HD
+Xvelilla-western	Velilla TV Вестерн HD
+Xvelilla-actionwar	Velilla TV Action War Films HD
+Xvelilla-mosgaz	Velilla TV Мосгаз HD
+Xvelilla-bpiter	Velilla TV Бандитский Петербург
+Xvelilla-elenir	Velilla TV Элен и ребята
+Xvelilla-sw	Velilla TV Счастливы вместе
+Xvelilla-sitkom	Velilla TV Ситком HD
+Xvelilla-pirog	Velilla TV ИП Пирогова HD
+Xvelilla-ny	Velilla TV Новогодний
+Xvelilla-balabol	Velilla TV Балабол HD
+Xvelillatvfriends	Velilla TV Friends/Друзья HD
+Xprokino	ProKino
+Xnashe-lubimoe-kino-ua	KINOGRANDE HD
+Xamc	AMC
+	Серіал Україна 1
+	Серіал Україна 2
+Xistorychni-serialy-ua	Історичні серіали HD
+Xcine-plus	Cine+ HD
+Xcine-plus-hit-hd	Cine+ Hit HD
+Xcine-plus-ledend	Cine+ Legend
+Xtvoje-kino-xit	Твоє Кіно Хіт
+Xtvoje-kino-action	Твоє Кіно Action
+Xtvoje-kino-relax	Твоє Кіно Relax
+Xfilmua-drama	FilmUA Drama
+Xhit-boyovyk-ua	Хіт Бойовик HD
+Xhit-komedia-ua	Хіт Комедія HD
+	На Трьох HD
+Xbolt	Bolt HD Украина
+Xkinosweet	Kinosweet
+Xkino-ta-serialy-ua	Кіно та Серіали HD
+Xcps-fresh-ua	CPS Fresh UA
+Xeuro-drama-ua	Euro Drama HD
+Xsweet-kino-ua	Sweet Кiно HD
+Xpremium-comedy-ua	Premium Comedy HD
+	Криваві Квіти HD
+Xsweet-megahit-ua	Sweet Megahit HD
+Xpremium-action-ua	Premium Action HD
+	Полювання на в бивцю HD
+Xromantychy-marafon-ua	Романтичний Марафон HD
+Xaction-prime-ua	Action Prime HD
+Xcinema-family-ua	Cinema Family HD
+Xcinema-megahit-ua	Cinema Megahit HD
+	Життя на трьох HD
+Xcinema-kinohit-ua	Cinema Kinohit HD
+Xcinema-legend-ua	Cinema Legend HD
+Xcinema-prime-ua	Cinema Prime HD
+Xcinema-action-ua	Cinema Action HD
+Xcinema-comedy-ua	Cinema Comedy HD
+Xcinema-horrors-ua	Cinema Horrors HD
+Xcinema-fantasy-ua	Cinema Fantasy HD
+	Містика і Таємниц
+Xdorama-ukrainskoj-ua	Дорами Українською HD
+Xkino-premiere-ua	Kino Premiere HD
+Xkino-action-ua	Kino Action HD
+Xkino-comedy-ua	Kino Comedy HD
+Xkohaniya-na-vizyvannya-ua	Кохання на виживання HD
+X3832-tvii-svit-hd	Твій Світ HD
+XSimson	Joker:Сімсони
+Xgubka_bob	Joker:Губка Боб
+Xjk_love	Joker:Love
+Xjk_Alf	Joker:Альф
+Xjk_futurama	Joker:Футурама
+Xjk_csi_NY	Joker:CSI NY
+Xjk_csi_vegas	Joker:CSI Vegas
+Xjk_csi_m	Joker:CSI Miami
+Xjk_x_files	Joker:Секретні матеріали
+Xjk_Friends	Joker:Друзі
+Xjk_House_Dragon	Joker:Дім Дракона
+Xjk_top2024	Joker:Кращі фільми 2024
+Xjk_Sherlock	Joker:Шерлок
+Xjk_Gostri_Kartuz	Joker:Гострі картузи
+Xjk_Vedmak	Joker:Відьмак
+Xjk_panda	Joker:Панда Кун-фу
+Xjk_formula	Joker:Формула
+Xjk_Tarantino	Joker:Тарантіно
+Xjk_Robocar_Poli	Joker:Робокар Полі
+Xjk_sexsity	Joker:Секс і Місто
+Xjk_Colombo	Joker:Коломбо
+Xjk_American_Dad	Joker:Американський тато
+Xjk_Grifins	Joker:Гріфіни
+Xjk_rusaloshka	Joker:Русалочка
+Xjk_aladin	Joker:Аладдін
+Xjk_Chip_Dale	Joker:Чіп та Дейл
+Xjk_arnold	Joker:Гей Арнольд!
+Xjk_TomJery	Joker:Том та Джеррі
+Xjk_Pepa_pig	Joker:Свинка Пепа
+Xjk_PAW_Patrol	Joker:Щенячий патруль
+Xjk_ducks	Joker:Качині історії
+Xjk_90	Joker:90-ті
+Xjk_ledi_Bag	Joker:Леді Баг і Супер кіт
+Xjk_Poirot	Joker:Пуаро Агати Крісті
+Xjk_Dexter	Joker:Декстер
+Xjk_Castle	Joker:Касл
+Xjk_brookllyn	Joker:Бруклін 9-9
+Xjk_FUBAR	Joker:Фубар
+Xjk_kosty	Joker:Кістки
+Xjk_berega	Joker:Пуститися берега
+Xjk_Mel	Joker:Мел Гібсон
+Xjk_Lie_To_Me	Joker:Теорія брехні
+Xjk_Muhtesem	Joker:Величне століття
+Xjk_Van_Dame	Joker:Ван Дамм
+Xjk_desperate_ukr	Joker:Вітчайдушні домогосподарки
+Xjk_Ben_Holly	Joker:Маленьке королівство Бена і Холлі
+Xjk_Gravity_Falls	Joker:Гравіті Фолз
+Xjk_South_Park	Joker:South Park
+Xjk_Your_mother	Joker:Як я зустрів вашу маму
+Xjk_Big_Bang	Joker:Теорія великого вибуху
+Xjk_Cinema	Joker:Cinema
+Xjk_Cinema2	Joker:Cinema2
+Xjk_gorets	Joker:Горець
+Xjk_Criminal	Joker:Mислити як злочинець
+Xjk_mentalist	Joker:Менталіст
+Xjk_ograblenie	Joker:Пограбування
+Xjk_Heroes	Joker:Герої
+Xjk_korona	Joker:Корона
+Xjk_lost	Joker:Загублені
+Xjk_Black_Mirror	Joker:Чорне дзеркало
+Xjk_biograf	Joker:Біографічне
+Xjk_speed	Joker:Швидкість
+Xjk_Call_Saul	Joker:Краще подзвоніть Солу
+Xjk_pingvins	Joker:Пінгвіни Мадагаскару
+Xjk_Lilo	Joker:Ліло і Стіч
+Xjk_Cinema3	jk_Cinema3
+Xjk_doku_Ukraine	jk_doku_Ukraine
+Xjk_serial	jk_serial
+Xjk_Magic	jk_Magic
+Xjk_90210	jk_90210
+Xjk_Rik_i_Marti	Рік і Марті
+Xjk_dram	jk_dram
+Xjk_fineas	jk_fineas
+Xjk_strah	jk_strah
+Xjk_Sliders	jk_Sliders
+Xjk_Succession	jk_Succession
+Xjk_Money_Heist	jk_Money_Heist
+Xjk_office	jk_office
+Xjk_Scrubs	jk_Scrubs
+Xjk_house_of_cards	Картковий Будинок
+Xjk_element	jk_element
+Xjk_Buffy	jk_Buffy
+Xjk_Melrose_Place	jk_Melrose_Place
+Xjk_Stargate	jk_Stargate
+Xjk_Only_Murders	jk_Only_Murders
+Xjk_detektiv	jk_detektiv
+Xjk_NCIS	jk_NCIS
+Xjk_dark	jk_dark
+Xjk_balance	jk_balance
+Xjk_timon	jk_timon
+Xjk_Cartoon	jk_Cartoon
+Xjk_Flintstones	jk_Flintstones
+XThe_Last_of_Us	The_Last_of_Us
+XHouse_ukr	House_ukr
+Xjk_grimm	jk_grimm
+Xjk_kids	jk_kids
+Xjk_black_cloak	jk_black_cloak
+Xjk_Twin_Peaks	Joker: Twin Peaks
+Xjk_boys	jk_boys
+Xjk_Winx	jk_Winx
+Xfantastika	Joker: Фантастика
+Xjk_Morning_Show	jk_Morning_Show
+Xjk_Ritchie	jk_Ritchie
+Xjk_Scorsese	jk_Scorsese
+XWednesday	Joker: Wednesday
+Xjk_Spilberg	jk_Spilberg
+Xjk_Kopola	jk_Kopola
+Xjk_Skott	jk_Skott
+Xjk_Kameron	jk_Kameron
+Xjk_Besson	jk_Besson
+Xjk_Nolan	jk_Nolan
+Xjk_relax	Релакс
+Xjk_King	jk_King
+Xjk_Crowe	jk_Crowe
+Xjk_Reeves	jk_Reeves
+Xjk_Hemsworth	jk_Hemsworth
+Xjk_Butler	jk_Butler
+Xjk_Kunis	jk_Kunis
+Xjk_Neeson	jk_Neeson
+Xjk_Scorpion	jk_Scorpion
+Xjk_duva	jk_duva
+Xjk_Emeli	jk_Emeli
+Xjk_rizdvo	Різдво
+	Ховаючи колишню HD
+Xbear_tv_dobirka_filmiv	Bear TV Добірка Фільмів UA HD
+Xbear_tv_domashniy_kinozal	Bear TV Домашній Кінозал UA HD
+Xbear_tv_filmmaniya	Bear TV ФільмМанія UA HD
+Xbear_tv_filmovyy_den	Bear TV Фільмовий День UA HD
+Xbear_tv_filmovyy_miks	Bear TV Фільмовий Мікс UA HD
+Xbear_tv_filmy_24	Bear TV Фільми 24 UA HD
+Xbear_tv_film_za_filmom	Bear TV Фільм за Фільмом UA HD
+Xbear_tv_hit_film	Bear TV Хіт Фільм UA HD
+Xbear_tv_kinoatmosfera	Bear TV КіноАтмосфера UA HD
+Xbear_tv_kinobezperervy	Bear TV Кіно Без Перерви UA HD
+Xbear_tv_kinohvylya	Bear TV КіноХвиля UA HD
+Xbear_tv_kinoklub	Bear TV КіноКлуб UA HD
+Xbear_tv_kinokolektsiya	Bear TV КіноКолекція UA HD
+Xbear_tv_kinoliniya	Bear TV КіноЛінія UA HD
+Xbear_tv_kinomarafon	Bear TV КіноМарафон UA HD
+Xbear_tv_kinomiks	Bear TV КіноМікс UA HD
+Xbear_tv_kinonastriy	Bear TV КіноНастрій UA HD
+Xbear_tv_kinoplaneta	Bear TV КіноПланета UA HD
+Xbear_tv_kinoplyus	Bear TV КіноПлюс UA HD
+Xbear_tv_kinopotik	Bear TV КіноПотік UA HD
+Xbear_tv_kinosvit	Bear TV КіноСвіт UA HD
+Xbear_tv_kinotaym	Bear TV КіноТайм UA HD
+Xbear_tv_kinovechir	Bear TV КіноВечір UA HD
+Xbear_tv_kinozal	Bear TV Кінозал UA HD
+Xbear_tv_legendy_kino	Bear TV Легенди Кіно UA HD
+Xbear_tv_megafilm	Bear TV МегаФільм UA HD
+Xbear_tv_movie_ua	Bear TV Movie UA HD
+Xbear_tv_mult_24	Bear TV Мульт 24 UA HD
+Xbear_tv_mult_animatsiya	Bear TV Мульт Анімація UA HD
+Xbear_tv_mult_dytyachyy_svit	Bear TV Дитячий Світ UA HD
+Xbear_tv_mult_hit	Bear TV Мульт Хіт UA HD
+Xbear_tv_mult_kids_kino	Bear TV Kids Кіно UA HD
+Xbear_tv_mult_malyy_ekran	Bear TV Малий Екран UA HD
+Xbear_tv_mult_miks	Bear TV Мульт Мікс UA HD
+Xbear_tv_mult_simeyni	Bear TV Сімейні Мульти UA HD
+Xbear_tv_mult_svit	Bear TV МультСвіт UA HD
+Xbear_tv_mult_zal	Bear TV МультЗал UA HD
+Xbear_tv_nichnyy_seans	Bear TV Нічний Сеанс UA HD
+Xbear_tv_prem_yera	Bear TV Прем'єра UA HD
+Xbear_tv_seans_24	Bear TV Сеанс 24 UA HD
+Xbear_tv_simeynyy_vechir	Bear TV Сімейний Вечір UA HD
+Xbear_tv_svit_kino	Bear TV Світ Кіно UA HD
+Xbear_tv_top_kino	Bear TV Топ Кіно UA HD
+Xbear_tv_ukrayinskyy_seans	Bear TV Український Сеанс UA HD
+Xbear_tv_ulyubleni_filmy	Bear TV Улюблені Фільми UA HD
+Xbear_tv_vechirnye_kino	Bear TV Вечірнє Кіно UA HD
+Xbear_tv_velyke_kino	Bear TV Велике Кіно UA HD
+Xbear_tv_velykyy_ekran	Bear TV Великий Екран UA HD
+Xbear_tv_vybir_glyadacha	Bear TV Вибір Глядача UA HD
+Xbear_tv_zolota_kolektsiya	Bear TV Золота Колекція UA HD
+Xbcu-ultra4k	BCU Ultra 4K
+Xbcu-premiere-4k	BCU Premiere Ultra 4K
+Xbcu-prazdniki-hdr	BCU Праздники HDR
+Xkino-ultra-hd	Кино UHD 4k
+Xcineman-relax	CineMan Relax 4K
+Xultra-hd-cinema	Cinema UHD
+Xbox-premiere4k	BOX Premiere 4K
+Xbox-serial4k	BOX Serial 4K
+Xbox-remast-plus-4k	BOX Remast+ 4K
+Xbox-remast-4k	BOX Remast 4K
+Xbox-relax	BOX Relax 4K
+X100965	KLI UHD 4K
+X100969	KLI Новинки 4K Ultra HD
+Xyosso-sovfilm4k	YOSSO TV Советские фильмы 4K
+Xyosso-4k	YOSSO TV 4K
+Xbear-tv-megakadr-ru-uhd	Bear TV МегаКадр RU UHD
+Xbear-tv-zolotoj-ekran-ru-uhd	Bear TV Золотой Экран RU UHD
+Xbear-tv-kinovremja-ru-uhd	Bear TV КиноВремя RU UHD
+Xbear-tv-kinomir-ru-uhd	Bear TV КиноМир RU UHD
+Xbear-tv-hitovyj-ekran-ru-uhd	Bear TV Хитовый Экран RU UHD
+Xbear-tv-filmonavt-ru-uhd	Bear TV Фильмонавт RU UHD
+Xbear-tv-kinogorizont-ru-uhd	Bear TV КиноГоризонт RU UHD
+Xbear-tv-sjuzhet-tv-ru-uhd	Bear TV Сюжет ТВ RU UHD
+Xbear-tv-kadr-plus-ru-uhd	Bear TV Кадр Плюс RU UHD
+Xbear-tv-kinopuls-ru-uhd	Bear TV КиноПульс RU UHD
+Xbear-tv-ekran-24-ru-uhd	Bear TV Экран 24 RU UHD
+Xbear-tv-nochnoj-seans-ru-uhd	Bear TV Ночной Сеанс RU UHD
+Xbear-tv-premiera-live-ru-uhd	Bear TV Премьера Live RU UHD
+Xbear-tv-kinomarshrut-ru-uhd	Bear TV КиноМаршрут RU UHD
+Xbear-tv-legendy-ekrana-ru-uhd	Bear TV Легенды Экрана RU UHD
+Xbear-tv-kinovolna-ru-uhd	Bear TV КиноВолна RU UHD
+Xbear-tv-kinoorbita-ru-uhd	Bear TV КиноОрбита RU UHD
+Xbear-tv-galaktika-kino-ru-uhd	Bear TV Галактика Кино RU UHD
+Xbear-tv-kinosfera-ru-uhd	Bear TV КиноСфера RU UHD
+Xbear-tv-kinodrajv-ru-uhd	Bear TV КиноДрайв RU UHD
+Xbear-tv-blokbaster-tv-ru-uhd	Bear TV Блокбастер ТВ RU UHD
+Xbear-tv-film-kanal-ru-uhd	Bear TV Фильм Канал RU UHD
+Xbear-tv-kinolinija-ru-uhd	Bear TV КиноЛиния RU UHD
+Xbear-tv-kinozvezda-ru-uhd	Bear TV КиноЗвезда RU UHD
+Xbear-tv-kinoarena-ru-uhd	Bear TV КиноАрена RU UHD
+Xbear-tv-ekran-buduschego-ru-uhd	Bear TV Экран Будущего RU UHD
+Xbear-tv-kinonova-ru-uhd	Bear TV Кино Нова RU UHD
+Xbear-tv-kinofokus-ru-uhd	Bear TV КиноФокус RU UHD
+Xbear-tv-filmpotok-ru-uhd	Bear TV ФильмПоток RUUHD
+Xbear-tv-kinomiks-ru-uhd	Bear TV КиноМикс RU UHD
+Xbear-tv-kinoklassika-ru-uhd	Bear TV КиноКлассика RU UHD
+Xbear-tv-superseans-ru-uhd	Bear TV СуперСеанс RU UHD
+Xbear-tv-kinodom-ru-uhd	Bear TV КиноДом RU UHD
+Xbear-tv-kinoplaneta-ru-uhd	Bear TV КиноПланета RU UHD
+Xbear-tv-kinonoch-ru-uhd	Bear TV КиноНочь RU UHD
+Xbear-tv-kinoportal-ru-uhd	Bear TV КиноПортал RU UHD
+Xbear-tv-ekran-premium-ru-uhd	Bear TV Экран Премиум RU UHD
+Xbear-tv-kinosvet-ru-uhd	Bear TV КиноСвет RU UHD
+Xbear-tv-filmekspress-ru-uhd	Bear TV ФильмЭкспресс RU UHD
+Xbear-tv-park-kino-ru-uhd	Bear TV Парк Кино RU UHD
+Xbear-tv-vremja-kino-ru-uhd	Bear TV Время Кино RU UHD
+Xbear-tv-kinomajak-ru-uhd	Bear TV КиноМаяк RU UHD
+Xbear-tv-kinobaza-ru-uhd	Bear TV КиноБаза RU UHD
+Xbear-tv-filmzona-ru-uhd	Bear TV ФильмЗона RU UHD
+Xbear-tv-kinoimperija-ru-uhd	Bear TV КиноИмперия RU UHD
+Xbear-tv-ekran-hit-ru-uhd	Bear TV Экран Хит RU UHD
+Xbear-tv-linija-kino-ru-uhd	Bear TV Линия Кино RU UHD
+Xbear-tv-kinoritm-ru-uhd	Bear TV КиноРитм RU UHD
+Xbear-tv-seans-24-ru-uhd	Bear TV Сеанс 24/7 RU UHD
+Xbear-tv-kinomanija-ru-uhd	Bear TV Киномания RU UHD
+Xvelilla-cinema4k	Velilla TV Cinema 4K
+Xvelilla-xfiles4k	Velilla TV The X-Files 4K
+Xeurosport1	Eurosport
+Xeurosport1	Eurosport 50fps
+Xeurosport1	Eurosport HD
+Xeurosport2	Eurosport 2
+Xeurosport2	Eurosport 2 50fps
+Xeurosport2	Eurosport 2 HD
+Xeurosport-3-pl	Eurosport 3 [PL]
+Xeurosport-4-pl	Eurosport 4 [PL]
+Xmatch-premier	Матч! ПРЕМЬЕР
+Xmatch-premier	Матч Премьер HD
+Xmatch-arena	Матч Арена
+Xmatch-arena	Матч! Арена HD
+Xmatch-planeta	Матч! Планета
+Xmatch-tv	Матч ТВ
+Xmatch-tv	Матч! HD
+Xmatch-tv	Матч! 50fps
+Xmatch-boets	Матч! Боец HD
+Xmatch-nash-sport	МАТЧ! Страна
+Xmatch-nash-sport	Матч! Страна HD
+Xmatch-igra	Матч! Игра
+Xmatch-igra	Матч! Игра HD
+Xmatch-football1	Матч! Футбол 1 HD
+Xmatch-football1	Матч Футбол 1
+Xmatch-football2	Матч! Футбол 2 HD
+Xmatch-football3	Матч! Футбол 3 HD
+Xmegogo-sport	Megogo Спорт HD
+Xsetanta-prem-ua	Setanta Sports Premium HD
+Xsetanta-ua	Setanta Sports Ukraine
+Xsetanta-plus-ua	Setanta Sports+ Ukraine
+Xsetanta-sports	Setanta Sports 1 HD
+Xsetanta-sports-plus	Setanta Sports 2 HD
+Xsetanta-kz	Setanta Qazaqstan
+Xsetanta-md	Setanta Sports HD MD
+Xsuspilne-sport-ua	Суспільне Спорт
+Xdivisport	DiviSport
+Xdynamo-kyiv-tv	Dynamo Kyiv TV
+Xfootball-ru	Футбол
+Xfootball-ru	Футбол HD
+Xviasat-sport	Viju+ Sport
+Xviasat-sport	Viju+ Sport HD
+Xokko-sport	Окко Спорт HD
+Xokko-football	Окко Футбол HD
+Xokko-sport-2	Окко.Прайм Спорт
+Xokko-chemp	Окко Чемпионат
+Xstart-triumf	Старт Триумф HD
+Xstart	Старт HD
+Xstart-basket	Старт Баскет HD
+Xkxl	КХЛ
+Xkxl-hd	KHL Prime
+Xkxl-hd	КХЛ HD
+Xxokkejny	Хоккейный
+Xbox-tv	Бокс ТВ
+Xsport1-ua	Sport 1 UA
+Xsport2-ua	Sport 2 UA
+Xsport3-ua	Спорт 3 UA
+Xsport4-ua	Sport 4 UA
+Xsila	Сила HD
+Xnba-tv	NBA TV
+Xfootbolny	Мяч
+Xavto-plus	Авто Плюс
+Xextreme-sports	Extreme Sports
+Xsportivny	Спортивный
+Xvoleybol	Волейбол HD
+Xufc	UDAR
+	UFC TV
+Xm1global	MMA-TV HD
+	X-Stream
+Xequalympic	Equalympic HD
+Xrussky-ekstrim	Русский Экстрим
+Xtochka-otryva	Точка отрыва
+Xavto24	Авто 24
+Xfightbox-hd	FightBox
+Xfastfunbox-hd	Fast&FunBox HD
+Xmaincast-sport	Maincast Sport HD
+1889	Tennis+ HD
+Xtennis-cnl-us	Tennis Channel
+	Tennis Channel 2 HD
+Xupltv	UPL.TV HD
+Xupltv1	УПЛ ТВ 1
+Xupltv2	УПЛ ТВ 2
+Xupltv3	УПЛ ТВ 3
+Xkazsport	Qazsport HD
+Xqsport-kz	QSport 2 Arena
+Xq-sport-ext	Q Sport League
+Xsport-plus-kz	Sport+ Qazaqstan HD
+Xbox-sportcast-live1	BOX Sport 1 live HD
+Xbox-sportcast-live2	BOX Sport 2 live HD
+Xbox-sportcast-live3	BOX Sport 3 live HD
+Xbox-sportcast-live4	BOX Sport 4 live HD
+Xbox-sportcast-live5	BOX Sport 5 live HD
+Xbox-sportcast-live6	BOX Sport 6 live HD
+Xbox-sportcast-live7	BOX Sport 7 live HD
+Xbox-sportcast-live8	BOX Sport 8 live HD
+Xbox-sportcast-live9	BOX Sport 9 live HD
+Xbox-sport-10-live	BOX Sport 10 live 4K
+Xbein-sport-1-fr	BeIN Sports 1 HD FR
+Xbein-sport-2	BeIN Sports 2 HD FR
+Xbein-sport-3	BeIN Sports 3 HD FR
+Xbein-sport-4	BeIN Sport 4 HD
+Xbein-sports-xtra-us	BeIN Sports Xtra HD
+Xbt-sport1	TNT Sport 1 HD
+Xbt-sport2	TNT Sport 2 HD
+Xbt-sport3	TNT Sport 3 HD
+Xpremier-sports-1-uk	Premier Sports 1 HD
+Xpremier-sports-2-uk	Premier Sports 2 HD
+Xdazn-fast-de	DAZN Fast
+	DAZN 1 DE
+	DAZN 2 DE
+Xsky-sports-mix	Sky Sports Mix
+Xno_epg_sport	Movistar Formula 1
+Xno_epg_sport	Fox Sport 1 HD
+Xno_epg_sport	Fox Sport 2 HD
+Xsky-sport-bl1	Sky Sport Bundesliga HD
+Xno_epg_sport	Live Sport 1 HD
+Xno_epg_sport	Live Sport 2 HD
+Xno_epg_sport	Football Live 1
+Xno_epg_sport	Football Live 2
+Xno_epg_sport	Football Live 3
+Xno_epg_sport	Football Live 4
+Xno_epg_sport	Football Live 5
+Xno_epg_sport	Football Live 6
+Xno_epg_sport	Football Live 7
+Xno_epg_sport	Football Live 8
+Xno_epg_sport	Football Live 9
+Xno_epg_sport	Football Live 10
+Xno_epg_sport	Football Live 11
+Xno_epg_sport	Football Live 12
+Xno_epg_sport	Football Live 13
+Xno_epg_sport	VIP Sport 1
+Xno_epg_sport	VIP Sport 2
+Xno_epg_sport	VIP Sport 3
+Xno_epg_sport	VIP Sport 4
+Xno_epg_sport	VIP Sport 5
+Xno_epg_sport	VIP Sport 6
+Xno_epg_sport	VIP Sport 7
+Xno_epg_sport	VIP Sport 8
+Xno_epg_sport	VIP Sport 9
+Xno_epg_sport	VIP Sport 10
+Xno_epg_sport	VIP Sport 11
+Xno_epg_sport	VIP Sport 12
+Xno_epg_sport	VIP Sport 13
+Xno_epg_sport	ViP Sport 14
+Xno_epg_sport	ViP Sport 15
+Xno_epg_sport	ViP Sport 16
+Xno_epg_sport	ViP Sport 17
+Xno_epg_sport	Betking Live 1
+Xno_epg_sport	Betking Live 2
+Xno_epg_sport	Betking Live 4
+Xno_epg_sport	Betking Live 5
+Xno_epg_sport	Betking Live 3
+Xno_epg_sport	Fint Ga 1
+Xno_epg_sport	Fint Ga 2
+Xno_epg_sport	Fint Ga 3
+Xno_epg_sport	Fint Ga 4
+Xno_epg_sport	Pimple TV 1
+Xno_epg_sport	Pimple TV 2
+Xno_epg_sport	Pimple TV 3
+Xno_epg_sport	Pimple TV 4
+Xno_epg_sport	Pimple TV 5
+Xno_epg_sport	Pimple TV 6
+Xbox-beonedge	BOX Be ON Edge HD
+Xbox-beonedge1live	BOX Be ON Edge 1 Live HD
+Xbox-beonedge2live	BOX Be ON Edge 2 Live HD
+Xbox-sportcast-live1	BOX SportCast Live 1 HD
+Xbox-sportcast-live2	BOX SportCast Live 2 HD
+Xbox-sportcast-live3	BOX SportCast Live 3 HD
+Xbox-sportcast-live4	BOX SportCast Live 4 HD
+Xbox-sportcast-live5	BOX SportCast Live 5 HD
+Xbox-sportcast-live6	BOX SportCast Live 6 HD
+Xbox-sportcast-live7	BOX SportCast Live 7 HD
+Xbox-sportcast-live8	BOX SportCast Live 8 HD
+Xbox-sportcast-live9	BOX SportCast Live 9 HD
+Xbox-sport-11-live	BOX Sport 11 Live 4K
+Xbox-sport-12-live	BOX Sport 12 live HD
+Xbox-sport-13-live	BOX Sport 13 live HD
+Xbox-sport-14-live	BOX Sport 14 live HD
+Xbox-sport-15-live	BOX Sport 15 live HD
+	MMA Junkie
+Xdiema-sport-1	Diema Sport HD
+Xdiema-sport-2	Diema Sport 2 HD
+Xdiema-sport-3	Diema Sport 3 HD
+Xsporttvplus-pt	Sport TV+ [PT]
+Xsporttv1-pt	Sport TV 1 [PT]
+Xsporttv2-pt	Sport TV 2 [PT]
+Xsporttv3-pt	Sport TV 3 [PT]
+Xsporttv4-pt	Sport TV 4 [PT]
+Xsporttv5-pt	Sport TV 5 [PT]
+Xsporttv6-pt	Sport TV 6 [PT]
+Xm-plus-deport-es	M+ Deportes ES
+Xeleven-sport1-pt	DAZN 1 PT
+Xdazn1-es	DAZN 1 [ES]
+Xdazn2-es	DAZN 2 [ES]
+Xdazn-laliga-es	DAZN LaLiga HD ES
+Xdazn-laliga2-es	DAZN LaLiga 2 HD ES
+Xplay-sport-1-be	Play Sports 1 [BE]
+Xplay-sport-2-be	Play Sports 2 [BE]
+Xarena-premium-1	Arena Premium 1 HD
+Xarena-premium-2	Arena Premium 2 HD
+Xarena-premium-3	Arena Premium 3 HD
+Xarena-premium-4-rs	Arena Premium 4 HD
+Xarena-premium-5-rs	Arena Premium 5 HD
+Xarena-fight	Arena Fight
+Xtsn1-ca	TSN 1
+Xtsn2-ca	TSN 2
+Xtsn3-ca	TSN 3
+Xtsn4-ca	TSN 4
+Xtsn5-ca	TSN 5
+Xvelilla-wc1966	Velilla TV World Cup 1966
+Xvelilla-wc1970	Velilla TV World Cup 1970
+Xvelilla-wc1974	Velilla TV World Cup 1974
+Xvelilla-wc1978	Velilla TV World Cup 1978
+Xvelilla-wc1982	Velilla TV World Cup 1982
+Xvelilla-wc1986	Velilla TV World Cup 1986
+Xvelilla-wc1998	Velilla TV World Cup 1998
+Xvelilla-wc1990	Velilla TV World Cup 1990
+Xvelilla-wc1994	Velilla TV World Cup 1994
+Xvelilla-wc2002	Velilla TV World Cup 2002
+Xvelilla-wc2006	Velilla TV World Cup 2006
+Xvelilla-wc2010	Velilla TV World Cup 2010
+Xvelilla-wc2014	Velilla TV World Cup 2014
+Xvelilla-wc2018	Velilla TV World Cup 2018
+Xvelilla-wc2022	Velilla TV World Cup 2022 HD
+Xvelilla-wc2026	Velilla TV World Cup 2026 HD
+Xvelilla-euro1984	Velilla TV EuroCup 1984
+Xvelilla-euro1988	Velilla TV EuroCup 1988
+Xvelilla-euro1992	Velilla TV EuroCup 1992
+Xvelilla-euro1996	Velilla TV EuroCup 1996
+Xvelilla-euro2000	Velilla TV EuroCup 2000
+Xvelilla-euro2004	Velilla TV EuroCup 2004
+Xvelilla-euro2008	Velilla TV EuroCup 2008 HD
+Xvelilla-euro2012	Velilla TV EuroCup 2012 HD
+Xvelilla-euro2016	Velilla TV EuroCup 2016 HD
+Xvelilla-euro2020	Velilla TV EuroCup 2020 HD
+Xvelilla-euro2024	Velilla TV EuroCup 2024 HD
+Xvelilla-fifa-cwc2025	Velilla TV FIFA Club World Cup 2025 HD
+Xvelilla-legendmatch	Velilla TV Legendary Matches HD
+fifapluseng	FIFA+ HD (England)
+fifaplusesp	FIFA+ HD (Spain)
+fifaplususa	FIFA+ HD (USA)
+fifaplusfrench	FIFA+ HD (French)
+fifaplusgerman	FIFA+ HD (German)
+fifaplushispanamerica	FIFA+ HD (Hispan America)
+fifaplusitaly	FIFA+ HD (Italy)
+fifaplusportugal	FIFA+ HD (Portugal)
+fifapluswomen	FIFA+ Women HD
+	Top Barca
+	Man City 24/7
+Xsport1-baltic	Sport 1 Baltic
+	TNT Sports 4 HD
+Xv-sport-ultrahd	V Sport Ultra HD
+Xnhl-network-us	NHL Network
+	HBO Boxing
+	Go3 Sport 1 HD
+	Go3 Sport 2 HD
+	Go3 Sport Open HD
+Xsky-sports-tennis	Sky Sports Tennis
+Xsky-sports-football	Sky Sports Football UK
+Xdiscovery-channel	Discovery Channel HD
+Xid-xtra-eu	ID Xtra HD
+Xnational-geographic	National Geographic HD
+Xnational-geographic	National Geographic
+Xnat-geo-wild	Nat Geo Wild HD
+Xanimal-planet-eu	Animal Planet HD
+Xdocubox-hd	DocuBox HD
+Xhgtv	HGTV HD
+Xhd-life	HD Life
+Xhistory-viasat-en	Viasat History HD CEE
+Xviasat-nature-cee	Viasat Nature
+Xviasat-explore-cee	Viasat Explore
+Xviasat-history	Viasat History HD
+Xviasat-explore-best	Viasat Explore Best HD
+Xviasat-nature-best	Viasat Nature Best HD
+Xviasat-history-best	Viasat History Best HD
+Xviasat-explore	Viju Explore HD
+Xviasat-history	Viju History HD
+Xviasat-nature	Viju Nature HD
+Xviasat-nature-history-hd	Viju+ Planet HD
+Xtlc	TLC HD
+Xbig-planet	Big Planet HD
+Xtravel-channel	Travel Channel HD
+Xrtg-hd	RTG HD
+Xhistory-ru	History HD
+Xh2	H2 HD
+Xthe-explorers	The Explorers
+Xtravel-adventure	Travel+Adventure HD
+Xtravel-xp-hd	Travel XP HD
+Xtravel-xp-hd	Travel XP 4K
+Xglazami-turista	Глазами туриста HD
+Xprikluchenia-hd	Приключения HD
+Xbolshaya-azia	Большая Азия HD
+Xpoexali	Поехали HD
+Xlapki-live	Лапки.LIVE HD
+Xzhivaya-priroda	Живая природа HD
+Xoxotnik-i-rybolov	Рыболов
+Xoxotnik-i-rybolov-hd	Охотник и рыболов HD
+Xoxota-i-rybalka	Охота и Рыбалка
+Xdialogi-o-rybalke	Диалоги о рыбалке
+Xdikaya-oxota-hd	Дикая охота HD
+Xdikaya-rybalka-hd	Дикая рыбалка HD
+Xcontinent-e	Continent E
+Xzagorodnaya-zhizn	Загородная Жизнь
+Xzagorodny	Загородный
+Xusadba	Усадьба
+Xzagorodny-int	Загородный International
+Xdikiy	Дикий
+Xarsenaltv	Арсенал HD
+Xmuzhskoy	Мужской
+Xnauka-20	Наука 2.0
+Xmoya-planeta	Моя Планета
+Xmoya-planeta	Планета HD
+Xsovsek	Совершенно секретно
+Xkto-est-kto	Кто есть кто
+Xistoria	История
+X365-dnej	365 дней ТВ
+Xpsixologia-21	Психология 21
+Xvoprosy-i-otvety	Вопросы и ответы
+X360-podmoskovie	360°
+Xoruzhie	Оружие
+Xterra-ru	Terra
+Xterra-ru	Terra HD
+Xdomashnie-zhivotnye	Домашние Животные
+Xocean-tv	Ocean TV
+Xsea-tv	Sea TV HD
+Xgalaxy-tv	Galaxy
+Xmorskoy	Моя стихия
+Xteleputeshestvia	Телепутешествия
+Xv-mire-zhivotnyx-hd	В мире животных HD
+Xeureka-hd	Первый Космический HD
+Xterra-inkognita	Терра Инкогнита HD
+Xone-planet	One Planet HD
+Xchemodan	Чемодан ТВ HD
+	Континент Е
+Xcctv-ru	CGTN Русский
+Xbox-docu	BOX Docu HD
+Xbox-travel	BOX Travel HD
+Xcuriosity-stream	Curiosity Stream HD
+Xege-tv	ЕГЭ ТВ
+Xdrive	Драйв
+Xkluch	Ключ
+Xtexno-24	Т24
+Xrtg-tv	RTG TV
+Xzoopark	Зоопарк
+Xmir-uvlecheniy	Кто Куда
+Xminimax-otkritiya	MM Открытия HD
+Xmuseum-4k	Museum 4K
+Xglazami-turista-4k	Глазами туриста 4K
+Xquadro4k	Quadro 4K
+	Орел и Решка
+Xvelilla-cattv	Velilla TV CatTV 4K
+	DITV 4К
+	DITV Дикая природа 4К
+	DITV Кулинария
+Xraz1	RAZ 1
+Xraz2	RAZ 2
+Xneizvestnaya-rosia	Неизвестная Россия HD
+Xnasha-tema	Наша тема HD
+Xmir-vokrug	Мир вокруг HD
+Xvkus	Вкус HD
+	Женский Журнал HD
+Xrus-istoria	Русская История HD
+Xnano-tv	Нано
+	RT Док HD
+Xnauchpop	Научпоп
+	Океан ТВ
+Xno_epg	Документалки
+Xtravel-and-adventure	Travel&Food HD
+Xrybalka	Рыбалка
+Xrybalka	Рыбалка HD
+Xtrofey	Трофей HD
+X6sotok	6 соток
+Xdacha	Дача HD
+	Про Київ
+Xznajem24	Знаєм 24
+	Невигадані Історії HD
+X36-6-tv	36.6 HD
+	Машина часу
+Xquiz-tv	Quiz TV
+Xepoque	Світло HD
+Xnauka	Наука
+Xterra	Терра
+Xfauna	Фауна
+Xmason-tv	Масон ТВ
+Xsvit-plus-ua	Світ+
+Xutravel	UTravel
+Xzagubleny-svit-plus-ua	Загублений світ
+Xone-planet-plus	One Planet + HD
+Xtrofey-premium	Трофей Premium HD
+Xsvit-navyvorit-plus-ua	Світ навиворіт+ HD
+	Мультфільми для малечі HD
+Xnickelodeon-ru	Nickelodeon HD
+Xnick-jr	Nick Jr.
+Xgulli-girl	Gulli
+Xjimjam	Jim Jam
+Xbaby-tv	Baby TV
+Xducktv	Duck TV
+Xtiji	Tiji TV
+Xsts-kids-hd	СТС kids
+Xsts-kids-hd	СТС Kids HD
+Xcartoon-network	Cartoon Network
+Xcartoon-classics	Cartoon Classics
+Xniki-kids	NIKI Kids
+Xniki-junior	NIKI Junior
+Xdetsky-mir	Детский мир
+Xdetsky	Уникум
+	Cartoonito
+	JTX Online
+Xliova	Лёва HD
+Xbubokko-tv	БубОкко ТВ
+no_epg_mult	Мультфильмы
+Xmagic-disney	Magic Disney
+	CHD-TV СоюзМультфильм
+	Мультимейшн
+Xsmaylik-tv	Смайлик ТВ
+Xpingvin-lolo	Пингвин Лоло
+Xpovnyi-mult-ua	Повний Мульт
+	Мульт-Stream HD
+Xbcu-kids	BCU Kids HD
+Xbcu-multserial	BCU Мультсериал
+Xbcu-kids-plus	BCU Kids+ HD
+Xbcu-kids-4k	BCU Kids 4K
+Xbcu-little	BCU Little HD
+X39798	KBC-Союзмультзал
+X38589	KBC-Family Animation HD
+Xyosso-kids	YOSSO TV Kids
+Xkidstv	Kids TV
+Xumka	Умка
+Xkarusel	Карусель
+Xmult	Мульт
+Xmultimania	Мультимания
+Xmalysh	СуперГерои
+Xv-gostiax-u-skazki	В гостях у сказки
+Xkarusel-int	Карусель Int
+Xpixel	Пиксель HD
+Xpixel	Пиксель
+Xplusplus	Плюс Плюс
+Xda-vinci	Da Vinci Learning
+Xsweet-multfilmy-ua	Sweet Мультфільми HD
+Xani	Ani
+Xcine-plus-kids	Cine+ Kids
+Xginger-hd	Капитан Фантастика
+X2na2	2x2
+	Ералаш
+Xkinokazka	KinoKazka
+Xmama	Мама
+Xchizhik	Чижик
+Xradost-moya	Радость моя
+Xdetskoe-kino	Детское кино HD
+Xo_	О!
+Xtiptop	ТипТоп HD
+Xlale	Lale
+Xcartoons-90	Cartoons 90
+Xcartoons-short	Cartoons Short
+Xcartoons-big	Cartoons Big
+Xfanhd	FAN HD
+Xbox-anime	BOX Anime HD
+Xbox-m-serial	BOX M.Serial HD
+Xminimax-ussr-skazki	MM USSR Сказки HD
+Xminimax-walt-disney	MM Walt Disney HD
+Xcineman-kids4k	CineMan KIDS 4K
+Kklimult	KLI Мультики HD
+X99935	KLI Looney Tunes
+X99934	KLI Tom and Jerry
+X100941	KLI Альф
+X100942	KLI Винни Пух и его друзья
+X100945	KLI Простоквашино
+X100944	KLI Лунтик
+X100946	KLI Утиные Истории
+X100947	KLI Черепашки-Ниндзя
+X100948	KLI Черный Плащ
+X100949	KLI Чип и Дейл
+X99914	KLI Kids FHD
+Xcps-mult	CPS Cartoon
+Xvelilla-cartoondisney	Velilla TV Cartoons Disney 4K
+Xvelilla-detsky	Velilla TV Детский HD
+Xvelilla-tij	Velilla TV Том и Джерри HD
+no_epg_mult	DITV Союзмултфилм
+no_epg_mult	DITV Сборник мультфильмов сказок
+no_epg_mult	DITV Детский канал
+no_epg_mult	DITV Детский досуг
+no_epg_mult	DITV Фиксики  4К
+no_epg_mult	DITV Мультфильмы для малышей
+no_epg_mult	ONE
+no_epg_mult	ONE +2
+no_epg_mult	ONE +4
+no_epg_mult	ONE +7
+Xkvn-tv	КВН ТВ
+Xtvoetv-humor	ТВОЁ ТВ HD - ЮМОР
+Xtvoyo-tv-hd	ТВОЁ ТВ HD
+Xluxury-hd	Luxury HD
+Xzal-suda	Зал суда
+Xntv-pravo	НТВ Право
+Xbobior	Бобер
+Xzakon-tv	Закон
+X8kanal-eu	8 канал
+Xfashion-tv	Fashion TV HD
+Xfashionbox-hd	FashionBox
+Xdoktor	Доктор
+Xzdorovoe-tv	Здоровое ТВ
+Xteatr	Театр
+Xkuxnia-tv	Кухня ТВ
+Xeda-hd	FoodTime
+Xpervy-vegetariansky	Первый вегетарианский
+Xfood-network	Food Network HD
+Xsoyuz	Союз
+Xtbn-ru	ТБН
+Xuspex	Успех
+Xnostalgia	Ностальгия
+Xzhivi	Живи!
+Xsarafan	Сарафан
+Xspas	Телеканал СПАС
+Xtri-angela	Три Ангела
+Xangel-tv	Angel TV
+Xenglish-club-tv	English Club TV
+Xanekdottv	Анекдот ТВ
+Xappetitny	Аппетитный HD
+	Инсайт ТВ UHD
+Xcnn	CNN
+Xcnbc-europe	CNBC
+Xeuronews	Euronews RU
+Xeuronews-en	Euronews EN
+Xbloomberg	Bloomberg
+	NTD News
+Xrtd-ru	RT Doc
+Xmir-24	Мир 24
+Xrussia-today	Russia Today
+Xfrance-24	France 24
+Xrussia-today	Russia Today Doc HD
+Xdozhd	Дождь
+Xostwest	OstWest
+Xostwest24	OstWest24
+X4ever-music	4ever Music HD
+Xzhara	Жара HD
+Xzhara	Жара
+Xno_epg_music	FON TV
+Xmuztv	МУЗ
+Xtnt-music	Fon Music
+Xeuropa-plus-tv	Европа Плюс ТВ
+Xmegogo-live	Megogo Live HD
+Xbridge-tv-dance	Bridge TV hits
+Xbridge-tv-rock	Bridge TV Rock
+Xbridge-tv-classic	Bridge TV Classic
+Xbridge-hd	Bridge TV Deluxe
+Xbridge-tv	Bridge TV
+Xbridge-tv-shlager	Bridge TV Шлягер
+Xinrating	InRating TV HD
+Xmuzwar	Muzvar HD
+Xmooz-hits-ro	Mooz Hits
+Xtrace-brasil	Trace Brasil HD
+Xtrace-latina-fr	Trace Latina
+Xmezzo	Mezzo
+Xmezzo-live-hd	Mezzo Live HD
+Xclassic-music	Classic Music HD
+Xno_epg_music	Radio Capital TV
+Xshanson-tv	Шансон ТВ
+Xmultimuzyka	Мультимузыка
+Xru-tv	RU.TV
+Xmuzyka-pervogo	Музыка
+Xm1-ua	M1 HD
+Xm2-ua	M2 HD
+Xo2tv	О2ТВ
+Xla-minor	Музыка Live
+Xbridge-tv-ruxit	Bridge TV русский хит
+Xmcm-top	MCM Top
+Xno_epg_music	Viva Latino
+Xno_epg_music	Black
+Xno_epg_music	Наше Ретро
+Xnashe-music-hd	Наше music HD
+Xno_epg_music	UA.Music HD
+Xeu-music	EU.Music HD
+Xiconcerts	iConcerts
+Xno_epg_music	Новое Радио
+Xradio-strana-fm-tv	Страна FM
+Xstars-tv	Stars.TV
+Xno_epg_music	100% NL TV HD
+Xmusicbox	Music Box
+Xmusicbox-dance	Music Box Dance
+Xmusicbox-classic	Music Box Classic
+Xmusicbox-hits	Music Box Hits
+Xmusicbox-sexy	Music Box Sexy
+Xmusicbox	Music Box Gold
+Xmusicbox-80s	MusicBox 80s
+Xmusicbox-90s	MusicBox 90s
+Xmusicbox-00s	Music Box 00s
+Xrussian-musicbox	MusicBox Russia HD
+Xmusicbox-ua-hd	MusicBox UA HD
+Xno_epg_music	СуперДискотека 90-х
+Xmatur-tv	Матур ТВ
+Xno_epg_music	V2Beat TV
+Xnow-rock	Now Rock
+Xnow80s	Now 80s
+Xnow70s	Now 70s
+Xonemuz	Первый Музыкальный BY
+Xno_epg_music	Happy Radio
+Xetno-kanal-ua	Етно канал HD
+X4fun-gold	4Fun Kids
+X4fun-dance	4Fun Dance
+X4fun	4fun.TV
+Xno_epg_music	KroneHit TV
+Xno_epg_music	Impact TV Dance
+Xdeluxe-dance-de	Deluxe Dance
+Xdeluxe-rap-de	Deluxe Rap HD
+Xbox-music-4k	BOX Music 2 4K HDR
+Xno_epg_music	Best of Dance TV
+Xno_epg_music	Oxygen Music HD
+Xno_epg_music	Tech House | Algorhythm
+Xno_epg_music	House Floor
+Xno_epg_music	MNML | The deeper side of Tech and House
+Xno_epg_music	Музыка 1 International
+Xno_epg_music	Музыка 2 International
+Xno_epg_music	EDM Mainstage
+Xdeluxe-music-de	Deluxe Music
+Xno_epg_music	Ment Pop
+Xno_epg_music	Ocko HD
+Xno_epg_music	Company TV
+Xno_epg_music	Kiss Kiss
+Xeskatv	Eska TV HD
+Xeskatv-rock	Eska Rock TV HD
+X39824	KBC-НАШ ROCK
+Xyosso-musichits	YOSSO TV Music Hits
+Xbox-music-4k	BOX Music 4K
+X99939	KLI NOSTALGIA
+X99938	KLI Retro
+Xrfm-tv-fr	RFM TV HD
+X1hd-music	1HD Music
+Xno_epg_music	Energy Music HD
+Xno_epg_music	Total Music Dance
+Xno_epg_music	Total Music Concerts
+Xno_epg_music	Total Music 2000s
+Xmixm-tv	MIXM HD
+Xno_epg_music	Impact TV 2
+Xno_epg_music	Tele 7 Music
+Xno_epg_music	Activa TV
+Xno_epg_music	Hype Radio TV
+Xno_epg_music	Enjoy Television
+Xno_epg_music	Radio Contact
+Xviva-rus	VIVA TV Russia
+Xno_epg_music	VEVO 90S
+Xno_epg_music	Retro Music
+Xno_epg_music	Fun Radio TV
+Xno_epg_music	PAI Музика
+Xno_epg_music	Muzzik TV
+Xtv538-nl	TV538 [NL]
+Xno_epg_music	RITSA TV
+Xno_epg_music	RTL 102.5 Disco
+Xno_epg_music	RTL 102.4 Radio Zeta
+Xmtv-live-us	MTV Live HD
+Xveles-mafon	VeleS Магнитофон
+Xno_epg_music	Kiss HD
+Xno_epg_music	M2o TV
+Xno_epg_music	IBIZA TV
+Xno_epg_music	Afrobeats TV
+XTMF RUS	TMF Rus
+Xno_epg_music	TMF
+Xno_epg_music	Music Top
+Xno_epg_music	ММТВ
+Xno_epg_music	NRG 91 Music HD
+Xtvm3-ch	TVM3 [CH]
+Xaiva	AIVA HD
+Xno_epg_music	RTL 102.5 Traffic
+Xno_epg_music	RTL 102.5 Best
+Xno_epg_music	RTL 102.5 Napulè
+Xno_epg_music	RTL 102.5 Caliente
+Xno_epg_music	RTL 102.5 Bro&Sis
+Xno_epg_music	RTL 102.5 Radio Visione
+Xno_epg_music	CHD-TV Rock HD
+Xno_epg_music	Record Rock
+Xno_epg_music	Record Гоп
+Xno_epg_music	Record Big Hits
+Xrock-tv-ro	Rock TV HD RO
+Xmuztv	МузТВ
+Xno_epg_music	Record Rissian Mix
+Xvelilla-eurodance90s	Velilla TV Eurodance 90s
+Xvelilla-rusdance	Velilla TV Russiandance 90s
+Xvelilla-magentamusik	Velilla TV Magenta Musik Festivals HD
+Xvelilla-poprockconc	Velilla TV Pop And Rock Concerts HD
+Xvelilla-hardheavyconc	Velilla TV Hard And Heavy Concerts HD
+Xno_epg_music	FomixTV
+Xclubland-uk	Clubland TV
+Xno_epg_music	PMC
+Xno_epg_music	PMC Royale
+Xm6-music-fr	M6 Music
+Xvantage-music	Vantage Music
+Xvantage-dance	Vantage Dance
+Xvantage-rock	Vantage Rock
+Xvantage-classic	Vantage Classic
+Xno_epg_music	Infinity
+Xno_epg_music	70-80 TV
+Xdeejaytv-it	Deejay TV [IT]
+Xno_epg_music	Blues TV
+Xno_epg_music	DITV Клипы 90х
+Xno_epg_music	DITV Русский рок
+Xno_epg_music	DITV Шансон
+Xno_epg_music	DITV Дискотека 80-90
+Xno_epg_music	VB Русская Попса 80х-90х
+Xno_epg_music	VB Eurodance Hits 90s
+Xno_epg_music	VB Romantic and Ballads
+Xbelarus1	Беларусь 1 HD
+Xbelarus2	Беларусь 2 HD
+Xbelarus3	Беларусь 3 HD
+Xbelarus4-vitebsk	Беларусь 4 Витебск
+Xbelarus5	Беларусь 5 HD
+Xbelsat	Белсат
+Xtro	Союзный
+Xbelarus24	Беларусь 24
+Xrtr-belarus	РТР Беларусь HD
+Xrtr-belarus	РТР HD
+Xstv-by	СТВ HD
+Xstv-by	СТВ
+Xont-by	ОНТ HD
+Xont-by	ОНТ
+Xsport-tv-by	Спорт ТВ [BY]
+X8kanal-by	8 канал Беларусь
+Xntv-belarus	НТВ Беларусь HD
+Xmir	Мир HD
+Xmir24	Мир 24 HD
+Xtv3-by	ТВ3 Беларусь
+Xzvyazda-by	Звязда
+Xskif-vitebsk	СкиФ Витебск
+Xminsk-tv	Яснае ТВ HD
+	+TV
+Xvitebsk	Витебск
+Xpervy-info-by	Первый Информационный HD
+	Центр BY
+Xru-tv-by	RU.TV
+Xsvetloe-tv	Светлое ТВ
+Xtro	Белмуз
+X2-kanal-mogilev	ТВ2 Могилев
+Xtv1-lt	TV1 HD
+Xtv3-lt	TV3 HD
+Xtv6-lt	TV6 HD
+Xtv8-lt	TV8 HD
+Xltv1	LTV1
+Xltv7	LTV7
+Xbtv	BTV HD
+Xlnk	LNK HD
+Xlrt-tv	LRT HD
+Xlietuvos-ryto-televizija	Lietuvos ryto TV HD
+Xtv3-plus-lt	TV3 Plus
+Xlrt-kultura	LRT Plius HD
+Xbalticum-tv	Balticum TV HD
+Xbalticum-platinum	Balticum Platinum HD
+Xbalticum-auksinis	Balticum Auksinis HD
+Xinfo-tv	Info TV HD
+Xdelfi-tv	Delfi TV HD
+Xtv1000-premium	Viasat Kino World HD
+Xfilmzone-lt	Filmzone Plus HD
+Xfilmzone-lt	Filmzone HD
+Xepik-drama	Epic Drama
+Xtv1000-cee	Go3 Films HD
+Xkidzone	Kidzone Max HD
+Xkidzone	Kidzone Mini HD
+Xnick-jr-baltic	Nick Jr. Baltic
+Xnickelodeon-baltic	Nickelodeon Baltic
+Xsport1-lt	Sport 1 HD
+Xtvplay-sports	Go3 Sport 1 HD
+Xtvplay-sports-plus	Go3 Sport 2 HD
+Xtv3-sport-3	Go3 Sport 3 HD
+Xtv3-sport-open	Go3 Sport Open HD
+Xmovify-kino	Movify Kino
+Xmovify-series	Movify Series
+Xmovify-history	Movify History
+RadioSWHTV.lv@SD	Radio SWH TV
+ReTV.lv@SD	Re TV
+Xsea-tv	Sea TV
+TVJurmala.lv@SD	TV Jūrmala
+Xlnt	TV3 Life
+Xtv3-lv	TV3 HD
+Xtv6-lv	TV6
+Xtv6-lv	TV6 HD
+Xltv1	LTV1 HD
+Xltv7	LTV7 HD
+X3-plus-latvia	TV3 Plus HD
+Xlnt	TV3 Life HD
+Xtv1000-premium	Go3 Films HD
+X360-lv	360 TV HD
+Xnick-jr-baltic	Nick Jr HD
+Xotv-lv	OTV HD
+Xre-tv	Re:TV HD
+XTV.Jūrmala.(Skatītāju.izvēle).lv	TV Jurmala HD
+Xlrt-klasika-lt	LRT Klasika [LT]
+Xlrt-lituanica	LRT Lituanica
+Xlrt-opus-lt	LRT Opus [LT]
+Xlrt-radijas-lt	LRT Radijas [LT]
+	M-1
+Xbtv	BTV
+	LRT TV LT
+Xetv-ee	ETV
+Xetv2-ee	ETV 2
+Xetv-plus-ee	ETV+ HD
+Xkanal-2-ee	Kanal 2
+Xtv3-ee	TV3
+Xtv1000-cee	Viasat Kino
+Xsony-channel-ee	Duo 3
+Xkanal-12-ee	Duo 5
+Xkanal-11-ee	Duo 4
+Xeesti-kanal	Eesti Kanal
+	TLC
+	Investigation Discovery
+	Канал 7
+Xnational-geographic-baltic	National Geographic
+Xrtl	RTL HD DE
+Xrtl	RTL UHD
+X76673	RTL Live HD DE
+X76804	RTL Passion HD
+X76755	RTL Zwei HD
+Xsky-sport-hd2	Sky Sport 2 HD DE
+Xsat1	Sat.1 HD DE
+X76716	SAT.1 Gold HD
+Xsky-sport-aus	Sky Sport Austria HD DE
+Xsky-sports-f1	Sky Sports F1 HD
+Xsky-sports-golf	Sky Sport Golf HD
+Xsky-sport-hd1	Sky Sport 1 HD DE
+X10785	Sky Sport Mix
+X10634	Sky Sport Tennis HD
+Xsky-sport-news	Sky Sports News HD
+X10880	Sky Sport Premier League
+	Euronews
+X401577	Sport 1 HD
+XeSports1.de	ESports 1
+X76619	Eurosport 1 HD
+Xtnt-serie-de	SAT.1 emotions HD
+X10908	Sky Crime
+X401732	Sky One HD
+X10918	Sky Showcase HD
+X10640	Sky Nature
+X10620	Sky Documentaries
+X76663	Sky Krimi HD
+Xsky-cinema-premieren	Sky Cinema Premieren HD
+Xsky-cinema-action	Sky Cinema Action HD
+Xsky-cinema	Sky Cinema Classics HD
+X321554	Sky Cinema Highlights
+Xsky-atlantic	Sky Atlantic HD DE
+X76742	Comedy Central HD DE
+X76662	Universal TV HD DE
+XSyfy.de	Syfy HD DE
+Xvox	VOX HD DE
+X76806	Warner TV Serie HD
+X76679	Warner TV Comedy HD
+X76645	Warner TV Film HD
+X76649	Phoenix HD
+X76634	History HD DE
+X76699	TLC HD
+	One Terra HD
+X76767	Toggo HD
+X76763	Cartoon Network DE
+X76786	Disney HD DE
+X76615	Jukebox
+X76766	13th Street
+X76674	Das Erste HD
+Xarte-hd	arte HD DE
+X76718	ZDFinfo HD
+X76739	ZDFneo HD
+Xzdf	ZDF HD DE
+X76614	SIXX HD DE
+X76725	Kabel Eins classic HD
+Xprosieben	ProSieben HD DE
+Xprosieben-maxx	ProSieben Maxx HD DE
+	ProSieben Sat.1 UHD
+X76625	WELT HD DE
+X76787	NITRO HD
+X76624	Romance TV DE
+	SERIEN + HD
+	Club 3
+X76682	3 Sat HD DE
+X76748	NDR HD DE
+X76648	HR HD DE
+X76794	Bibel TV HD
+	Aristo TV
+X76745	Anixe HD DE
+X76706	ORF 1 HD
+X76616	ORF 2 HD
+	ORF 2 EUROPE
+X76734	ORF 3 HD
+X76810	ATV DE
+X76638	ATV 2 DE
+X76680	KIKA HD DE
+	Crime Time HD
+X76667	Crime + Investigation
+X76697	QVC HD
+X76618	QVC ZWEI HD
+	QVC STYLE HD
+X182674	DF1 HD
+	Just Cooking HD
+	Just Fishing HD
+	ClipMyHorse.TV
+X100304	oe24.TV HD
+X76675	Heimatkanal
+X123.tv.de	1-2-3.tv HD
+	Hope TV
+X76737	HSE Extra HD
+	Handystar TV HD
+	TV1 OOE NEU
+	ServusTV HD Oesterreich
+	ARD alpha HD
+	SR Fernsehen HD
+	tagesschau24 HD
+	WAIDWERK
+	Stimmungsgarten TV
+	ShopLC HD
+	Melodie TV NEU
+	R9 Oesterreich HD
+	i24 News
+Xערוץ.9.שידור.חי.il	Channel 9 HD
+channel11.il	Channel 11
+channel-12-il	Channel 12
+channel-13-il	Channel 13
+	Channel 14 HD
+X991603	Keshet 12 HD
+X991604	Reshet 13 HD
+X991622	now 14 HD
+X991612	Channel 24 HD
+X991612	Channel 24
+X991576	Kan 11 HD
+XHotIsraeliCinema.il	Hot Israeli cinema HD
+X991584	Hot Cinema 1 HD
+X991585	Hot Cinema 2 HD
+X991586	Hot Cinema 3 HD
+X991587	Hot Cinema 4 HD
+X991620	HOT Comedy Central HD
+X991599	Hot 3 HD
+X991590	HOT Senior HD
+Xערוץ.8.שידור.חי.il	Hot 8 HD
+X991791	Turkish Drama 2
+X1792	Turkish drama 3
+X991613	Turkish Dramas HD
+	Hot Entertainment HD
+X991611	Hot HBO HD
+XBollywood.Series.il	BollyWood HD
+Xyes.Docu.HD.il	Yes Docu HD
+Xyes.Movies.Action.il	Yes TV Action
+Xyes.Movies.Comedy.il	Yes Movies Comedy HD
+Xyes.Movies.Drama.il	Yes Movies Drama HD
+Xyes.TV.Comedy.il	Yes TV Comedy HD
+Xyes.TV.Drama.il	Yes TV Drama HD
+Xyes.Israeli.Cinema.HD.il	YES Israeli Cinema HD
+	Yes TV Cinema
+Xyes.Movies.Kids.il	Yes Movies Kids HD
+	Logi
+X991583	HOT Zone HD
+XLifeStyle.il	The Good Life
+X991600	Yam Tiсhoni HD
+XViva.Istanbul.(Viva.Plus).il	Viva plus
+XViva.Telenovelas.(Viva).il	Viva
+XViva.Vintage.il	Viva Vintage
+XHumorChannel.il	Humor Channel HD
+XFoodNetwork.il	Food Network
+	Junior
+	Baby TV
+	Luli TV
+XYoyo.il	YoYo
+XNickJr.il	Nick Jr
+	Nickelodeon
+X991589	Hop!
+XTravelChannel.il	Travel Channel
+XNatGeoWild.il	Nat Geo Wild HD
+XNationalGeographic.il	National Geographics HD
+X991598	Discovery Channel HD
+XHistoryChannel.il	History HD
+X991631	Animal Planet IL
+X991780	Makan 33 IL
+XKnessetChannel.il	Knesset Channel
+X991623	One HD
+X991784	One 2 HD
+XONEDoco.il	One Doco HD
+XEdgeSport.il	Edge Sport HD
+X991787	Sport 1 HD
+X991796	Sport 2 HD
+X991788	Sport 3 HD
+X991783	Sport 4 HD
+X991606	Sport 5 HD
+X991790	Sport 5 Stars HD
+X5Gold.il	Sport 5 Gold
+X991605	Sport 5 Plus HD
+X991593	Sport 5 Live HD
+X5Sport4K.il	Sport 5 4K
+Xsport6-il	Sport 6
+	Reality HD
+XWiz.il	Wiz
+XHealthChannel.il	Health Channel
+XTheStyleChannel.il	Free Tv Lifestyle HD
+XZoom.il	Zoom
+X991781	Foody HD
+XFoodNetwork.il	Food Network HD
+X991573	Home Plus
+	Shelanu TV
+	Hala TV
+hidabrot.il	Hidabroot
+	Kabala
+2711	Hinuhit
+	Kan Educational
+	PLUS+
+	Kabbalah
+	FOMO
+Xrai-1	RAI 1 HD
+Xrai-2	RAI 2 HD
+Xrai-3	RAI 3 HD
+Xrai-4	RAI 4 HD
+Xrai-5	RAI 5 HD
+Xrai-gulp	RAI Gulp HD
+Xrainews24	RAI News 24 HD
+Xrai-yoyo	RAI YOYO HD
+Xrai-storia	RAI Storia HD
+Xrai-movie	RAI Movie HD
+	RAI Scuola HD
+Xrai-sport-hd	RAI Sport+ HD
+	Rai 4K
+Xla-5	LA 5 HD
+	Rakuten TV Action
+	Rakuten TV Comedy
+	Rakuten TV Drama
+	Film Top - Rakuten TV
+	LaC
+	LaC On Air
+	TV 2000
+	Esperia TV
+	Canale 7 HD
+Xitalia-2	Italia 2 News
+	Canale 2
+	BeJoy Kids
+	Super!
+	50 Canale
+	RTP 50 HD
+	Tele One 16
+	Telepace 1
+	Telepace 2
+	La 7 HD
+	FM Italia TV
+Xnove	Nove
+Xreal-time	Real Time
+Xwarner-tv	Warner TV
+Xgiallo	Giallo
+Xdmax	DMAX
+Xcomedy-play	Comedy Play
+Xantena-monden	Antena Monden
+	TV8
+	RSI LA 1 HD
+	RSI LA 2 HD
+	Top Crime HD
+	Focus HD
+	LA 1 HD ES
+	LA 2 HD ES
+	24 Horas ES
+	Telecinco HD ES
+	Antena 3 HD ES
+	Cuatro HD ES
+	ETB 1 HD ON
+	ETB 2 HD ON
+	TVE int
+	Mijas TV
+	Sony Cine HD ES
+	Paramount Channel
+	Cine Friki
+	Crimenes Reales
+	BBC Series HD
+	Cine Pride
+	Cine Canal
+	TNT Novelas
+	Fox ES
+	Rakuten TV Top
+	ENT Channel
+	Discovery
+	Travel XP
+	Nat Geo
+	History 2
+	LA 8
+	Star Channel
+	Canal 33 Madr
+	12 Do
+	TVG
+	Aragon TV int
+	TVG Galicia
+	Lancelot TV
+	TV Clan HD
+	Disney Channel
+	A TPA
+Xdeutsche-welle-eu	Deutsche Welle
+	France 24 España
+	Teledeporte HD ES
+	3Cat info
+	Runtime Series
+	Runtime Action
+	Historia Vida
+	Canal Malaga
+	Infast
+	Negocios TV
+	Actualidad 360
+	Caracol Mix
+	1+1 News
+	1+1 Travel
+	Todo Novelas
+	Aguila Roja
+	Runtime
+	Runtime Comedia
+	Runtime Triller
+	Runtime Crime
+	Runtime Romance
+	Runtime Familia
+	Film Co
+	Todo Pasion
+Xpolsat	Polsat HD
+Xpolsat2	Polsat 2
+Xtvn-pl	TVN HD
+Xtvp-polonia	TVP Polonia
+XTVN.7.HD.pl	TVN Siedem HD
+Xtvn-style-pl	TVN Style HD
+Xtvp1	TVP 1 HD
+Xtvp2	TVP 2 HD
+Xtvp3	TVP 3 HD
+Xtvp-kultura	TVP Kultura
+XTVP.Rozrywka.pl	TVP Rozrywka
+Xtv4-pl	TV4 HD PL
+Xtv6-pl	TV6 HD PL
+	Republika TV
+XBBC.Lifestyle.HD.pl	BBC Lifestyle HD
+XBBC.Brit.HD.pl	BBC Brit HD
+X13ulica-pl	13 Ulica HD
+Xtvn24-pl	TVN 24 HD
+Xtvp-info	TVP INFO HD
+Xpolsat-news	Polsat News
+Xpolsat-news-2	Polsat News 2
+Xpolsat-film	Polsat Film HD PL
+Xtvp-seriale	TVP Seriale HD
+XEpic.Drama.HD.pl	Epic Drama HD
+Xpolsat-play	Polsat Play HD PL
+Xpolsat-cafe	Polsat Cafe HD PL
+XCBS.Europa.pl	CBS Europa HD
+XE!.Entertainment.HD.pl	E! Entertainment
+Xteletoon-pl	TeleToon+ HD
+XRomance.TV.HD.pl	Romance TV HD
+Xwarner-pl	Warner TV
+Xcinemax	Cinemax HD
+Xcinemax2	Cinemax 2 HD
+Xcanal-pl-film	CANAL+ Film HD
+Xcanal-pl-family	CANAL+ Family HD
+Xcanal-pl-seriale	CANAL+ Seriale HD
+Xfilmbox-action-pl	FilmBox Action HD PL
+Xfilmbox-extra-pl	FilmBox Extra HD PL
+Xhbo-hd	HBO HD
+Xhbo2-hd	HBO2 HD
+Xhbo3-hd	HBO3 HD
+XSCI.FI.HD.pl	SciFi HD
+	Red Carpet International
+Xplanete-pl	Planete+ HD PL
+Xpolsat-viasat-nature	Polsat Viasat Nature HD
+Xdiscovery-channel-pl	Discovery Channel HD PL
+Xdiscovery-life-pl	Discovery Life HD PL
+Xdiscovery-historia-pl	Discovery History HD PL
+XID.HD.pl	ID Investigation Discovery PL
+Xh2-pl	History 2 HD
+Xhistory-pl	History HD
+Xtvp-historia	TVP Historia HD
+Xtvp-polonia	TVP Polonia HD
+Xtravel-channel-pl	Travel Channel HD
+Xcanal-pl-kuchnia	CANAL+ Kuchnia HD
+Xtvp-sport	TVP Sport HD
+Xeleven-sports-1	Eleven Sports 1 4K
+Xeleven-sports-1	Eleven Sports 1 HD
+Xeleven-sports-2	Eleven Sports 2 HD
+Xeleven-sports-3	Eleven Sports 3 HD
+Xactive-family-pl	Active Family HD
+Xeurosport1-pl	Eurosport 1 HD PL
+Xeurosport2-pl	Eurosport 2 HD PL
+XGolf.Channel.HD.pl	Golf Channel
+Xfightbox-hd	FightBox HD
+Xextreme-sports	Extreme Sport
+Xpolsat-sport	Polsat Sport
+Xpolsat-sport-extra	Polsat Sport 2
+Xpolsat-sport-extra	Polsat Sport 3
+Xpolsat-sport-pr1	Polsat Sport Premium 1 HD
+Xpolsat-sport-pr2	Polsat Sport Premium 2 HD
+Xpolsat-sport-pr3	Polsat Sport Premium 3 HD
+Xpolsat-sport-pr4	Polsat Sport Premium 4 HD
+Xpolsat-sport-pr5	Polsat Sport Premium 5 HD
+Xpolsat-games	Polsat Games HD
+Xpolsat-sport-fight	Polsat Sport Fight
+XZOOM.TV.HD.pl	Zoom TV
+XPolo.TV.HD.pl	Polo TV
+	TV Luban
+Xsundance-pl	Sundance HD
+XPULS.2.HD.pl	Puls 2 HD
+XVOX.Music.TV.pl	Vox Music TV HD
+Xpolsat-music	Polsat Music HD
+Xparamount-network-pl	Paramount Network
+	FilmBox+ Hits
+	FilmBox+ Festival
+X1TV_GE	1 TV GE
+X1sport-ge	1TV Sport [GE]
+	TV 36
+XTV25	TV 25
+Ximedi	Imedi TV
+XPalitra_news	Palitra News
+XGDS	GDS TV
+XAdjara	Adjara TV
+	Mega TV
+XRcheuli	Rcheuli TV
+XObiektivi	Obiektivi TV
+	Konservatorebi
+XTVPirveli	Pirveli
+XRustavi2	Rustavi 2
+XQartuli_Arkhi	Qartuli TV
+XQartuli_Arkhi	Qartuli Arkhi
+XComedyArkhi	Comedy Arkhi
+XPosTV	Pos TV
+XBatumi	Batumi TV
+	Batumi 2
+XFormula	Formula
+XMarao	Marao
+	Kavkasia TV
+Xenkibenki	Enki Benki
+XSamepo_arkhi	Samepo Arkhi
+	Odishi TV
+XPuls	Pulsi TV
+XSdasuTV	Sdasu TV
+XErtsulovneba	Ertsulovneba
+XAgrogaremo	Agrogaremo
+XGuria_TV	Guria TV
+	Shoni TV
+	Dia TV
+XTV4	TV4
+XGurjaani	Gurjaani TV
+XMarneuli_TV	Marneuli TV
+XBMG	BMG
+XImervizia	Imervizia
+Xargo	Argo TV
+XEURONEWS_GE	Euronews Georgia
+XSilkDocumentary	Silk Documentary
+XSilkKids	Silk kids
+XSilkHollywoodMovies	Silk Hollywood Movies
+XSilkMovieCollection	Silk Movie Collection
+XRioni	Rioni
+XRioni2	Rioni 2
+XSilk_Universal	Silk Universal
+XSilk1	Silk Sport 1
+XSilk2	Silk Sport 2
+XSilk3	Silk Sport 3
+Xsetanta1-ge	Setanta Sports 1
+XSetanta Sports 2	Setanta Sports 2
+Xsetanta3-ge	Setanta Sports 3
+XMusicBoxGE	MusicBox Georgia
+XStereoPlus	Stereo Plus
+	EURONEWS GEORGIA HD
+	BBB HD
+	Channel Five
+	Aia TV
+	Mze TV
+	Radio Afxazetis
+	Trialeti
+	Mall TV
+	Radio Imedi
+	Parvana TV
+Xmoldova-1	Moldova 1 HD
+Xmoldova-2	Moldova 2 HD
+	We Sport
+	A TV
+Xagro-tv-md	Agro TV [MD]
+	Moldova TV
+	Star TV
+	Global 24
+	Gurinel HD
+	Busuioc TV
+Xn4	N4
+	Jurnal TV HD
+	Disney MD
+	Noroc HD
+	Cinema 1 HD
+	One TV HD MD
+	Privesc.eu HD MD
+	Pro TV Chisinau HD
+	VB TV
+	7TV MD
+	Rlive HD
+	TVN HD
+	Tezaur HD
+	Exclusiv TV MD
+	Global 24 MD
+	TV8 HD MD
+	TVR Moldova MD
+	GRT MD
+	NTS MD
+	Hit FM
+	TSV
+	Vocea Basarabiei MD
+	Radio Moldova
+	Radio Moldova Muzical
+	Radio Moldova Tineret
+XБНТ1.bg	BNT 1 [BG]
+XБНТ2.bg	BNT 2 [BG]
+XБНТ3.bg	BNT 3 [BG]
+XБНТ4.bg	BNT 4 [BG]
+XNova.TV.bg	Nova HD
+	Soul&Pepper TV HD
+	Kids Stars HD
+	Rai 1 HD
+	ARTE
+	FashionBox HD
+	Wness TV HD
+XbTV.bg	bTV
+XKinoNova.bg	Kino Nova HD
+XDiema.bg	Diema
+XDiema.Family.bg	Diema Family HD
+XbTV.Action.bg	bTV Action
+XbTV.Comedy.bg	bTV Comedy
+XbTV.Cinema.bg	bTV Cinema
+XNational.Geographic.bg	National Geographic
+XNat.Geo.Wild.bg	Nat Geo Wild
+	This is Bulgaria
+	The Fishing&Hunting Channel HD
+XNova.Sport.bg	Nova Sport
+XDIEMA.SPORT.bg	Diema Sport HD
+XDIEMA.SPORT.2.bg	Diema Sport 2 HD
+XDIEMA.SPORT.3.bg	Diema Sport 3 HD
+XMax.Sport.1.bg	Max Sport 1 HD
+XMax.Sport.2.bg	Max Sport 2 HD
+XMax.Sport.3.bg	Max Sport 3 HD
+XMax.Sport.4.bg	Max Sport 4 HD
+XNickelodeon.bg	Nickelodeon
+XNick.Jr.bg	Nick Jr
+XCNN.bg	CNN
+X24.Kitchen.bg	24 Kitchen
+XEuronews.bg	Euronews Bulgaria
+XBulgaria.ON.AIR.bg	BG on AIR
+Xskat.bg	ТВ Скат
+Xcodefashion.bg	CodeFashion HD
+XPlaneta.bg	Планета HD BG
+XПланета.Фолк.bg	Планета Фолк
+XФен.ТВ.bg	FEN HD
+	Тянков Ориент
+	Балканика
+	Родина ТВ
+	Фен Фолк
+	DSTV
+	BOX TV
+	Magic TV
+Xlove-nature-4k	Love Nature HD
+city-news-toronto	City News Toronto
+	Adult Swim
+XDisney.Channel.Canada.-.East.ca	Disney Channel
+XTreehouse.ca	Treehouse
+XYTV.(Youth.Television).-.East.ca	YTV
+	NTV Live Stream
+XICI.Tele.(CBFT-DT).Montréal,.QC.ca	ICI Television
+	Ontario Parliament Network Live Stream
+	Amazing Discoveries TV Live Stream
+XAcasa.ro	Acasa HD
+XAcasa.Gold.ro	Acasa Gold HD
+XA7TV.ro	A7 HD
+XEuronews.Romania.ro	Euronews HD
+XAgro.TV.ro	Agro TV
+	Arges TV
+	Atomic Academy TV
+	Atomic TV
+XAlfa.Omega.TV.ro	Alfa omega HD
+XAMC.ro	AMC
+XAntena.1.ro	Antena 1
+XAntena.3.CNN.ro	Antena 3
+XAntena.3.CNN.ro	Antena 3 HD
+XAntena.Stars.ro	Antena stars
+XAntena.Stars.HD.ro	Antena Stars HD
+	Antena Monden
+XAXN.Spin.ro	AXN Spin
+XAXN.HD.ro	AXN HD
+XAXN.White.ro	AXN White
+XAXN.Black.ro	AXN Black
+	Bolywood
+XTV1000.ro	TV 1000
+	Bucuresti TV HD
+XKanal.D.HD.ro	Kanal D HD
+XKanal.D.ro	Kanal D
+XCredo.TV.ro	Credo TV
+XDigi.Sport.1.HD.ro	Digi sport 1 HD
+XDigi.Sport.2.HD.ro	Digi sport 2 HD
+XDigi.24.HD.ro	Digi24
+XDiscovery.Channel.ro	Discovery
+XDisney.Channel.ro	Disney channel
+XDisney.Junior.ro	Disney Junior
+XCartoonito.ro	Cartoonito
+XCartoon.Network.ro	Cartoon Network
+XDuck.TV.HD.ro	Duck
+XE!.Entertainment.HD.ro	E! Entertainment HD RO
+XEtno.TV.HD.ro	Etho
+XEpic.Drama.ro	Epic Drama HD
+XEMI.TV.HD.ro	Emi HD
+XEurosport.1.HD.ro	Eurosport HD
+XEurosport.2.HD.ro	Eurosport 2 HD
+XSport.Extra.ro	Sport Extra HD
+XFILM.CAFE.HD.ro	Film Cafe
+	Fishing&Hunting RO
+XHappy.Channel.HD.ro	Happy Kids
+XKiss.TV.ro	Kiss
+XMinimax.ro	Minimax
+XMusic.Channel.ro	Music Channel
+XNational.Geographic.HD.ro	National Geographic
+XNational.Geographic.Wild.HD.ro	Nat Geo Willd HD
+XNational.TV.ro	National TV
+XNational.24.Plus.ro	National 24 Plus
+	Jim Jam Ro
+Xprima-tv-ro	Prima TV RO
+	PRO Cinema HD
+	ProTV
+	ProTV HD
+	Realitatea+
+	Romania TV
+	Tataf
+	Telestar 1
+	TFavorit
+	TV paprika
+	TVR1 HD
+	TVR2
+	TVR3
+	TVR Iasi
+	Traditional TV
+	Warner TV HD
+Xprima-sport-1	Prima Sport 1 HD
+Xprima-sport-2	Prima Sport 2 HD
+Xprima-sport-3	Prima Sport 3 HD
+Xprima-sport-4	Prima Sport 4 HD
+Xprima-sport-5	Prima Sport 5 HD
+	Comedy Play
+XKontra.gr	Kontra HD
+Xaction24-gr	Action 24 GR
+XATTICA.gr	Attica
+XALERT.gr	Alert
+Xalpha-gr	Alpha GR
+Xant1-gr	Ant 1 GR
+Xmega-gr	Nea TV
+Xstar-gr	Star GR
+	Montreal Greek TV
+	Polar HD
+	Jihočeská televize
+Xretro-music-cz	Retro Music Television
+	Šláger Original
+	Šláger Premium
+XHBO.hu	HBO HU
+XHBO.2.hu	HBO 2 HU
+XHBO.3.hu	HBO 3 HU
+XHIR.TV.hu	HirTV HU
+XHistory.Channel.hu	History HU
+XJocky.TV.hu	Jocky TV HU
+XMoziverzum.hu	Moziverzum HU
+XSpektrum.hu	Spektrum HU
+XATV.hu	ATV HU
+363.port.hu	ATV Extra HU
+XCool.TV.hu	Cool HU
+XFilmBox.Stars.hu	FilmBox Stars HU
+XFilm.Café.hu	Film Cafe HU
+XFilmbox.Family.hu	Filmbox Family  HU
+XRTL.hu	RTL HU
+XSpíler1.TV.hu	Spiler TV HU
+XTV2.hu	TV2 HU
+XViasat.Nature.hu	Viasat Nature HU
+XMinimax.hu	Minimax HU
+XNicktoons.hu	Nicktoons HU
+XNickelodeon.hu	Nickelodeon HU
+XSuper.TV2.hu	SuperTV2 HU
+	Direct One HU
+XIzaura.TV.hu	Izaura TV HU
+XMuzsika.TV.hu	Muzsika TV HU
+XSorozat+.hu	Sorozat+ HU
+XRTL.GOLD.hu	RTL GOLD HU
+XRTL.KETTŐ.hu	RTL KETTO HU
+XRTL.HÁROM.hu	RTL HAROM HU
+XCinemax.2.hu	Cinemax2 HU
+XBBC.Earth.hu	BBC Earth HU
+XAuto.Motor.Sport.TV.hu	National Geographic HD HU
+XSláger.TV.hu	Slager TV HU
+XFilm.Mánia.hu	Film Mania HU
+XFilmbox.Extra.HD.hu	FilmBox Extra HD HU
+XViasat.Explore.hu	Viasat Explore HD HU
+XViasat.History.hu	Viasat History HU
+XLifeTv.hu	Life TV HU
+XAnimal.Planet.HD.hu	Animal Planet HU
+XDiscovery.Channel.hu	Discovery HU
+XID:.Investigation.Discovery.hu	ID Investigation Discovery HU
+XNational.Geographic.Wild.HD.hu	Nat Geo Wild HU
+XDikh.TV.hu	Dikh TV HU
+XSpektrum.Home.hu	Spektrum Home HU
+XAréna4.hu	Arena4 HU
+Xhgtv	HGTV HD HU
+XCartoon.Network.hu	Cartoon Network HU
+XDuna.TV.hu	Duna HU
+Xm4.hu	M4 HU
+XLove.Nature.hu	Love Nature HD HU
+XFilm+.hu	Film+ HU
+	Magyar ATV HU
+XMagyar.Mozi.TV.hu	Magyar Mozi TV HU
+XMozi+.hu	Mozi+ HU
+XDuna.World.hu	Duna World / M4 Sport+ HU
+Xsport-1-hu	Sport 1 HU
+Xsport-2-hu	Sport 2 HU
+XSpíler2.TV.hu	Spiler 2 HU
+Xm1.HD.hu	M1 HU
+Xm2.HD.hu	m2 Petofi HU
+XMatch.4.hu	MATCH4 HD HU
+XEurosport.HD.hu	Eurosport HU
+XEurosport.2.HD.hu	Eurosport 2 HU
+Xm4sport-hu	M4 Sport HU
+	Disney
+	Nick Jr
+	TV2 Kids
+	Kolyokklub
+	Fem 3
+	TV 4 HU
+	AMC HU
+	Cinemax HU
+	AXN
+	AXN Black
+	Viasat 3 HU
+	Viasat 2
+	Viasat 6
+	Prime
+	Fishing And Hunting
+Xhistory	History
+	Travel Channel
+	Story 4
+	Galaxy 4
+	Max 4
+X07ceb1ac6be64075dded2510c27e0c6e	Nova Sport 1 HD
+X366a88cf3a4bab603ef6408966546e71	Nova Sport 2 HD
+X4bbd04b8c84805428618645d943fc28d	Nova Sport 3 HD
+X6edcad12e88ffac3da0cacb565970775	Nova Sport 4 HD
+X7845ca0015c718657d785b311edf5079	Nova Sport 5 HD
+X1ee5b7ce8676fe322a8bb63f097f8c9a	Arena Sport 1 HD
+X29310a006ce41c9fb5cca14f333849fb	Arena Sport 2 HD
+X18e7a585715561d4bb2606977deb20f6	Sport 1 HD
+X703d414b1e8d7eee864115685ee47e01	Sport 2 HD
+X3981fa886a1704937afd96d87ea46ef1	RTVS SPORT HD
+Xeacbd3c220de39cfa7c855755d1291cf	JOJ Sport HD
+X6fda506ca37562e7c8a37011eecb6995	CANAL+ Sport (CZ)
+Xba551cee37d621f3a459d798ae881e5e	CANAL+ Sport (SK)
+Xba674f276a1f7dbe4c756d9ea0b50a38	CANAL+ Sport 2 (SK)
+Xfad8ef045fa357781cfb3163d4b45a09	Golf Channel
+	AMC
+	AXN White
+	HRT1
+	HRT Int.
+	Atv Antwerpen
+	HLN Live
+XEclipsTV.be	Eclips TV
+XKetnet.be	Ketnet
+	Ment Pop
+	Play Nieuw
+XPlay.Fictie.be	Play Fictie
+XPlay.Actie.be	Play Actie
+XPlay.Reality.be	Play Reality
+	Sport 10 Belgium HD
+Xvtm.be	VTM HD
+XVTM2.be	VTM 2 HD
+XVTM.3.be	VTM 3
+XVTM.4.be	VTM 4
+XVTMGOLD.be	VTM Gold
+XVTMNON-STOPDOKTERS.be	VTM Series
+	A1 TV
+	BEATTV
+	BNR Nieuwsradio
+	BR6 TV
+X192tv	192 TV NL
+X24Kitchen.nl	24Kitchen
+XBBC.First.nl	BBC First
+XCanal+.Action.nl	CANAL+ Action
+XDisney.Channel.nl	Disney Channel
+XFilm1.Action.nl	Film1 Action
+XFilm1.Drama.nl	Film1 Drama
+XFilm1.Family.nl	Film1 Family
+XFilm.1.Premiere.nl	Film1 Premiere HD
+XFilmbox.nl	Filmbox NL HD
+XHISTORY.nl	History NL
+XLove.Nature.nl	Love Nature HD BNL
+XNet5.nl	Net5 HD
+	NGC HD
+XNPO.1.nl	NPO1 HD
+XNPO.2.nl	NPO2 HD
+XNPO.3.nl	NPO3 HD
+XNational.Geographic.nl	National Geographic Wild
+XONS.nl	ONS
+XOmroep.Brabant.nl	Omroep Brabant
+XOmrop.Fryslân.nl	Omrop Fryslân
+XOost.nl	Oost
+XRTL.Z.nl	RTL Z
+XRTL.4.nl	RTL4 HD
+XRTL.5.nl	RTL5 HD
+XRTL.7.nl	RTL7 HD
+XRTL.8.nl	RTL8 HD
+XSBS.6.nl	SBS6 HD
+XSTAR.Channel.nl	Star Channel
+XTVDrenthe.nl	TV Drenthe
+XTVGelderland.nl	TV Gelderland
+XTVNoord.nl	TV Noord
+XTVOranje.nl	TV Oranje
+XVRT.1.nl	VRT 1
+XVRT.Canvas.nl	VRT Canvas HD
+XVeronica/Disney.XD.nl	Disney Junior
+XViaplay.TV.nl	Viaplay TV
+XESPN.1.nl	ESPN HD
+XESPN.2.nl	ESPN 2 HD
+XESPN.4.nl	ESPN 4 HD
+XZiggo.Sport.nl	Ziggo Sport
+Xziggo-sport4-nl	Ziggo Sport 4
+XZiggo.Sport.2.nl	Ziggo Sport 2
+XZiggo.Sport.6.nl	Ziggo Sport 6
+	Dit is Helmond
+XAT5.nl	AT5
+	WTV
+	Ketnet Junior
+	TV Limburg
+XTVOost.nl	TV Oost
+	Limburg 1
+	Qmusic
+	Antwerpen Live
+XMoonbug.nl	Moonbug
+	RMC Life HD
+XArte.nl	Arte HD
+	Paris Premiere HD FR
+XTF1.be	TF1
+XFrance2.be	France 2
+XFrance3.be	France 3
+XFrance4.be	France 4
+XFrance5.be	France 5
+	France Info
+	W9 HD
+	Notele
+	Carac 1
+	Carac 2
+	Carac 3
+	Carac 4
+	Carac 5
+	M6 4K
+	6 Ter
+	RMC Decouverte
+	Rakuten TV Family
+	Rakuten TV Series
+XLaUne.be	Rakuten TV Romantic
+	Cine+ Emotion
+Xtravel-xp-hd	Travel XP
+	RMC Story
+	BIP TV
+	Canal 32
+	BFM Marseille Provence
+	Ze One France
+	TV Monaco
+	Series Club
+	Action
+	BFM TV
+	LCI FR
+XBX1.be	BX1
+Xtv5-monde	TV5 Monde
+	Sony One Hits Action
+	Sony One Favoris
+	Sony One Black
+	Scream IN
+	Into Crime
+	Cine Western
+Xmtv-fr	MTV
+Xbbc-four-uk	BBC Cbeebies HD
+Xbbc-3-uk	BBC Three
+Xbbc-2-uk	BBC Two HD
+	ITV 1 HD
+	ITV 2 HD
+	ITV 3 HD
+	ITV 4 HD
+	More4 HD
+	E4 HD
+	Dave HD
+	Comedy Central HD
+	Channel 4 HD
+	Channel 5 HD
+	Sky Cinema Sci-Fi HD
+Xsky-cinema-premieren	Sky Cinema Premiere HD
+	Sky Cinema Hits HD
+	Sky Cinema Drama HD
+	Sky Cinema Greats HD
+Xsky-cinema-family	Sky Cinema Family HD
+	Sky Documentaries HD
+	Sky History HD
+	Sky Kids HD
+	Film4 HD
+	Viasat History HD
+	Crime Investigation HD
+	Viasat Nature HD
+Xdiscovery-channel	Discovery HD
+	True Crime UK
+	MTV HD
+	24 KZ HD
+X31-kanal-kz	31 Канал
+Xntk-kz	НТК int
+Xalmaty	Алматы
+	Седьмой канал
+Xnovoe-televidenie	Новое Телевидение HD
+Xktk-kz	КТК
+Xq-kino-alem	QSport 3 Football
+	Jibek Joly HD
+Xmir-kz	Мир KZ
+Xaqjaiyq	Aqjaıyq
+Xbeetv-movies	BeeTV Movies
+Xbeetv-series-kz	BeeTV Series [KZ]
+Xbeetv-sport-kz	BeeTV Sport [KZ]
+Xbeetv-vd	BeeTV Вещдок
+Xbeetv-oir	BeeTV Орел и Решка
+Xbeetv-sm	BeeTV Семейные мелодрамы
+Xuniver-tv	Univer TV
+	Рен ТВ KZ
+	СТС KZ
+	Домашний Очаг
+	Той Думан
+	Жетісу
+	Altai
+	Astana TV
+Xtdk-42	ТДК-42
+	MTRK [KZ]
+Xshow-kz	Show KZ
+Xcnn-turk	CNN Türk HD
+Xtrt-2-hd	TRT 2
+Xtrt-turk-tr	TRT Türk [TR]
+XTRT.World.tr	TRT World
+Xtrt-haber-hd	TRT Haber HD
+XHaber.Global.tr	Haber Global HD TUR
+Xtrt-cocuk-tr	TRT Çocuk [TR]
+XTRT.Kurdî.tr	TRT Kurdî
+XTRT.Eba.tr	TRT Eba Ortaokul
+Xtrt-avaz	TRT Avaz [TR]
+XTRT.Arabi.tr	TRT Arabi
+XTRT.Spor.Yıldız.tr	TRT Sport Yildiz HD TR
+Xshow-hd-tr	Show HD TR
+	Show Max
+XHalk.TV.tr	Halk TV
+Xkanal-d-hd	Kanal D HD
+Xstar-tv-hd-tr	Star TV HD TR
+XTRT.Müzik.tr	TRT Müzik
+Xpower-turk-tr	Power Türk [TR]
+	PowerTürk Slow
+	PowerTürk Akustik
+	PowerTürk Taptaze
+	Power
+	Power Dance
+	Power Love
+Xatv-hd-tr	ATV HD TR
+Xbeyaz-tv-tr	Beyaz HD
+Xfox-hd-tr	NOW HD TR
+	Gold TV UZ HD
+	ITV Cinema UZ
+	ITV Music UZ
+Xozbekiston-uz	Ozbekiston
+Xozbekiston24-uz	Ozbekiston 24 HD
+Xfutbol-tv-uz	Futbol HD UZ
+Xuzsport	Sport UZ
+	TV1 HD AZ
+	Xazar TV AZ
+	Medeniyyet AZ
+	Ictimai TV AZ
+	AzTV AZ
+	Space TV AZ
+	Real TV HD AZ
+	Dunya TV AZ
+	GUNAZ TV AZ
+	CBC Azerbaijan TV HD AZ
+	ATV Azerbaijan HD AZ
+	CBC Sport AZ
+	Idman AZ
+	+BAKU TV
+	Topaz 2 AZ
+	Konul TV Azerbaijan
+	Music Azerbaijan
+	4 Turk pop
+	ARB 24 HD
+	ARB HD
+	ARB Günəş original
+	ATV Cinema AZ
+	Live TV AZ
+	Azad Azerbaycan TV
+	Muz TV HD
+	Naxçıvan TV
+	Kanal S AZ
+	Star TV AZ
+	TVShow Plus AZ
+	Sport TV AZ HD
+	Sport TV 2 AZ HD
+	APA TV AZ
+	Simvol TV AZ
+	Max Music AZ
+	Neoplay TV AZ
+Xh1-am	Armenia 1
+	USArmenia
+	AABC
+	High Vision
+	Fresh TV Armenia
+	Yerkir Media
+	Armenia Premium HD
+Xarmenia-tv	Армения ТВ
+	ArmToon TV
+Xatv-armenia	ATV Армения
+Xatv-kinoman	ATV Kinoman
+	ATV Muzzone
+	ATV Tava
+Xatv-bazmoc	ATV Bazmoc TV
+	HayKino
+Xblue-hustler	Соблазн
+Xhustler-hd	Hustler TV
+Xplayboy-tv	Playboy
+Xeroxxxhd	Eroxxx HD
+no_epg_xxx	Evil Angel HD
+Xbrazzers-tv-europe	Brazzers TV HD
+Xbrazzers-tv-europe	Brazzers TV Europe
+Xbarely-legal	Искушение
+Xbabes-tv	Babes TV HD
+Xvivid-red	Vivid Red HD
+Xdorcel	Dorcel HD
+Xredlips	Red Lips
+Xprivate-tv	Private TV
+	Russian HD
+Xrusskaya-noch	Русская Ночь
+	Anal
+Xredlight-hd	Redlight HD
+Xfrench-lover	French Lover
+Xpenthouse-quickies	Penthouse Quickies HD
+no_epg_xxx	ОХ-АХ HD
+no_epg_xxx	Penthouse Reality TV
+Xpenthouse-gold	Penthouse Gold HD
+no_epg_xxx	OLERO Babes
+Xeromania4k	Eromania 4K
+no_epg_xxx	Extasy
+no_epg_xxx	DITV XXX 18+
+Xyosso-sexy	YOSSO TV SEXY
+X42052	KBC+100500 (18+)
+no_epg_xxx	CineManExExEx
+no_epg_xxx	CineManExExEx TWO
+Xtvplay-nashexxx	TVPlay Наше XXX
+no_epg_xxx	Kinoerotica HD
+	DDF Network
+Xvelilla-vixen	Velilla TV Vixen HD
+	AST TV 1 HD 18+
+	Vixen 18+
+	XYPlus HD 18+
+	Pornstar
+	Hard-core
+	Lesbian
+Xdigital-desire	Desire
+	MyCamTV Asian Girls
+	MyCamTV Big Ass Girls
+	MyCamTV Big Tits Girls
+	MyCamTV Blowjob
+	MyCamTV Brunette Girls
+	MyCamTV Ebony Girls
+	MyCamTV Girls Squirt
+	MyCamTV Latina Girls
+	MyCamTV Mature
+	MyCamTV MILF
+	MyCamTV Skinny Girls
+	MyCamTV White Girls
+	1HD
+	FON MUSIC
+	Музыка первого
+	Europa Plus TV
+	BRIDGE TV Deluxe
+	BRIDGE TV Русский Хит
+	Bridge TV
+	Bridge TV Classic
+	BRIDGE TV HITS
+	Bridge TV ФРЭШ
+	Bridge TV ROCK
+	RU.TV
+	iConcerts
+	Mezzo
+	Mezzo Live HD
+	Музыка Live
+	МУЗ
+	C Music TV
+	Шансон ТВ
+	MCM Top
+	Жара HD
+	Music Box Russian
+	Trace Urban HD
+	Classic Music HD
+	VIVA HD
+	Жар Птица
+	MiniMax Квартирник
+	MiniMax Rock
+	MiniMax Relax
+	MiniMax World Hits
+	BOX Music 4K
+	BOX Music 2 4K HDR
+	BOX RU.RAP HD
+	BOX Metall HD
+	BOX LoFi HD
+	Clarity4K World Music
+	Clarity4k Concert
+	Clarity4K Korean music
+	Clarity4K Театр
+	Clarity4K Bollywood music
+	Clarity4K Russian music
+	Clarity4K Heavy metal
+	Clarity4K France music
+	Clarity4K Latin music
+	Clarity4K BluesString
+	Clarity4K UrbanBlack
+	Clarity4K Remastered music
+	Clarity4k DeepMe
+	Play-x music Enigmatic HD
+	Play-x Муз Блатной Хит HD
+	Play-x Муз Golden Hits 90s HD
+	Play-x Муз Music 80s HD
+	Play-x Муз Rock Pop Ballads HD
+	Play-x Муз Муз Золотой век HD
+	Play-x Муз Old School Hits HD
+	VeleS Dj Set
+	VeleS Магнитофон
+	LIBERTY DJ FHD
+	LIBERTY МИКС FHD
+	LIBERTY РОК FHD
+	LIBERTY  ДЖАЗ FHD
+	LIBERTY К-ПОП FHD
+	LIBERTY ХИП-ХОП FHD
+	LIBERTY ХИТЫ 90-Х FHD
+	LIBERTY ПОП-МУЗЫКА FHD
+	LIBERTY ЛАТИНО FHD
+	LIBERTY ИНДИ FHD
+	LIBERTY Релакс FHD
+	TV1 HD [LT]
+	TV1 [LT]
+	BTV HD [LT]
+	BTV [LT]
+	LRT televizija HD [LT]
+	LRT televizija [LT]
+	LRT Plius HD [LT]
+	LRT Plius [LT]
+	LRT Klasika HD [LT]
+	LRT Lituanica HD [LT]
+	LRT Opus HD [LT]
+	LRT Radijas HD [LT]
+	LNK HD [LT]
+	LNK [LT]
+	2TV [LT]
+	Balticum Auksinis [LT]
+	Balticum TV [LT]
+	Info TV HD [LT]
+	Info TV [LT]
+	TV3 HD [LT]
+	TV3 [LT]
+	TV6 HD [LT]
+	TV6 [LT]
+	TV8 HD [LT]
+	TV8 [LT]
+	TV3 Plus [LT]
+	Siauliu televizija [LT]
+	Lietuvos rytas TV [LT]
+	Go3 Films [LT]
+	Delfi TV [LT]
+	Sport1 HD [LT]
+	Sport1 [LT]
+	Go3 Sport 1 [LT]
+	Go3 Sport 2 [LT]
+	Go3 Sport 3 [LT]
+	Go3 Sport 4 [LT]
+	Go3 Sport Open [LT]
+	KidZone Mini [LT]
+	Nickelodeon [LT]
+	Nick Jr. [LT]
+	Duo 3 HD [LT]
+	Duo 6 HD [LT]
+	Duo Star [LT]
+	FilmZone+ [LT]
+	Balticum Platinum HD [LT]
+	Epic Drama [LT]
+	Marijampoles TV [LT]
+	JPTV [LT]
+	Pukas TV HD [LT]
+	Seimas tiesiogiai [LT]
+	LTV1 [LV]
+	LTV7 [LV]
+	TV3 Life [LV]
+	TV3 [LV]
+	TV4 [LV]
+	TV6 [LV]
+	TV3 Plus [LV]
+	TV3 Mini [LV]
+	Go3 Sport 1 [LV]
+	Go3 Sport 2 [LV]
+	Go3 Sport 3 [LV]
+	Go3 Sport 4 [LV]
+	Go3 Sport Open [LV]
+	Best4Sport TV [LV]
+	Best4Sport TV 2 [LV]
+	TV24 [LV]
+	ReTV [LV]
+	STV Pirma! [LV]
+	360TV [LV]
+	Go3 Films [LV]
+	Nickelodeon [LV]
+	Nick Jr. [LV]
+	KidZone Mini HD [LV]
+	Duo 3 HD [LV]
+	Duo 5 HD [LV]
+	Duo 6 HD [LV]
+	Latvijas Slagerkanals [LV]
+	Muzikas Video Kanals [LV]
+	Radio SWH TV [LV]
+	8TV [LV]
+	TV3 [EE]
+	TV6 [EE]
+	Kanal 2 [EE]
+	Eesti Kanal [EE]
+	ETV [EE]
+	ETV2 [EE]
+	ETV+ [EE]
+	Go3 Sport 1 [EE]
+	Go3 Sport 2 [EE]
+	Go3 Sport 3 [EE]
+	Go3 Sport 4 [EE]
+	Go3 Sport Open [EE]
+	TV3 Life [EE]
+	Duo Drama [EE]
+	Duo 5 [EE]
+	Nick Jr. [EE]
+	Nickelodeon [EE]
+	KidZone Mini HD [EE]
+	Duo One [EE]
+	Viasat Kino HD [Baltic]
+	Viasat Kino Action HD [Baltic]
+	Viasat Kino World HD [Baltic]
+	Viasat Kino Comedy HD [Baltic]
+	Kidzone Max [Baltic]
+	Kidzone Mini [Baltic]
+	OTV HD [Baltic]
+	1+2 [Baltic]
+	Setanta Sports 1 HD [Baltic]
+	Setanta Sports 2 HD [Baltic]
+	Super Baltic [Baltic]
+	Super+ [Baltic]
+	Kanal 7 [Baltic]
+	Kino 7 [Baltic]
+	КИНОПРЕМЬЕРА HD
+	START Air HD
+	START World HD
+	Кино UHD
+	КИНОХИТ HD
+	КИНОХИТ
+	КИНОМИКС HD
+	КИНОМИКС
+	КИНОСЕМЬЯ HD
+	КИНОСЕМЬЯ
+	КИНОСЕРИЯ HD
+	КИНОСЕРИЯ
+	КИНОСВИДАНИЕ HD
+	КИНОСВИДАНИЕ
+	КИНОКОМЕДИЯ
+	КИНОУЖАС HD
+	Комедия
+	МУЖСКОЕ КИНО
+	Наше новое кино
+	РОДНОЕ КИНО
+	ИНДИЙСКОЕ КИНО
+	viju+ Premiere
+	viju+ Megahit
+	viju+ Comedy
+	viju+ Serial
+	viju TV1000
+	viju TV1000 Action
+	viju TV1000 Русское
+	viju TV1000 новелла
+	Viasat Kino World
+	НСТ
+	Премиальное HD
+	Остросюжетное HD
+	Шокирующее HD
+	Страшное HD
+	КИНО ТВ
+	Комедийное HD
+	Наше Крутое HD
+	Наш Кинороман
+	Русский роман
+	Дом Кино Премиум HD
+	Дом Кино HD
+	Дом Кино
+	Любимое HD
+	Любимое Кино
+	Русский бестселлер
+	Русский Иллюзион
+	Иллюзион +
+	Русский детектив
+	Феникс Плюс Кино
+	.red
+	.black
+	.sci-fi
+	Amedia Hit
+	Amedia Premium
+	A1
+	A2
+	Epic Drama HD
+	FX HD
+	FX
+	FX Life HD
+	FX Life
+	КИНЕКО HD
+	КИНЕКО
+	САПФИР HD
+	САПФИР
+	Bollywood HD
+	Hollywood HD
+	Hollywood
+	ТВ-21
+	Еврокино
+	НТВ-ХИТ
+	НТВ Сериал HD
+	НТВ Сериал
+	Мир Сериала
+	FilmBox
+	ZEE TV
+	Дорама
+	Победа HD
+	Победа
+	FAN HD
+	Советская киноклассика HD
+	Мосфильм. Золотая коллекция HD
+	Мосфильм. Золотая коллекция
+	Ретро
+	Ultra HD Cinema
+	Наш Кинопоказ HD
+	Блокбастер HD
+	Наше Мужское HD
+	Хит HD
+	Про Любовь HD
+	Камеди HD
+	Кинопоказ HD
+	День Победы
+	Патриот
+	Романтичное HD
+	Криминальное HD
+	Cinema HD
+	Cinema
+	Plan B
+	FlixSnip
+	Shot TV
+	Trash HD
+	Detective Jam HD
+	KinoJam 1 HD
+	KinoJam 2 HD
+	KION ХИТ
+	KINOLIVING
+	Sumiko HD
+	Лавстори HD
+	Индия
+	VHS-ka HD
+	Матч! Футбол 1 HD
+	Матч! Футбол 1
+	Матч! Футбол 2 HD
+	Матч! Футбол 2
+	Матч! Футбол 3 HD
+	Матч! Футбол 3
+	Футбол HD
+	Мяч HD
+	Хоккей ТВ HD
+	Старт Триумф HD
+	Старт Баскет
+	Матч! Игра HD
+	Матч! HD
+	Матч ТВ
+	МАТЧ! Боец HD
+	МАТЧ! Боец
+	МАТЧ ПРЕМЬЕР HD
+	МАТЧ ПРЕМЬЕР
+	Матч! Арена HD
+	Матч! Арена
+	Матч! Страна
+	Матч! Планета
+	M-1 Global TV
+	viju+ Sport HD
+	viju+ Sport
+	Eurosport 1 HD
+	Eurosport 2 HD
+	Setanta Sports 1 HD
+	Setanta Sports 2 HD
+	Бокс ТВ
+	КХЛ Prime HD
+	КХЛ
+	Extreme Sports
+	Русский Экстрим
+	Точка отрыва
+	УДАР
+	Fast and Fun Box HD
+	FightBox HD
+	Старт
+	Мир Баскетбола
+	ТВ Спорт
+	Okko Спорт
+	Okko Прайм Спорт
+	Okko Футбол
+	Волейбол HD
+	Eurosport 1 HD (CEE)
+	Eurosport 2 HD (CEE)
+	BOX SportCast HD
+	BOX Be ON Edge live 1 HD
+	BOX Be ON Edge live 2 HD
+	BOX Be ON Edge live 3 HD
+	BOX SportCast live 1 HD
+	BOX SportCast live 2 HD
+	BOX SportCast live 3 HD
+	BOX SportCast live 4 HD
+	BOX SportCast live 5 HD
+	BOX SportCast live 6 HD
+	BOX SportCast live 7 HD
+	BOX SportCast live 8 HD
+	BOX SportCast live 9 HD
+	BOX Be ON Edge HD
+	BOX SR Sport 1 Live 4K HDR
+	BOX SR Sport 2 Live 4K HDR
+	BOX SR Sport 3 Live 4K HDR
+	BOX SR Sport 4 Live 4K HDR
+	BOX SR Sport 5 Live 4K HDR
+	BOX SR Sport 6 Live 4K HDR
+	BOX SR Sport 4K HDR
+	Clarity4K НФР Реслинг
+	Oasis Фитнес HD
+	Oasis WWE in English HD
+	OKKO PPV 1
+	OKKO PPV 2
+	OKKO PPV 3
+	OKKO PPV 4
+	OKKO PPV 5
+	OKKO PPV 6
+	OKKO PPV 7
+	OKKO PPV 8
+	OKKO PPV 9
+	OKKO PPV 10
+	OKKO PPV 11
+	OKKO PPV 12
+	OKKO PPV 13
+	OKKO PPV 14
+	OKKO PPV 15
+	OKKO PPV 16
+	OKKO PPV 17
+	OKKO PPV 18
+	OKKO PPV 19
+	OKKO PPV 20
+	OKKO PPV 21
+	Авто 24
+	Авто Плюс
+	Драйв
+	Большая Азия
+	Discovery Channel HD
+	ID Xtra HD
+	National Geographic HD
+	National Geographic
+	Nat Geo Wild HD
+	Nat Geo Wild
+	TERRA HD
+	TERRA
+	Animal Planet HD
+	В мире животных HD
+	ТОЧКА.РФ
+	Моя Планета
+	Travel+Adventure HD
+	Приключения HD
+	Travel Channel HD
+	Глазами Туриста HD
+	Russian Travel Guide HD
+	RTG TV
+	History HD
+	H2
+	viju+ Planet
+	viju History HD
+	viju History
+	viju Nature HD
+	viju Nature
+	viju Explore
+	Viasat History CEE HD
+	Viasat Nature CEE HD
+	Viasat Explore CEE HD
+	Curiosity
+	Живая Природа
+	Живая Планета
+	Охотник и рыболов HD
+	Охота и Рыбалка
+	Дикая охота HD
+	Дикая рыбалка HD
+	Диалоги о рыбалке
+	Тайны Галактики HD
+	Тайны Галактики
+	Первый космический
+	FoodTime
+	Еда
+	Food Network
+	Аппетитный HD
+	TLC PAN
+	Наука HD
+	Наука
+	24 Техно
+	История
+	Мужской
+	Оружие
+	Сов. Секретно
+	365 дней ТВ
+	Бобёр
+	Дикий
+	Домашние Животные
+	Зоопарк
+	OCEAN-TV
+	Моя стихия
+	Вопросы и ответы
+	Зоо ТВ
+	Мир Вокруг HD
+	Нано ТВ HD
+	Открытый мир
+	Пес и ко
+	Загородная Жизнь
+	Загородный int HD
+	НТВ Право
+	НТВ Стиль
+	Усадьба ТВ
+	Доктор
+	Первый Вегетарианский
+	Психология 21
+	English Club TV
+	Fashion TV
+	Арсенал
+	Поехали!
+	Здоровое ТВ
+	Красная линия
+	Точка ТВ
+	Центральное телевидение
+	Неизвестная Россия HD
+	Живи!
+	Живи активно
+	Big Planet HD
+	Big Planet
+	КТО ЕСТЬ КТО
+	Gagsnetwork
+	Анекдот ТВ
+	HGTV HD
+	Зал суда
+	CGTN Русский HD
+	Легенда HD
+	Легенда
+	MiniMax Live Planet
+	MiniMax Experiment HD
+	MiniMax Открытия HD
+	MiniMax Мегамир HD
+	MiniMax Микромир HD
+	MiniMax Макромир HD
+	MS CRIME HD
+	BOX Travel HD
+	BOX Docu. HD
+	BOX Stories HD
+	BOX Mayday HD
+	BOX Memory HD
+	BOX Game HD
+	BOX Relax 4K
+	BOX Travel Premiere HD
+	BOX Gurman HD
+	BOX AutoTrend HD
+	BOX History 4K HDR
+	BOX Kosmo 4K
+	Clarity4K Запал
+	Clarity4K Avto blog
+	Clarity4K Travel blog
+	Clarity4K Звериный мир
+	Clarity4K Космомир
+	Clarity4K Gamefilm
+	Clarity4K Relax камин
+	Play-x Тайны Чапман HD
+	Play-x Уральские пельмени HD
+	Play-x География уральских пельменей HD
+	Play-x Военная приемка HD
+	Play-x Импровизаторы HD
+	Play-x 6 кадров HD
+	Play-x Между нами HD
+	Play-x Beast Games HD
+	Play-x Последний герой HD
+	Play-x Русская дорога HD
+	Play-x Женский стендап HD
+	Play-x Игра (тнт) HD
+	Oasis Про животных HD
+	Oasis Biography HD
+	Oasis In English HD
+	Oasis Учим китайский HD
+	Oasis Учим английский HD
+	Oasis Учим испанский HD
+	Oasis Наша планета HD
+	Oasis Выжить вместе HD
+	Oasis Выживание HD
+	Oasis Друзья Друзя HD
+	Oasis Рыбалка HD
+	LIBERTY BBC FHD
+	LIBERTY ПЛАНЕТА 360 FHD
+	LIBERTY НАУКА FHD
+	Россия-24
+	Euronews Россия
+	RT HD
+	RT Doc HD
+	Москва 24
+	360° Новости HD
+	РБК HD
+	РБК-ТВ
+	Известия HD
+	Известия
+	Соловьев Live
+	RTVi
+	BCU ACTION HD
+	BCU CATASTROPHE HD
+	BCU CINEMA HD
+	BCU CINEMA+ HD
+	BCU COMEDY HD
+	BCU COMEDY HDR
+	BCU FANTASTIC HD
+	BCU FANTASTIC HDR
+	BCU FILMYSTIC HD
+	BCU HISTORY HD
+	BCU KINORATING HD
+	BCU MARVEL HDR
+	BCU MARVEL HD
+	BCU PREMIERE HD
+	BCU PREMIERE HDR
+	BCU ROMANTIC HD
+	BCU ROMANTIC h264
+	BCU RUSSIAN HD
+	BCU STARS HD
+	BCU VHS HD
+	BCU СВАТЫ HD
+	BCU RUSERIAL HD
+	BCU СССР HD
+	BCU MEDIA HD
+	BCUMEDIA h264
+	BCUMEDIA 2 HDR
+	BCUMEDIA 3 HDR
+	BCU Ultra 4K
+	BCU Russia 90s HD
+	BCU Criminal HD
+	BCU Premiere 1 HD
+	BCU Premiere 2 HD
+	BCU Premiere 3 HD
+	BCU Premiere 3 HDR
+	BCU Premiere Ultra 4K
+	BCU Reality HD
+	BCU Reality h264
+	BCU Survival HD
+	BCU Survival h264
+	BCU Cosmo HD
+	BCU Cosmo HDR
+	BCU TruMotion HD
+	BCU Kinozakaz 4K HDR
+	BCU Premium Premiere+ 4K HDR
+	BCU Biography HDR
+	BOX Franchise HD
+	BOX Franchise HDR
+	BOX Hybrid HD
+	BOX Gangster HD
+	BOX Oscar HD
+	BOX Serial HD
+	BOX Spy HD
+	BOX Western HD
+	BOX Zombie HD
+	BOX Cyber HD
+	BOX Ghost HD
+	BOX Fantasy HD
+	BOX Premiere 4K
+	BOX Serial 4K
+	BOX Remast 4K
+	BOX Remast+ 4K
+	BOX Apocalypse HD
+	BOX UltraStars 4K
+	BOX СССР 4K
+	BOX Serial Premiere 4K HDR
+	BOX Russian 4K
+	MiniMax 007
+	MiniMax Агата Кристи
+	MiniMax Боевик
+	MiniMax Боевик classic
+	MiniMax Комедия classic
+	MiniMax Семейный 1
+	MiniMax Семейный 2
+	MiniMax Фантастика
+	MiniMax Фобия
+	MiniMax История
+	MiniMax Катастрофа
+	MiniMax Киберпанк
+	MiniMax Комедия
+	MiniMax Криминал
+	MiniMax Кунг-фу
+	MiniMax Love
+	MiniMax Нуар
+	MiniMax Погружение
+	MiniMax Приключения
+	MiniMax Роскино
+	MiniMax Скорость
+	MiniMax Спорт
+	MiniMax Стивен Кинг
+	MiniMax Супергерои
+	MiniMax Триллер
+	MiniMax Синематограф
+	MiniMax UFO
+	MiniMax translation HD
+	MiniMax Ужасы classic
+	MiniMax Ужасы
+	MiniMax Ужастик
+	MiniMax Детектив U.S.S.R
+	MiniMax Драма U.S.S.R
+	MiniMax Комедия U.S.S.R
+	MiniMax Вестерн
+	MiniMax Затмение
+	MiniMax Крутые 90e
+	MiniMax Грайндхаус
+	MiniMax Newfilm 1
+	MiniMax Newfilm 2
+	MiniMax Newfilm 3
+	MiniMax Newfilm RU
+	MiniMax Ситком
+	MiniMax Ситком 2.0
+	MiniMax Полицейский с Рублёвки
+	MiniMax Сваты
+	MiniMax 1941-1945 U.S.S.R
+	MiniMax Воронины
+	MiniMax Мифология
+	MiniMax Приключения U.S.S.R
+	MiniMax Celebrity HD
+	MiniMax Classic HD
+	MiniMax Драма HD
+	MiniMax Flip UHD
+	MiniMax OldSchool HD
+	MiniMax Кинофестиваль HD
+	MS PRISONS HD
+	MS YOUNG BLOOD HD
+	MS MAGIC HD
+	GL Brief [Короткие истории]
+	GL Evidence [Улика]
+	GL Exist [Существование]
+	GL Island [Остров]
+	GL Naked and Funny [Голые и cмешные]
+	GL Psycho [Психо]
+	GL Series [Сериалы]
+	GL Survival [Выживание]
+	GL Детектив
+	GL Невский
+	GL Chef
+	GL Girlfight
+	GL Hostage
+	GL Motivation
+	Clarity4K Netflix
+	Clarity4K Сделано в СССР
+	Clarity4K Ужасы
+	Clarity4K Фантастика
+	Clarity4k Драмы
+	Clarity4k Русский Сериал
+	Clarity4k Вестерн
+	Clarity4K Asia
+	Clarity4K Семейный
+	Clarity4k КиноФраншизы
+	Clarity4K Комедия
+	Clarity4k Боевик
+	Clarity4K Фэнтези
+	Clarity4K Kинодети Cсср
+	Clarity4K Приключения
+	Clarity4K КиноНовинки
+	Clarity4k Сумеречный Эфир
+	Clarity4K HBO series
+	Clarity4K Киношарм
+	Clarity4K RemasterWave
+	Clarity4k Боевик VHS
+	Clarity4K Комедия СССР 1
+	Clarity4K Комедия СССР 2
+	Clarity4K Galaxy Films
+	Clarity4K Ужасы VHS
+	Clarity4K Ужасы VHS (siries)
+	Clarity4K HDR Cinema MIX 1
+	Clarity4K HDR Cinema MIX 2
+	Clarity4K HDR Cinema MIX 3
+	Clarity4K HDR Cinema MIX 4
+	Clarity4K HDR Cinema MIX 5
+	Clarity4K HDR Cinema MIX 6
+	Clarity4K HDR Cinema MIX 7
+	Clarity4K HDR Cinema MIX 8
+	Clarity4K HDR Cinema MIX 9
+	Clarity4K HDR Cinema MIX 10
+	Play-x Пограничный HD
+	Play-x Про людей и войну HD
+	Play-x (90-е) HD
+	Play-x Кинозал 1 HD
+	Play-x Кинозал 2 HD
+	Play-x Кинозал 3 HD
+	Play-x Кинозал 4 HD
+	Play-x Кинозал 5 HD
+	Play-x Кинозал 6 HD
+	Play-x Кинозал 7 HD
+	Play-x Кинозал 8 HD
+	Play-x Кинозал 9 HD
+	Play-x Кинозал 10 HD
+	Play-x Кинозал 11 HD
+	Play-x Кинозал 12 HD
+	Play-x Кинозал 13 HD
+	Play-x Кинозал 14 HD
+	Play-x Кинозал 15 HD
+	Play-x Кинозал 16 HD
+	Play-x Кинозал 17 HD
+	Play-x Кинозал 18 HD
+	Play-x Кинозал 19 HD
+	Play-x Кинозал 20 HD
+	Play-x Кинозал 21 HD
+	Play-x Кинозал 22 HD
+	Play-x Кинозал 23 HD
+	Oasis Action HD
+	Oasis Alien and Predator HD
+	Oasis Celentano Brando Connery HD
+	Oasis Comedy HD
+	Oasis Comedy Horrors HD
+	Oasis DC HD
+	Oasis Demon Slayer and Dororo HD
+	Oasis Detective HD
+	Oasis Disney Classic HD
+	Oasis Drama HD
+	Oasis Family HD
+	Oasis Фантастика HD
+	Oasis Horror HD
+	Oasis Корейские сериалы HD
+	Oasis Кухня Отель HD
+	Oasis Латиноамериканские сериалы HD
+	Oasis Mafia HD
+	Oasis Marvel HD
+	Oasis Мелодрама HD
+	Oasis Old Horrors HD
+	Oasis RUS Комедии HD
+	Oasis RUS Драма HD
+	Oasis RUS Сериалы HD
+	Oasis RUS Сериалы Драма HD
+	Oasis Serkan Bolat HD
+	Oasis Soviet Comedy HD
+	Oasis Superheroes Series HD
+	Oasis Ufo and Aliens HD
+	Oasis USA Сериалы HD
+	Oasis Тайны Смолвиля  HD
+	Oasis Великобританские сериалы HD
+	Oasis Чечня и Афган HD
+	Oasis Доктор Кто HD
+	Oasis Саша Таня HD
+	VeleS 60FPS
+	VeleS Киноплёнка
+	VeleS Киносерия
+	VeleS Movie Hits
+	VeleS Premiere
+	VeleS Страшное
+	VeleS СССР
+	VeleS Криминальный
+	VeleS С Новым годом!
+	VeleS Комедия
+	VeleS Аниме
+	VeleS Триллер
+	VeleS Семейный
+	VeleS Вестерн
+	VeleS Наше Кино
+	VeleS Гоблин
+	LIBERTY DC FHD
+	LIBERTY КОРОТКОМЕТРАЖКИ FHD
+	LIBERTY ПИКСАР FHD
+	LIBERTY МЕЛОДРАМЫ FHD
+	LIBERTY БОЕВИКИ  FHD
+	LIBERTY СВАТЫ FHD
+	LIBERTY КОМЕДИИ FHD
+	LIBERTY ЗАНАВЕС FHD
+	LIBERTY АНИМЕ FHD
+	LIBERTY МиМ FHD
+	LIBERTY ФАНТАСТИКА FHD
+	LIBERTY ШОУ FHD
+	LIBERTY АВТО ГИР FHD
+	LIBERTY МАРВЕЛ  FHD
+	LIBERTY СЕРИАЛЫ FHD
+	LIBERTY ЛЕГЕНДА 4K
+	LIBERTY РУС ФИЛЬМ 4K
+	LIBERTY КИНО МИКС 4K
+	LIBERTY ИНДИЯ 4K
+	LIBERTY НЕТФЛИКС 4K
+	LIBERTY КУБ 4K
+	LIBERTY СЕМЕЙНЫЙ 4k
+	LIBERTY СОЮЗ 4K
+	LIBERTY КИНО ENG  4K
+	LIBERTY ТРИЛЛЕРЫ 4K
+	LIBERTY УЖАСЫ 4K
+	LIBERTY СЕРИАЛЫ 4K
+	LIBERTY КРИМИНАЛ 4K
+	LIBERTY XX ВЕК 4K
+	LIBERTY АВАНПОСТ 4K
+	LIBERTY ТУРК ФИЛЬМ 4K
+	LIBERTY ДРИМ ВОРКС 4K
+	LIBERTY МЮЗИКЛ 4K
+	LIBERTY Азия 4K HDR
+	LIBERTY Драма 4K HDR
+	LIBERTY Комедии 4K HDR
+	LIBERTY Скандинавия 4K HDR
+	LIBERTY Фантастика 4K HDR
+	LIBERTY Оскар 4K HDR
+	LIBERTY Ужасы 4K HDR
+	LIBERTY Приключения 4K HDR
+	LIBERTY КиноХит 4K HDR
+	LIBERTY Боевики 4K HDR
+	Мульт HD
+	Мультимузыка
+	Мульт
+	СуперГерои
+	Рыжий
+	Уникум
+	Детский мир
+	Карусель
+	Мультиландия
+	Tiji TV
+	В гостях у сказки
+	СТС Kids HD
+	Gulli Girl
+	Cartoon Network
+	Cartoonito HD
+	СОЛНЦЕ
+	Ani
+	Nickelodeon HD
+	Nick Jr.
+	Jim Jam
+	2x2
+	O!
+	Капитан Фантастика
+	Da Vinci Kids
+	Ducktv
+	Смайлик ТВ
+	Чижик
+	Лева HD
+	Family Jam HD
+	Lolo TV
+	ТипТоп HD
+	КиноМульт
+	Радость моя
+	MiniMax Tom and Jerry
+	MiniMax Мультфильм U.S.S.R
+	MiniMax Сказки U.S.S.R
+	MiniMax Walt Disney
+	MiniMax Honey HD
+	MiniMax Lesson HD
+	MiniMax Smile HD
+	MiniMax Гриффины HD
+	MS ANIMATED HD
+	MS TOONS HD
+	BCU Little HD
+	BCU Kids HD
+	BCU Kids 4K
+	BCU Kids+ HD
+	BCU МУЛЬТСЕРИАЛ HD
+	BOX M.Serial HD
+	BOX Anime HD
+	Clarity4K Мультляндия
+	Clarity4K Мультимир
+	Clarity4k Anime
+	Clarity4K Walt Disney
+	Oasis Anime HD
+	Oasis Blocks HD
+	Oasis Лосяш HD
+	Oasis Миядзаки HD
+	Oasis Pixar HD
+	Oasis RUS Мульт HD
+	Oasis Сквидвард HD
+	Oasis Tom and Jerry HD
+	Oasis Disney Мультсериалы HD
+	Oasis Черепашки Ниндзя HD
+	VeleS Kids
+	LIBERTY DISNEY FHD
+	LIBERTY СИМПСОНЫ FHD
+	LIBERTY ЮЖНЫЙ ПАРК FHD
+	LIBERTY БЕБИМУЛЬТ FHD
+	LIBERTY МУЛЬТ 4K
+	LIBERTY СКАЗКИ FHD
+	LIBERTY КРОШ FHD
+	LIBERTY ПЛАКТОН FHD
+	LIBERTY МУЛЬТ ENG  4K
+	Первый канал HD
+	Первый канал
+	Первый канал (+2)
+	Первый канал HD (+4)
+	Первый канал (+4)
+	Первый канал (+6)
+	Первый канал (+8)
+	Россия 1 HD
+	Россия 1
+	Россия 1 (+2)
+	Россия 1 (+4)
+	Россия 1 (+6)
+	Россия 1 (+9)
+	Россия К HD
+	Россия К
+	Россия РТР
+	НТВ HD
+	НТВ
+	НТВ (+2)
+	НТВ (+4)
+	НТВ (+7)
+	НТВ Мир
+	РЕН ТВ HD
+	РЕН ТВ
+	РЕН ТВ (+2)
+	РЕН ТВ (+4)
+	РЕН ТВ (+7)
+	ТНТ HD
+	ТНТ
+	ТНТ (+2)
+	ТНТ (+4)
+	ТНТ (+7)
+	ТНТ4 HD
+	ТНТ4
+	ТНТ4 (+7)
+	ТНТ International
+	СТС HD
+	СТС
+	СТС (+2)
+	СТС (+4)
+	СТС (+7)
+	СТС International
+	СТС Love
+	СТС Love (+4)
+	Суббота! HD
+	Суббота!
+	Суббота! (+7)
+	Пятый канал
+	Пятый канал (+2)
+	Пятый канал (+4)
+	Пятый канал (+7)
+	Звезда HD
+	Звезда
+	Звезда (+2)
+	Звезда (+4)
+	Звезда (+7)
+	Звезда Плюс HD
+	Звезда Плюс
+	ТВ Центр HD
+	ТВ Центр
+	ТВ Центр (+2)
+	ТВ Центр (+4)
+	ТВ Центр (+7)
+	ТВ Центр International
+	Домашний HD
+	Домашний
+	Домашний (+2)
+	Домашний (+4)
+	Домашний (+7)
+	Пятница! HD
+	Пятница!
+	Пятница! (+2)
+	Пятница! (+4)
+	Пятница! (+7)
+	Че!
+	Че! (+2)
+	Че! (+4)
+	Че! (+7)
+	Кухня ТВ
+	ТВ-3 HD
+	ТВ-3
+	ТВ-3 (+2)
+	ТВ-3 (+4)
+	ТВ-3 (+7)
+	Мама
+	Мир HD
+	Мир
+	Мир (+2)
+	Мир (+4)
+	Мир (+7)
+	Мир 24
+	360° HD
+	360°
+	8 канал
+	КВН ТВ
+	ОТР
+	ОТР (+2)
+	ОТР (+4)
+	Перец International
+	Продвижение
+	Сарафан
+	Союз
+	Спас
+	Телеканал ТЕАТР
+	Телекафе
+	Успех
+	Ю
+	Ю (+2)
+	Ю (+4)
+	Ю (+7)
+	КРИК-ТВ
+	Ностальгия
+	Ратник
+	Москва Доверие
+	Время
+	HOME 4K
+	INSIGHT UHD
+	12 Канал (Омск)
+	БСТ HD
+	Грозный
+	ДОН 24
+	КРЫМ 24
+	Санкт-Петербург
+	СТРК HD (Сочи)
+	ТНВ Планета
+	Югра
+	АТВ Ставрополь
+	Башкортостан ТВ HD
+	Белгород 24
+	ВМЕСТЕ-РФ
+	Волга 24
+	Вся Уфа
+	Томское время
+	Катунь 24
+	Курай HD
+	Курай TV
+	Липецкое время
+	Матур ТВ
+	Наша сибирь 4K
+	НВК Саха HD
+	Первый городской (Омск)
+	Тамыр
+	ТНВ Татарстан
+	Хузур
+	Осетия-Ирыстон
+	Мегаполис HD
+	ЛенТВ24
+	Мир Белогорья
+	ЯПервый
+	HGTV [US]
+	Blaze [UK]
+	U and Yesterday [UK]
+	DMAX [UK]
+	Discovery Turbo [UK]
+	Discovery Science [UK]
+	Animal Planet [UK]
+	Crime and Investigation [UK]
+	Discovery Channel [UK]
+	Discovery ID [UK]
+	History HD [UK]
+	H2 [UK]
+	Nat Geo [UK]
+	Nat Geo Wild [UK]
+	MTV HD [UK]
+	Thats Oldies [UK]
+	Now 70s [UK]
+	Clubland TV [UK]
+	Sky Cinema Premiere HD [UK]
+	Sky Cinema Favourites HD [UK]
+	Sky Cinema Action HD [UK]
+	Sky Cinema Comedy HD [UK]
+	Sky Cinema Thriller HD [UK]
+	Sky Cinema Drama HD [UK]
+	Sky Cinema Sci-fi and Horror HD [UK]
+	Sky Cinema Select HD [UK]
+	Film 4 [UK]
+	BBC 1 HD [UK]
+	BBC 2 HD [UK]
+	BBC 3 [UK]
+	BBC 4 [UK]
+	BBC News HD [UK]
+	BBC Parliament [UK]
+	CNN HD [UK]
+	TRT WORLD [UK]
+	Cbeebies HD [UK]
+	Boomerang [UK]
+	Nicktoons [UK]
+	Nickelodeon [UK]
+	Nick Jr [UK]
+	Cartoon Network [UK]
+	Cartoonito [UK]
+	Baby TV [UK]
+	IRE  RTE 1 HD [UK]
+	IRE  RTE 2 HD [UK]
+	IRE  Virgin Media One [UK]
+	IRE  Virgin Media Two [UK]
+	IRE  Virgin Media Three [UK]
+	IRE  RTE KIDSjr [UK]
+	IRE  RTE News [UK]
+	ITV [UK]
+	ITV 2 [UK]
+	ITV 3 [UK]
+	ITV 4 [UK]
+	Channel 4 HD [UK]
+	Channel 4 [UK]
+	Channel 5 HD [UK]
+	E4 [UK]
+	5STAR [UK]
+	U and Dave [UK]
+	Challenge [UK]
+	Really [UK]
+	Food Network [UK]
+	UTV HD  [UK]
+	UTV [UK]
+	4seven [UK]
+	Channel 5 [UK]
+	S4C [UK]
+	5 Select [UK]
+	CNBC [UK]
+	Bloomberg [UK]
+	Comedy Central [UK]
+	U and Gold [UK]
+	ITV Quiz [UK]
+	Nick Jr Too [UK]
+	Quest [UK]
+	Sky Atlantic [UK]
+	Sky Witness [UK]
+	TLC [UK]
+	Sky Arts [UK]
+	Al Jazeera News [UK]
+	U and Alibi [UK]
+	NESN [US]
+	Fox News Channel [US]
+	Eurosport 1 HD [DE]
+	Eurosport 1 [DE]
+	Eurosport 2 HD [DE]
+	Eurosport 2 [DE]
+	Sky Sport 1 HD
+	Sky Sport 1
+	Sky Sport 2 HD
+	Sky Sport 2
+	Sky Sport 3 HD (ONLY ON MATCHDAY)
+	Sky Sport 3 (ONLY ON MATCHDAY)
+	Sky Sport 4 HD (ONLY ON MATCHDAY)
+	Sky Sport 4 (ONLY ON MATCHDAY)
+	Sky Sport 5 HD (ONLY ON MATCHDAY)
+	Sky Sport 5 (ONLY ON MATCHDAY)
+	Sky Sport 6 HD (ONLY ON MATCHDAY)
+	Sky Sport 6 (ONLY ON MATCHDAY)
+	Sky Sport 7 HD (ONLY ON MATCHDAY)
+	Sky Sport 7 (ONLY ON MATCHDAY)
+	Sky Sport 8 HD (ONLY ON MATCHDAY)
+	Sky Sport 8 (ONLY ON MATCHDAY)
+	Sky Sport 9 HD (ONLY ON MATCHDAY)
+	Sky Sport 9 (ONLY ON MATCHDAY)
+	Sky Sport 10 HD (ONLY ON MATCHDAY)
+	Sky Sport 10 (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga [DE]
+	Sky Sport Bundesliga 1 HD
+	Sky Sport Bundesliga 1 HD [DE]
+	Sky Sport Bundesliga 1
+	Sky Sport Bundesliga 2 HD (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 2 HD (ONLY ON MATCHDAY) [DE]
+	Sky Sport Bundesliga 2 (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 3 HD (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 3 HD (ONLY ON MATCHDAY)  [DE]
+	Sky Sport Bundesliga 3 (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 4 HD (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 4 HD (ONLY ON MATCHDAY)  [DE]
+	Sky Sport Bundesliga 4 (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 5 HD (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 5 HD (ONLY ON MATCHDAY)  [DE]
+	Sky Sport Bundesliga 5 (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 6 HD (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 6 HD (ONLY ON MATCHDAY)  [DE]
+	Sky Sport Bundesliga 6 (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 7 HD (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 7 HD (ONLY ON MATCHDAY)  [DE]
+	Sky Sport Bundesliga 7 (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 8 HD (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 8 HD (ONLY ON MATCHDAY)  [DE]
+	Sky Sport Bundesliga 8 (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 9 HD (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 9 HD (ONLY ON MATCHDAY)  [DE]
+	Sky Sport Bundesliga 9 (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 10 HD (ONLY ON MATCHDAY)
+	Sky Sport Bundesliga 10 HD (ONLY ON MATCHDAY) [DE]
+	Sky Sport Bundesliga10 (ONLY ON MATCHDAY)
+	Sky Sport News HD [DE]
+	Sky Sport Austria 1 HD
+	Sky Sport Austria 1
+	Sky Sport Austria 2 HD
+	Sky Sport Austria 2
+	Sky Sport Austria 3 HD
+	Sky Sport Austria 3
+	Sky Sport Austria 4 HD
+	Sky Sport Austria 4
+	Sky Sport Austria 5 HD
+	Sky Sport Austria 5
+	Sky Sport Austria 6 HD
+	Sky Sport Austria 7 HD
+	Sky Sport Austria 8 HD
+	Sky Sport Top Event
+	Sky Sport Premier League
+	Sky Sport Mix
+	Sky Sport Tennis
+	Sky Sport Golf [DE]
+	DAZN 1 Bar HD
+	DAZN 1 Bar
+	DAZN 2 Bar HD
+	DAZN 2 Bar
+	DAZN FAST+ [DE]
+	DAZN RISE [DE]
+	Motorvision TV
+	Sport 1 HD
+	Sport1
+	Sport1 + HD
+	eSports1 HD
+	eSports1
+	ORF SPORT+ HD
+	SportDigital FUSSBAL [DE]
+	SportDigital EDGE [DE]
+	Sky Sport F1 HD
+	Sky Sport F1
+	Sky Sport News
+	Auto Motor Sport HD
+	Auto Motor Sport [DE]
+	CANAL+ Golf Austria
+	Unbeaten [DE]
+	MLB Network [DE]
+	NFL Network [DE]
+	Red Bull TV [DE]
+	Magenta My Team TV 1 HD [DE]
+	Magenta My Team TV 2 HD [DE]
+	Magenta My Team TV 3 HD [DE]
+	Magenta My Team TV 4 HD [DE]
+	Magenta My Team TV 5 HD [DE]
+	Magenta My Team TV 6 HD [DE]
+	Magenta My Team TV 7 HD [DE]
+	Magenta My Team TV 8 HD [DE]
+	Magenta My Team TV 9 HD [DE]
+	Magenta My Team TV 10 HD [DE]
+	Magenta My Team TV 11 HD [DE]
+	RTL+ Event 1 HD [DE]
+	RTL+ Event 2 HD [DE]
+	RTL+ Event 3 HD [DE]
+	RTL+ Event 4 HD [DE]
+	RTL+ Event 5 HD [DE]
+	RTL+ Event 6 HD [DE]
+	RTL+ Event 7 HD [DE]
+	RTL+ Event 8 HD [DE]
+	RTL+ Event 9 HD [DE]
+	RTL+ Event 10 HD [DE]
+	RTL+ Event 11 HD [DE]
+	RTL+ Event 12 HD [DE]
+	RTL+ Event 13 HD [DE]
+	DYN Sport 1 [DE]
+	DYN Sport 2 [DE]
+	DYN Sport 3 [DE]
+	DYN Sport 4 [DE]
+	DYN Sport 5 [DE]
+	DYN Sport 6 [DE]
+	DYN Sport 7 [DE]
+	DYN Sport 8 [DE]
+	DYN Sport 9 [DE]
+	DYN Sport 10 [DE]
+	DYN Sport 11 [DE]
+	DYN Sport 12 [DE]
+	DYN Sport 13 [DE]
+	DYN Sport 14 [DE]
+	DYN Sport 15 [DE]
+	DYN Sport 16 [DE]
+	DYN Sport 17 [DE]
+	DYN Sport 18 [DE]
+	DYN Sport 19 [DE]
+	DYN Sport 20 [DE]
+	DYN Sport 21 [DE]
+	DYN Sport 22 [DE]
+	DYN Sport 23 [DE]
+	DYN Sport 24 [DE]
+	DYN Sport 25 [DE]
+	DAZN PPV 1 [DE]
+	DAZN PPV 2 [DE]
+	DAZN PPV 3 [DE]
+	DAZN PPV 4 [DE]
+	DAZN PPV 5 [DE]
+	DAZN PPV 6 [DE]
+	DAZN PPV 7 [DE]
+	DAZN PPV 8 [DE]
+	DAZN PPV 9 [DE]
+	DAZN PPV 10 [DE]
+	DAZN PPV 11 [DE]
+	DAZN PPV 12 [DE]
+	DAZN PPV 13 [DE]
+	DAZN PPV 14 [DE]
+	DAZN PPV 15 [DE]
+	DAZN PPV 16 [DE]
+	DAZN PPV 17 [DE]
+	TVP 1 HD
+	TVP 1
+	TVP HD
+	TVP 2 HD
+	TVP3
+	Polsat HD
+	Polsat 2 HD
+	Polsat Cafe HD
+	Polsat Play HD
+	Super Polsat HD
+	TV4 HD
+	TTV
+	TVN 24
+	TVN 7
+	TVP Rozrywka [PL]
+	TV Puls HD
+	TV Republika
+	BBC First HD
+	BBC Earth HD
+	Fokus Tv
+	E! Entertainment
+	WP [PL]
+	TVN 24 Business [PL]
+	TV 6 [PL]
+	TVS [PL]
+	TTV HD
+	TV Trwam [PL]
+	TVP Polonia [PL]
+	Polsat News
+	Polsat News 2
+	TVP Info
+	Wydarzenia24 [PL]
+	Animal Planet HD [PL]
+	Discovery Historia
+	National Geographic [PL]
+	Planete+ HD
+	TVP Historia
+	Active Family
+	CANAL+ DOMO HD [PL]
+	CANAL+ KUCHNIA HD [PL]
+	Adventure HD
+	Food Network HD [PL]
+	Polsat Doku HD
+	Travel Channel HD [PL]
+	TVN Style HD [PL]
+	TVN Turbo HD
+	TVP-Kultura
+	History HD [PL]
+	H2 [PL]
+	Discovery Science HD [PL]
+	DTX HD [PL]
+	Polsat Viasat Explore HD
+	Polsat Viasat Nature HD
+	Polsat Viasat History HD
+	Canal+ Dokument HD
+	Crime + Investigation HD
+	Canal+ Kuchnia [PL]
+	Discovery Channel HD [PL]
+	ID HD
+	TLC [PL]
+	Nat Geo Wild [PL]
+	Nat Geo People HD [PL]
+	HGTV [PL]
+	Eleven Sports 1 HD
+	Eleven Sports 1
+	Eleven Sports 2 HD
+	Eleven Sports 2
+	Eleven Sports 3 HD
+	Eleven Sports 3
+	Eleven Sports 4 HD
+	Canal+ Sport
+	Canal+ Sport HD [PL]
+	Canal+ Sport 2 HD [PL]
+	Canal+ Sport 3 HD [PL]
+	Canal+ Sport 4 HD [PL]
+	Canal+ Sport 5 HD [PL]
+	Canal+ Sport 6 HD [PL]
+	Canal+ Sport 7 HD [PL]
+	Polsat Sport 1 HD [PL]
+	Polsat Sport 2 HD [PL]
+	Polsat Sport 3 HD [PL]
+	Polsat Sport Premium 1 [PL]
+	Polsat Sport Premium 2 [PL]
+	Polsat Sport Extra 1 [PL]
+	Polsat Sport Extra 2 [PL]
+	Polsat Sport Extra 3 [PL]
+	Polsat Sport Extra 4 [PL]
+	Polsat Sport Fight HD [PL]
+	Fightklub HD
+	Eurosport 1 HD [PL]
+	Eurosport 2 HD [PL]
+	Motowizja HD
+	Sport Klub HD
+	TVP Sport HD
+	Fightbox HD [PL]
+	Golf Channel
+	Extreme Sports HD [PL]
+	CANAL+ EXTRA 1 [PL]
+	CANAL+ EXTRA 2 [PL]
+	CANAL+ EXTRA 3 [PL]
+	CANAL+ EXTRA 4 [PL]
+	CANAL+ EXTRA 5 [PL]
+	CANAL+ EXTRA 6 [PL]
+	CANAL+ EXTRA 7 [PL]
+	CANAL+ 360 HD [PL]
+	1+1
+	1+1 International
+	BOLT
+	СТБ HD
+	СТБ
+	Интер
+	2+2
+	ТЕТ
+	ICTV HD
+	ICTV
+	ICTV 2 HD
+	Новий канал HD
+	Новий канал
+	Мега
+	К1
+	К2
+	НТН
+	Квартал ТВ
+	Спорт 1
+	Спорт 2
+	Спорт 3 HD
+	Setanta Sports HD [UA]
+	Setanta Sports + [UA]
+	UPL TV HD [UA]
+	Суспільне Спорт HD [UA]
+	Star Cinema HD
+	Star Family HD
+	Оце
+	Апостроф TV
+	Суспільне Культура
+	Перший Автомобільний
+	M1
+	M2
+	ПлюсПлюс
+	NIKI Kids
+	NIKI Junior
+	EU Music
+	Піксель
+	LALE
+	ATR
+	ZOOM [UA]
+	Тернопіль 1
+	Сонце
+	Дача
+	Enter-фільм
+	Надія
+	24 канал
+	5 канал [UA]
+	English Club TV [UA]
+	Eспресо TV
+	UA:Перший
+	Прямий HD
+	Рыбалка HD
+	Кус-Кус
+	Твоє кіно. Relax
+	Твоє кіно. Хіт
+	Твоє кіно. Action
+	LIBERTY КИНО UKR FHD
+	LIBERTY КИНО UKR 4K
+	LIBERTY МУЛЬТ UKR FHD
+	LIBERTY МУЛЬТ UKR 4K
+	Clarity4K Ukrainian music
+	HUSTLER HD
+	REDLIGHT HD
+	PENTHOUSE GOLD
+	PENTHOUSE QUICKIES
+	Pink O TV
+	Dorcel
+	Private TV
+	Babes
+	Русская ночь
+	Шалун HD
+	Strawberry HD
+	Clarity4K Angel XXX
+	Play-x Retro SEX HD
+	Play-x Spy Sex HD
+	LIBERTY ЭРОТИКА  FHD
+	BCU Charm HD
+	Playboy TV
+	Playboy  Plus
+	O-la-la
+	EXXXOTICA HD
+	EroXXX
+	Reality Kings
+	Barely legal
+	Vivid RED HD
+	Bang Bros UHD
+	Cum4k UHD
+	Tiny4k UHD
+	21 Sextury
+	Adult Time
+	Amateur Boxxx
+	AST TV
+	AST TV 2
+	Babes HD
+	Balkan Erotic
+	Banana Fever
+	Bang Bros HD
+	Bang!
+	Blacked HD
+	Blue Hustler
+	Bratty Sis
+	BRAZZERS
+	Brazzers eXXtra
+	Brazzers TV
+	Cherry Pimps
+	Club 17
+	Cum Louder
+	Dad Crush
+	Day with a Pornstar
+	DDF Busty
+	Deep Lush
+	Digital Desire HD
+	Digital Playground HD
+	Dorcel Club
+	Dorcel XXX HD
+	Evil Angel HD
+	Fake Taxi HD
+	Family xxx
+	Fap TV 2
+	Fap TV 3
+	Fap TV 4
+	Fap TV Anal
+	Fap TV BBW
+	Fap TV Compilation
+	Fap TV Lesbian
+	Fap TV Parody
+	Fap TV Teens
+	FTV
+	Gangbang Adult TV
+	Gay Adult TV
+	Girls Rimming
+	Got MYLF
+	Hands on Hardcore
+	Hard X
+	Hitzefrei HD
+	Holed
+	Hot and Mean
+	Hot Guys Fuck
+	House of Fyre
+	Interracial Red TV
+	J and  M TV
+	Japan HDV
+	Jerk Off with Me
+	Lesbea
+	Lethal Hardcore
+	MetArt HD
+	Mia Khalifa HD
+	Monsters of Cock
+	MYLF TV HD
+	Naughty America
+	Nubiles TV HD
+	Private TV HD
+	Public Agent
+	RK Prime
+	RK TV
+	SuperONE HD
+	Taboo
+	The Nudie
+	Threesome Red TV
+	True Amateurs
+	Tushy HD
+	TushyRAW
+	Vixen HD
+	We Live Together
+	White Boxxx
+	Wicked
+	XY Mix
+	XY Plus
+	A3 Bikini
+	Anal Red TV
+	Analized HD
+	Big Ass Adult TV
+	Big Dick Red TV
+	Big Tits Adult TV
+	Blonde Adult TV
+	Blowjob Red TV
+	Brunette Adult TV
+	Candy TV
+	cento x cento
+	Compilation Adult TV
+	Cuckold Red TV
+	Daughter Swap
+	Evolved Fights
+	Extasy HD XXX
+	FemJoy
+	Fetish Red TV
+	Hardcore Red TV
+	JASMIN
+	Latina Red TV
+	Lesbian Red TV
+	Little Asians HD
+	Live Cams Adult TV
+	MILF Red TV
+	ox-ax HD
+	Pornstar Red TV
+	POV Adult TV
+	Princess Cum
+	Rough Adult TV
+	Russian Adult TV
+	SCT
+	SexArt
+	sext 6 senso
+	SINematica
+	Teen Red TV
+	Trans Angels
+	Visit-X TV
+	XY Max HD XXX
+	Pink Erotic 4
+	XXL
+	Hot
+	ALBA XXX 1
+	ALBA XXX 2
+	PENTHOUSE PASSION
+	Hustler TV
+	DUSK! XXX
+	Erox HD
+	Lust Cinema
+	Passion XXX
+	Sex With Muslims
+	U Bang
+	Xpanded TV

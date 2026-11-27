@@ -1,0 +1,7 @@
+# XMLTV šaltiniai (pirmasis svarbiausias). GitHub serveriai juos pasiekia ir tada, kai Lietuvoje jie užblokuoti.
+https://ip-tv.dev/epg/epg.xml.gz
+https://iptv.pm/epg/epg.xml.gz
+https://iptvx.one/epg/epg_noarch.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz
