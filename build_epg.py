@@ -4,6 +4,7 @@ MyIPTV TV programa: atsisiunčia XMLTV šaltinius (sources.txt), palieka tik kan
 (pagal tvg-id, pavadinimą ir „laisvą“ pavadinimą – kaip MyIPTV programėlėje) ir įrašo epg.xml.gz.
 Pirmasis šaltinis svarbiausias: vėlesni papildo tik kanalus, kurių ankstesniuose nebuvo.
 """
+import difflib
 import gzip
 import io
 import re
@@ -47,6 +48,21 @@ def loose(s):
     return "".join(t for t in NON_ALNUM.split(n) if t and t not in LOOSE_DROP)
 
 
+def load_aliases(path):
+    """aliases.txt: mūsų kanalo pavadinimas<TAB>šaltinio kanalo id – rankiniai atitikmenys."""
+    out = {}
+    try:
+        for line in open(path, encoding="utf-8"):
+            if not line.strip() or line.startswith("#"):
+                continue
+            name, _, cid = line.rstrip("\n").partition("\t")
+            if cid.strip():
+                out.setdefault(cid.strip(), []).append(name.strip())
+    except FileNotFoundError:
+        pass
+    return out
+
+
 def load_channels(path):
     ids, names, looses = set(), set(), set()
     for line in open(path, encoding="utf-8"):
@@ -86,6 +102,8 @@ def open_source(url):
 
 def main():
     ids, names, looses = load_channels("channels.txt")
+    aliases = load_aliases("aliases.txt")
+    all_src = {}  # laisvas pavadinimas -> (pavadinimas, kanalo id, šaltinis) – pasiūlymams
     sources = [l.strip() for l in open("sources.txt", encoding="utf-8") if l.strip() and not l.startswith("#")]
     now = datetime.now(timezone.utc)
     t_from, t_to = now - timedelta(days=PAST_DAYS), now + timedelta(days=FUTURE_DAYS)
@@ -110,8 +128,13 @@ def main():
                 if el.tag == "channel":
                     cid = (el.get("id") or "").strip()
                     dnames = [d.text.strip() for d in el.findall("display-name") if d.text and d.text.strip()]
+                    for d in dnames:
+                        all_src.setdefault(loose(d), (d, cid, url.split("/")[2]))
+                    if cid in aliases:
+                        # Rankinis atitikmuo: pridedame mūsų pavadinimus, kad programėlė susietų pagal vardą
+                        dnames = dnames + [a for a in aliases[cid] if a not in dnames]
                     keys = {normalize(d) for d in dnames} | {loose(d) for d in dnames}
-                    match = cid.lower() in ids or bool(keys & names) or bool(keys & looses)
+                    match = cid.lower() in ids or bool(keys & names) or bool(keys & looses) or cid in aliases
                     if match and cid and cid not in used_ids and not (keys and keys <= covered):
                         keep[cid] = cid
                         used_ids.add(cid)
@@ -151,6 +174,22 @@ def main():
         for p in out_programmes:
             f.write(p + "\n")
         f.write("</tv>\n")
+
+    # Kanalai be programos ir panašiausi pavadinimai šaltiniuose (rankiniam aliases.txt papildymui)
+    used_lower = {u.lower() for u in used_ids}
+    src_keys = list(all_src.keys())
+    missing = []
+    for line in open("channels.txt", encoding="utf-8"):
+        if not line.strip() or line.startswith("#"):
+            continue
+        tid, _, name = line.rstrip("\n").partition("\t")
+        if tid.strip().lower() in used_lower or normalize(name) in covered or loose(name) in covered:
+            continue
+        cands = difflib.get_close_matches(loose(name), src_keys, n=3, cutoff=0.72)
+        sug = " | ".join(f"{all_src[c][0]} [{all_src[c][1]} @ {all_src[c][2]}]" for c in cands)
+        missing.append(f"{name}\t{tid}\t{sug}")
+    open("missing.txt", "w", encoding="utf-8").write("\n".join(missing) + "\n")
+    report.append(f"Be programos: {len(missing)} kanalų (žr. missing.txt)")
 
     summary = "\n".join(report) + f"\nIš viso: {len(out_channels)} kanalų, {len(out_programmes)} laidų"
     print(summary)

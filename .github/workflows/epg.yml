@@ -21,5 +21,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release view latest >/dev/null 2>&1 || gh release create latest --title "TV programa" --notes "Atnaujinama kasdien automatiškai."
-          gh release upload latest epg.xml.gz report.txt --clobber
+          gh release upload latest epg.xml.gz report.txt missing.txt --clobber
           gh release edit latest --notes "$(printf 'Atnaujinta: %s UTC\n\n' "$(date -u '+%Y-%m-%d %H:%M')"; cat report.txt)"
